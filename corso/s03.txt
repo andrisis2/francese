@@ -1,0 +1,463 @@
+# Settimana 3 | Le cose e la famiglia
+
+## Giorno 15 | Gli articoli
+obiettivo: Nominare gli oggetti con l'articolo giusto.
+breve: un / une / des; le / la / l' / les.
+breve: Il genere non sempre coincide con l'italiano: impara il nome con l'articolo.
+
+### Lezione
+#### Articoli indeterminativi e determinativi
+| Numero | Maschile | Femminile |
+| un/una | **un livre** | **une clé** |
+| il/la | **le livre** | **la clé** |
+| davanti a vocale | **l'ordinateur** | **l'orange** |
+| plurale indet. | **des livres** | **des clés** |
+| plurale det. | **les livres** | **les clés** |
+
+**des** corrisponde a «dei, delle», ma in francese **si mette sempre**: **J'ai des amis** = Ho amici.
+
+---
+#### I generi che non coincidono
+| Francese | Italiano |
+| **la mer** | il mare |
+| **le miel** | il miele |
+| **la fleur** | il fiore |
+| **le dimanche** | la domenica |
+| **la minute** | il minuto |
+
+> Impara ogni parola nuova **con il suo articolo**: è il modo meno faticoso di ricordare il genere.
+
+### Parole
+un livre = un libro [m] /ẽ livr/
+une clé = una chiave [f] /ün klé/
+un sac = una borsa, uno zaino [m] /ẽ sak/
+un stylo = una penna [m] /ẽ stilò/
+un portable = un cellulare [m] /ẽ portàbl/
+un ordinateur = un computer [m] /ẽn ordinatör/
+une chaise = una sedia [f] /ün shèz/
+une porte = una porta [f] /ün port/
+une fenêtre = una finestra [f] /ün fënètr/
+la mer = il mare [f] /la mèr/
+la fleur = il fiore [f] /la flör/
+une chambre = una camera da letto [f] /ün shãbr/
+des = dei, delle [pron; articolo plurale] /de/
+sur = su, sopra [prep] /sür/
+
+### Frasi
+J'ai un livre et un stylo. = Ho un libro e una penna.
+La clé est sur la table. = La chiave è sul tavolo.
+Le portable est dans le sac. = Il cellulare è nella borsa.
+Il y a des fleurs sur la fenêtre. = Ci sono dei fiori sulla finestra.
+La porte de la chambre est bleue. = La porta della camera è blu.
+L'ordinateur de Paul est ici. = Il computer di Paul è qui.
+La mer est très belle. = Il mare è molto bello.
+
+### Esercizi
+? ___ clé {une | un | des} // clé è femminile.
+? ___ mer {la | le | l'} // In francese il mare è femminile.
+? ___ ordinateur {un | une | la} // ordinateur è maschile.
+? J'ai ___ amis à Paris. {des | de | les} = Ho amici a Parigi.
+> Scrivi «la porta» → la porte
+> Scrivi «un cellulare» → un portable
+~ La clé est dans le sac. = La chiave è nella borsa.
+@ Le stylo est sur la chaise. → Dov'è la penna? {sulla sedia | sul tavolo | nella borsa} = La penna è sulla sedia.
+% Les fleurs sont belles. = I fiori sono belli.
+
+### Traduci
+J'ai une clé. = Ho una chiave.
+Le livre est sur la table. = Il libro è sul tavolo.
+Elle a des amis italiens. = Lei ha amici italiani.
+La fenêtre de la chambre. = La finestra della camera.
+Vous avez un stylo ? = Ha una penna?
+La mer est bleue. = Il mare è blu.
+
+### Vivo
+- Ambiente (15 min): attacca dieci biglietti su oggetti di casa con nome e articolo.
+- Ascolto (15 min): un video «les objets de la maison»: ripeti con l'articolo.
+
+## Giorno 16 | C'est, ce sont, il y a
+obiettivo: Indicare le cose e dire che cosa c'è.
+breve: c'est + singolare, ce sont + plurale; il y a = c'è, ci sono.
+
+### Lezione
+#### Presentare
+- **C'est un livre.** È un libro.
+- **Ce sont des livres.** Sono libri.
+- **Qu'est-ce que c'est ?** Che cos'è?
+- **Qui est-ce ?** Chi è?
+
+> Nel parlato si sente spesso **c'est des livres**: va bene a voce, nello scritto usa **ce sont**.
+
+---
+#### C'è e ci sono
+**il y a** /ilià/ è **invariabile**:
+
+- **Il y a un chat.** C'è un gatto.
+- **Il y a trois chats.** Ci sono tre gatti.
+
+Domanda: **Est-ce qu'il y a… ?** — Negazione: **Il n'y a pas de…**
+
+#### Voilà e voici
+**Voici mon frère** (ecco qui), **voilà la clé** (ecco).
+
+### Parole
+il y a = c'è, ci sono [espr] /ilià/
+ce sont = sono (questi sono) [espr] /së sõ/
+qu'est-ce que c'est = che cos'è [espr] /kès kë se/
+voici = ecco qui [avv] /vuassì/
+voilà = ecco [avv] /vualà/
+dans = in, dentro [prep] /dã/
+sous = sotto [prep] /su/
+devant = davanti a [prep] /dëvã/
+derrière = dietro [prep] /derièr/
+le lit = il letto [m] /lë li/
+le jardin = il giardino [m] /lë jardẽ/
+la cuisine = la cucina [f] /la küizìn/
+une photo = una foto [f] /ün fotò/
+un cadeau = un regalo [m] /ẽ kadò/
+
+### Frasi
+Qu'est-ce que c'est ? C'est un cadeau. = Che cos'è? È un regalo.
+Ce sont des photos de Rome. = Sono foto di Roma.
+Il y a un chien dans le jardin. = C'è un cane in giardino.
+Le chat est sous le lit. = Il gatto è sotto il letto.
+La voiture est devant la maison. = La macchina è davanti a casa.
+Le jardin est derrière la cuisine. = Il giardino è dietro la cucina.
+Voici la clé de la chambre. = Ecco la chiave della camera.
+
+### Esercizi
+? ___ des étudiants. {Ce sont | C'est | Il a} = Sono studenti.
+? ___ un problème. {Il y a | Il y ont | Ils y a} = C'è un problema.
+? Le chat est ___ la table (sotto). {sous | sur | devant} = Il gatto è sotto il tavolo.
+? «derrière» vuol dire… {dietro | davanti | dentro}
+> Scrivi «ci sono due letti» → il y a deux lits
+> Scrivi «che cos'è?» → qu'est-ce que c'est / c'est quoi
+~ Il y a une photo sur la porte. = C'è una foto sulla porta.
+@ Le cadeau est derrière le lit. → Dov'è il regalo? {dietro il letto | sotto il letto | sul letto} = Il regalo è dietro il letto.
+% Voilà un beau jardin. = Ecco un bel giardino.
+
+### Traduci
+C'est une photo. = È una foto.
+Ce sont des cadeaux. = Sono regali.
+Il y a un chat dans la cuisine. = C'è un gatto in cucina.
+La clé est sous le livre. = La chiave è sotto il libro.
+Le vélo est devant la porte. = La bici è davanti alla porta.
+Qu'est-ce que c'est ? = Che cos'è?
+
+### Vivo
+- Parlato (15 min): descrivi la tua stanza con «il y a» e le preposizioni, dieci frasi.
+- Ascolto (15 min): video «les prépositions de lieu».
+
+## Giorno 17 | La famiglia e i possessivi
+obiettivo: Presentare la tua famiglia.
+breve: mon, ton, son (m.); ma, ta, sa (f.); mes, tes, ses (pl.).
+breve: Davanti a vocale si usa sempre mon, ton, son: mon amie.
+
+### Lezione
+#### I possessivi
+| Possessore | Maschile | Femminile | Plurale |
+| io | **mon** | **ma** | **mes** |
+| tu | **ton** | **ta** | **tes** |
+| lui/lei | **son** | **sa** | **ses** |
+| noi | **notre** | **notre** | **nos** |
+| voi/Lei | **votre** | **votre** | **vos** |
+| loro | **leur** | **leur** | **leurs** |
+
+---
+#### Due differenze dall'italiano
+- **Niente articolo**: **ma mère** (mia madre), **mon livre** (il mio libro)
+- Il possessivo si accorda con la **cosa posseduta**, non con il possessore: **son frère** è il fratello di lui o di lei
+
+> Davanti a vocale: **mon amie**, **ton école**, mai «ma amie».
+
+### Parole
+la famille = la famiglia [f] /la famìj/
+les parents = i genitori [pl] /le parã/
+le mari = il marito [m] /lë marì/
+le fils = il figlio [m] /lë fis/
+le grand-père = il nonno [m] /lë grãpèr/
+la grand-mère = la nonna [f] /la grãmèr/
+un oncle = uno zio [m] /ẽn õkl/
+une tante = una zia [f] /ün tãt/
+un cousin = un cugino [m] /ẽ kuzẽ/
+mon, ma, mes = mio, mia, miei [pron] /mõ, ma, me/
+ton, ta, tes = tuo, tua, tuoi [pron] /tõ, ta, te/
+son, sa, ses = suo, sua, suoi [pron] /sõ, sa, se/
+notre, nos = nostro, nostri [pron] /notr, no/
+votre, vos = vostro, Suo [pron] /votr, vo/
+leur, leurs = loro [pron] /lör/
+
+### Frasi
+Voici ma famille. = Ecco la mia famiglia.
+Mes parents habitent à Turin. = I miei genitori abitano a Torino.
+Ton fils a quel âge ? = Quanti anni ha tuo figlio?
+Son mari est anglais. = Suo marito è inglese.
+Notre grand-mère a une petite maison. = Nostra nonna ha una piccola casa.
+Comment s'appelle votre tante ? = Come si chiama sua zia?
+Leurs cousins sont en Suisse. = I loro cugini sono in Svizzera.
+
+### Esercizi
+? ___ sœur s'appelle Sophie. {Ma | Mon | Mes} = Mia sorella si chiama Sophie.
+? ___ amie est là. {Mon | Ma | Mes} // Davanti a vocale si usa mon.
+? Paul et ___ parents. {ses | son | sa} = Paul e i suoi genitori.
+? Nous avons ___ clés. {nos | notre | leurs} = Abbiamo le nostre chiavi.
+> Scrivi «tuo padre» → ton père
+> Scrivi «i miei genitori» → mes parents
+~ Mon grand-père habite avec nous. = Mio nonno abita con noi.
+@ Ma tante a trois fils. → Quanti figli ha la zia? {tre | due | uno} = Mia zia ha tre figli.
+% Voici mon mari. = Ecco mio marito.
+
+### Traduci
+C'est ma mère. = È mia madre.
+Ton frère est ici ? = Tuo fratello è qui?
+Son amie est française. = La sua amica è francese.
+Mes cousins ont un jardin. = I miei cugini hanno un giardino.
+Comment s'appelle votre fille ? = Come si chiama Sua figlia?
+Nos parents sont à la maison. = I nostri genitori sono a casa.
+
+### Vivo
+- Parlato (15 min): mostra a un interlocutore immaginario una foto di famiglia e presenta tutti.
+- Scrivi (15 min): otto frasi sulla tua famiglia: nomi, età, mestieri.
+
+## Giorno 18 | Il plurale
+obiettivo: Parlare di più cose senza farti tradire dalla pronuncia.
+breve: Plurale: +s (muta). Si capisce dall'articolo: le chat / les chats.
+breve: -eau → -eaux; -al → -aux.
+
+### Lezione
+#### La regola
+Si aggiunge **-s**, che però **non si sente**: **un livre** e **des livres** finiscono uguale. All'orecchio il plurale sta nell'**articolo**: /lë/ contro /le/, /ẽ/ contro /de/.
+
+---
+#### I casi particolari
+| Fine | Plurale | Esempio |
+| -s, -x, -z | uguale | **un fils**, **des fils** |
+| -eau, -eu | +x | **des cadeaux**, **des cheveux** |
+| -al | -aux | **un journal**, **des journaux** |
+| irregolari | | **un œil**, **des yeux** |
+
+> **un œuf** /ẽn öf/ ma **des œufs** /dez ö/: al plurale la f sparisce.
+
+### Parole
+un journal = un giornale [m] /ẽ jurnàl/
+un animal = un animale [m] /ẽn animàl/
+un cheval = un cavallo [m] /ẽ shëval/
+un oiseau = un uccello [m] /ẽn uazò/
+un œuf = un uovo [m] /ẽn öf/
+un œil, des yeux = un occhio, gli occhi [m] /ẽn öj, dez iö/
+les cheveux = i capelli [pl] /le shëvö/
+les gens = la gente, le persone [pl] /le jã/
+un arbre = un albero [m] /ẽn arbr/
+une pomme = una mela [f] /ün pom/
+quelques = alcuni, qualche [pron] /kèlk/
+plusieurs = diversi, parecchi [pron] /plüziör/
+tous les = tutti i [espr] /tu le/
+
+### Frasi
+J'aime les animaux. = Mi piacciono gli animali.
+Les journaux sont sur la table. = I giornali sono sul tavolo.
+Il y a des oiseaux dans les arbres. = Ci sono uccelli sugli alberi.
+Nous avons deux chevaux. = Abbiamo due cavalli.
+Je voudrais six œufs. = Vorrei sei uova. // «je voudrais» è il modo cortese di chiedere.
+Elle a les yeux bleus. = Ha gli occhi blu.
+Les gens ici sont très gentils. = La gente qui è molto gentile.
+
+### Esercizi
+? Plurale di «un journal» {des journaux | des journals | des journales}
+? Plurale di «un cadeau» {des cadeaux | des cadeaus | des cadeau}
+? Plurale di «un fils» {des fils | des filses | des filx}
+? Plurale di «un œil» {des yeux | des œils | des yeuxs}
+> Scrivi il plurale di «un animal» → des animaux
+> Scrivi il plurale di «une pomme» → des pommes
+~ Il y a plusieurs chevaux dans le jardin. = Ci sono diversi cavalli nel giardino.
+@ J'ai quelques pommes et six œufs. → Quante uova ha? {sei | dieci | alcune} = Ho qualche mela e sei uova.
+% Les arbres sont grands. = Gli alberi sono grandi.
+
+### Traduci
+Les animaux sont dans le jardin. = Gli animali sono in giardino.
+J'ai des journaux français. = Ho dei giornali francesi.
+Elle a les cheveux rouges. = Ha i capelli rossi.
+Il y a quelques oiseaux. = C'è qualche uccello.
+Tous les enfants sont ici. = Tutti i bambini sono qui.
+Nous avons plusieurs amis. | On a plusieurs amis. = Abbiamo parecchi amici.
+
+### Vivo
+- Ascolto (15 min): video «le pluriel en français»; chiudi gli occhi e indovina se è singolare o plurale.
+- Lettura (15 min): guarda la prima pagina di un giornale francese e segna dieci plurali.
+
+## Giorno 19 | Gli aggettivi
+obiettivo: Descrivere persone e cose accordando l'aggettivo.
+breve: Accordo: +e femminile, +s plurale.
+breve: Di solito l'aggettivo va dopo il nome; beau, bon, grand, petit, jeune, vieux vanno prima.
+
+### Lezione
+#### L'accordo
+| Forma | Esempio |
+| m. sing. | **un garçon intelligent** |
+| f. sing. | **une fille intelligente** |
+| m. plur. | **des garçons intelligents** |
+| f. plur. | **des filles intelligentes** |
+
+Femminili da imparare: **bon/bonne**, **beau/belle**, **nouveau/nouvelle**, **vieux/vieille**, **gentil/gentille**, **heureux/heureuse**.
+
+---
+#### Dove si mette
+Come in italiano, di solito **dopo**: **une voiture rapide**.
+
+Vanno **prima** gli aggettivi corti e frequenti: **beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau**.
+
+- **un petit chat noir**
+- **une belle maison moderne**
+
+> Davanti a vocale maschile: **un bel homme**, **un nouvel ami**, **un vieil arbre**.
+
+### Parole
+jeune = giovane [agg] /jön/
+vieux = vecchio [agg] /viö/
+nouveau = nuovo [agg] /nuvò/
+joli = carino, grazioso [agg] /jolì/
+mauvais = cattivo, brutto [agg] /movè/
+gentil = gentile [agg] /jãtì/
+heureux = felice [agg] /örö/
+triste = triste [agg] /trist/
+intelligent = intelligente [agg] /ẽtelijã/
+drôle = divertente, buffo [agg] /drol/
+facile = facile [agg] /fassìl/
+difficile = difficile [agg] /difissìl/
+cher = caro, costoso [agg] /shèr/
+trop = troppo [avv] /tro/
+
+### Frasi
+C'est une jolie ville. = È una città graziosa.
+Mon grand-père est vieux mais drôle. = Mio nonno è vecchio ma simpatico.
+Elles sont très gentilles. = Sono molto gentili.
+Le français n'est pas difficile. = Il francese non è difficile.
+Nous avons un nouvel ami. = Abbiamo un nuovo amico.
+La voiture est trop chère. = La macchina è troppo cara.
+C'est une petite fille heureuse. = È una bambina felice.
+
+### Esercizi
+? Une ___ maison {belle | beau | bel} = Una bella casa.
+? Ma sœur est ___ . {heureuse | heureux | heureuxe} = Mia sorella è felice.
+? Un ___ ami {nouvel | nouveau | nouvelle} = Un nuovo amico.
+? Qual è l'ordine giusto? {une petite voiture rouge | une voiture petite rouge | une rouge petite voiture}
+> Femminile di «gentil» → gentille
+> Femminile di «vieux» → vieille
+~ C'est un jeune homme intelligent. = È un giovane uomo intelligente.
+@ Le livre est facile et drôle. → Com'è il libro? {facile e divertente | difficile e triste | nuovo e caro} = Il libro è facile e divertente.
+% Elle est jeune et jolie. = È giovane e carina.
+
+### Traduci
+C'est un bon livre. = È un buon libro.
+Ma grand-mère est très gentille. = Mia nonna è molto gentile.
+La maison est nouvelle. = La casa è nuova.
+Les garçons sont tristes. = I ragazzi sono tristi.
+C'est difficile ? Non, c'est facile. = È difficile? No, è facile.
+C'est trop cher. = È troppo caro.
+
+### Vivo
+- Parlato (15 min): descrivi tre persone che conosci con almeno tre aggettivi ciascuna.
+- Ascolto (15 min): un episodio breve di un cartone in francese per bambini, con sottotitoli francesi.
+
+## Giorno 20 | I colori e l'aspetto
+obiettivo: Descrivere l'aspetto di una persona.
+breve: I colori vanno dopo il nome e si accordano: des yeux verts.
+
+### Lezione
+#### I colori
+| Maschile | Femminile | Italiano |
+| **blanc** | **blanche** | bianco |
+| **noir** | **noire** | nero |
+| **vert** | **verte** | verde |
+| **gris** | **grise** | grigio |
+| **violet** | **violette** | viola |
+| **rouge, jaune, rose** | uguale | rosso, giallo, rosa |
+
+**orange** e **marron** non cambiano mai: **des yeux marron**.
+
+---
+#### L'aspetto
+- **Il est grand et mince.** È alto e magro.
+- **Elle a les cheveux blonds.** Ha i capelli biondi.
+- **Il porte des lunettes.** Porta gli occhiali.
+
+> Per il corpo si usa l'articolo, non il possessivo: **Elle a les yeux verts**.
+
+### Parole
+la couleur = il colore [f] /la kulör/
+blanc = bianco [agg] /blã/
+noir = nero [agg] /nuàr/
+vert = verde [agg] /vèr/
+jaune = giallo [agg] /jon/
+gris = grigio [agg] /grì/
+marron = marrone [agg] /marõ/
+blond = biondo [agg] /blõ/
+brun = castano scuro, moro [agg] /brẽ/
+mince = magro, snello [agg] /mẽs/
+gros = grosso, grasso [agg] /gro/
+long = lungo [agg] /lõ/
+court = corto [agg] /kur/
+les lunettes = gli occhiali [pl] /le lünèt/
+la barbe = la barba [f] /la barb/
+
+### Frasi
+De quelle couleur sont tes yeux ? = Di che colore sono i tuoi occhi?
+J'ai les yeux marron. = Ho gli occhi marroni.
+Il est brun et il a une barbe noire. = È moro e ha la barba nera.
+Elle a les cheveux longs et blonds. = Ha i capelli lunghi e biondi.
+Mon chat est blanc et gris. = Il mio gatto è bianco e grigio.
+La grand-mère a des lunettes rouges. = La nonna ha gli occhiali rossi.
+C'est un grand homme mince. = È un uomo alto e magro.
+
+### Esercizi
+? Femminile di «blanc» {blanche | blance | blanque}
+? Des yeux ___ (marroni) {marron | marrons | marronnes} // marron non cambia mai.
+? Elle a ___ cheveux noirs. {les | ses la | des de} = Ha i capelli neri.
+? «mince» vuol dire… {magro | grosso | corto}
+> Scrivi «una casa bianca» → une maison blanche
+> Scrivi «gli occhi verdi» → les yeux verts
+~ Il a les cheveux courts et gris. = Ha i capelli corti e grigi.
+@ Ma sœur est blonde et elle a les yeux verts. → Di che colore sono i suoi occhi? {verdi | blu | marroni} = Mia sorella è bionda e ha gli occhi verdi.
+% La porte est verte. = La porta è verde.
+
+### Traduci
+J'ai les cheveux noirs. = Ho i capelli neri.
+La voiture est grise. = La macchina è grigia.
+Il a une longue barbe blanche. = Ha una lunga barba bianca. // Al femminile long diventa longue.
+Les fleurs sont jaunes. = I fiori sono gialli.
+Tu as des lunettes ? = Hai gli occhiali?
+Elle est brune et mince. = Lei è mora e magra.
+
+### Vivo
+- Gioco (15 min): descrivi un personaggio famoso senza nominarlo: colori, capelli, statura.
+- Ascolto (15 min): video «décrire une personne».
+
+## Giorno 21 | Ripasso della settimana
+obiettivo: Leggere la descrizione di una famiglia.
+
+### Lettura | La famille de Julie | La famiglia di Julie
+Voici une photo de ma famille. = Ecco una foto della mia famiglia.
+Nous habitons dans une petite maison avec un jardin. = Abitiamo in una piccola casa con giardino.
+Mon père s'appelle Louis. Il est grand et il a une barbe grise. = Mio padre si chiama Louis. È alto e ha la barba grigia.
+Ma mère s'appelle Claire. Elle est médecin. = Mia madre si chiama Claire. Fa il medico.
+J'ai un frère. Il a douze ans et il est très drôle. = Ho un fratello. Ha dodici anni ed è molto simpatico.
+Ma grand-mère est vieille, mais elle est heureuse. = Mia nonna è anziana, ma è felice.
+Il y a aussi notre chien, Filou. Il est noir et blanc. = C'è anche il nostro cane, Filou. È nero e bianco.
+
+### Domande
+? Che cosa c'è davanti o intorno alla casa? {un giardino | il mare | un bar}
+? Che lavoro fa la madre? {medico | professoressa | commessa}
+? Quanti anni ha il fratello? {12 | 20 | 2}
+? Di che colore è il cane? {nero e bianco | grigio | marrone}
+
+### Traduci
+Voici une photo de mes parents. = Ecco una foto dei miei genitori.
+Mon frère a les yeux bleus. = Mio fratello ha gli occhi blu.
+Il y a une nouvelle chaise dans la chambre. = C'è una sedia nuova in camera.
+Ce sont les enfants de ma tante. = Sono i figli di mia zia.
+Sa maison est jolie mais petite. = La sua casa è graziosa ma piccola.
+Le vieux chien est sous l'arbre. = Il vecchio cane è sotto l'albero.
+
+### Vivo
+- Scrivi (20 min): descrivi la tua famiglia in dieci righe, con colori e aggettivi.
+- Parlato (10 min): leggi il testo ad alta voce e registrati.
