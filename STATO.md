@@ -5,8 +5,8 @@
   obiettivo B2; repository separato dal russo. L'app va fatta **tutta e
   completa**, con le stesse sezioni di quella russa e copertina francese.
 - **Funzioni:** complete (corso, pratica, teoria, tutor Chloé, grafica).
-- **Corso scritto:** moduli 1-9 (giorni 1-252, `s01`-`s36`).
-- **Da scrivere:** giorni 253-365, un modulo alla volta, da `corso/s37.txt`,
+- **Corso scritto:** moduli 1-10 (giorni 1-280, `s01`-`s40`).
+- **Da scrivere:** giorni 281-365, un modulo alla volta, da `corso/s41.txt`,
   seguendo `corso/PROGRAMMA.md` e `corso/FORMATO.md`. Per arrivare al B2
   servono circa 4000 parole: 12-15 per lezione. Dal B1 la lezione può essere
   in parte in francese, e le letture si allungano.
