@@ -99,6 +99,7 @@ Domande: **Comment tu t'appelles ?** — **Comment vous appelez-vous ?**
 je m'appelle = mi chiamo [espr] /jë mapèl/
 tu t'appelles = ti chiami [espr] /tü tapèl/
 il s'appelle = lui si chiama [espr] /il sapèl/
+s'appeler = chiamarsi [v] /saplé/
 j'habite = abito [espr] /jabìt/
 tu habites = abiti [espr] /tü abìt/
 je viens de = vengo da [espr] /jë vjẽ dë/
@@ -110,9 +111,6 @@ mais = ma [cong] /mè/
 maintenant = adesso [avv] /mẽtnã/
 ici = qui [avv] /issì/
 là = lì [avv] /la/
-
-### Verbi
-s'appeler = chiamarsi | présent: m'appelle, t'appelles, s'appelle, nous appelons, vous appelez, s'appellent
 
 ### Frasi
 Bonjour, je m'appelle Marc. = Buongiorno, mi chiamo Marc.
@@ -174,6 +172,7 @@ breve: In francese il pronome soggetto è obbligatorio.
 **elles** solo per gruppi tutti femminili; se c'è almeno un uomo, **ils**.
 
 ### Parole
+être = essere [v] /ètr/
 nous = noi [pron] /nu/
 on = noi (familiare), si [pron] /õ/
 ils = essi, loro [pron] /il/
@@ -188,9 +187,6 @@ seul = solo [agg] /söl/
 ensemble = insieme [avv] /ãsãbl/
 encore = ancora [avv] /ãkòr/
 déjà = già [avv] /dejà/
-
-### Verbi
-être = essere | présent: suis, es, est, sommes, êtes, sont
 
 ### Frasi
 Je suis à la maison. = Sono a casa.
@@ -325,6 +321,7 @@ breve: L'età, la fame e la sete si esprimono con avoir.
 In francese **ans** non si può omettere: mai «j'ai vingt» da solo.
 
 ### Parole
+avoir = avere [v] /avuàr/
 j'ai = ho [espr] /jé/
 un an = un anno [m] /ẽn ã/
 quel âge = che età [espr] /kel aj/
@@ -339,9 +336,6 @@ un vélo = una bicicletta [m] /ẽ velò/
 un problème = un problema [m] /ẽ problèm/
 un peu = un po' [avv] /ẽ pö/
 vingt = venti [num] /vẽ/
-
-### Verbi
-avoir = avere | présent: ai, as, a, avons, avez, ont
 
 ### Frasi
 J'ai vingt ans. = Ho vent'anni.

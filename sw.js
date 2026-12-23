@@ -3,8 +3,9 @@
 // risponde in fretta, la copia in cache. Le immagini: prima la cache.
 // Il dominio andrisis2.github.io è condiviso con altre app: si toccano SOLO le
 // cache che iniziano con «francese-».
-const CACHE = "francese-v1";
-const FILE = ["./", "./index.html", "./app.js", "./app.css", "./corso.json", "./manifest.json", "./icon.png"];
+const CACHE = "francese-v2";
+const FILE = ["./", "./index.html", "./app.css", "./base.js", "./sessioni.js", "./spiega.js", "./pratica.js", "./teoria.js",
+  "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icon.png", "./splash.jpg", "./chloe.jpg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE)
@@ -25,7 +26,7 @@ self.addEventListener("fetch", e => {
   const dallaCache = () => caches.open(CACHE).then(c =>
     c.match(req, { ignoreSearch: true }).then(r => r || (req.mode === "navigate" ? c.match("./index.html") : undefined)));
 
-  if (/\.png$/.test(url.pathname)) {
+  if (/\.(png|jpg)$/.test(url.pathname)) {
     e.respondWith(dallaCache().then(r => r || fetch(req)));
     return;
   }

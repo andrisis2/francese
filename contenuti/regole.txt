@@ -1,0 +1,954 @@
+## etre_avoir | A1 | 9 | Essere e avere (être, avoir)
+I due verbi più usati: servono anche per costruire il passato.
+
+| | être | avoir |
+|---|---|---|
+| je | **suis** | **j'ai** |
+| tu | **es** | **as** |
+| il, elle, on | **est** | **a** |
+| nous | **sommes** | **avons** |
+| vous | **êtes** | **avez** |
+| ils, elles | **sont** | **ont** |
+
+> Attenzione: l'età, la fame, la sete, il freddo si dicono con **avoir**, come in italiano: **j'ai vingt ans**, **j'ai faim**.
+
+Il pronome soggetto è **obbligatorio**: non si dice «suis italien» ma **je suis italien**.
+### drill
+? Je ___ italien. {suis | es | ai} = Sono italiano.
+? Tu ___ quel âge ? {as | es | a} = Quanti anni hai? // l'età si dice con avoir
+? Elle ___ très gentille. {est | es | a} = Lei è molto gentile.
+? Nous ___ faim. {avons | sommes | ont} = Abbiamo fame.
+? Vous ___ français ? {êtes | avez | sont} = Siete francesi?
+? Ils ___ un chien. {ont | sont | a} = Hanno un cane.
+? J'___ deux frères. {ai | as | suis} = Ho due fratelli.
+? On ___ prêts. {est | a | sont} = Siamo pronti. // on vuole il verbo alla terza singolare
+? Elles ___ à la maison. {sont | ont | est} = Loro sono a casa.
+? Il ___ froid. {a | est | as} = Lui ha freddo.
+
+## articoli | A1 | 15 | Gli articoli
+| | maschile | femminile | plurale |
+|---|---|---|---|
+| determinativo | **le** | **la** | **les** |
+| indeterminativo | **un** | **une** | **des** |
+
+- Davanti a vocale o h muta, **le** e **la** diventano **l'**: **l'ami**, **l'école**, **l'hôtel**.
+- **Des** si traduce spesso con «dei, delle», ma va detto anche quando in italiano non mettiamo nulla: **j'ai des amis** (ho amici).
+- Il genere non coincide sempre con l'italiano: **la mer**, **le mer** no; **le lait**, **la dent**, **la fleur**, **le sel**.
+
+> Impara ogni parola con il suo articolo.
+### drill
+? ___ maison est grande. {La | Le | Les} = La casa è grande.
+? ___ garçon joue. {Le | La | Des} = Il ragazzo gioca.
+? J'habite près de ___ école. {l' | la | le} = Abito vicino alla scuola. // davanti a vocale si elide
+? Il y a ___ enfants dans la rue. {des | un | le} = Ci sono bambini per strada.
+? C'est ___ belle ville. {une | un | des} = È una bella città.
+? ___ fleurs sont rouges. {Les | La | Le} = I fiori sono rossi.
+? J'ai ___ frère. {un | une | des} = Ho un fratello.
+? ___ mer est calme. {La | Le | Les} = Il mare è calmo. // mer è femminile
+? ___ lait est froid. {Le | La | Les} = Il latte è freddo.
+? ___ fleur est jolie. {La | Le | Un} = Il fiore è carino. // fleur è femminile
+
+## possessivi | A1 | 17 | I possessivi
+| | maschile | femminile | plurale |
+|---|---|---|---|
+| mio | **mon** | **ma** | **mes** |
+| tuo | **ton** | **ta** | **tes** |
+| suo | **son** | **sa** | **ses** |
+| nostro | **notre** | **notre** | **nos** |
+| vostro | **votre** | **votre** | **vos** |
+| loro | **leur** | **leur** | **leurs** |
+
+- Niente articolo davanti: **ma mère**, non «la ma mère».
+- Davanti a un femminile che comincia per vocale si usa **mon, ton, son**: **mon amie**, **son école**.
+- **Son / sa / ses** concordano con la cosa posseduta, non con il possessore: **sa voiture** = la macchina di lui o di lei.
+### drill
+? C'est ___ père. {mon | ma | mes} = È mio padre.
+? Voici ___ sœur. {ma | mon | mes} = Ecco mia sorella.
+? Ce sont ___ parents. {mes | mon | ma} = Sono i miei genitori.
+? C'est ___ amie Julie. {mon | ma | mes} = È la mia amica Julie. // amie comincia per vocale
+? Paul et ___ mère. {sa | son | ses} = Paul e sua madre.
+? Marie et ___ chien. {son | sa | ses} = Marie e il suo cane.
+? Nous aimons ___ maison. {notre | nos | votre} = Amiamo la nostra casa.
+? Les Dubois et ___ enfants. {leurs | leur | ses} = I Dubois e i loro figli.
+? Où sont ___ clés ? {tes | ta | ton} = Dove sono le tue chiavi?
+? Monsieur, c'est ___ sac ? {votre | vos | notre} = Signore, è la sua borsa?
+
+## plurale | A1 | 18 | Il plurale
+Di regola si aggiunge **-s**, che **non si pronuncia**: è l'articolo a far capire il plurale (**le chat / les chats**).
+
+| singolare | plurale | esempio |
+|---|---|---|
+| -s, -x, -z | invariato | un bras, des bras |
+| -au, -eau, -eu | + x | un bateau, des bateaux |
+| -al | -aux | un journal, des journaux |
+
+- Alcuni irregolari: **un œil, des yeux** · **monsieur, messieurs** · **madame, mesdames**.
+- Alcuni in **-ou** vogliono **-x**: **des bijoux, des genoux**.
+### drill
+? un livre → des ___ {livres | livre | livreaux} = dei libri
+? un gâteau → des ___ {gâteaux | gâteaus | gâteau} = delle torte
+? un animal → des ___ {animaux | animals | animales} = degli animali
+? un journal → des ___ {journaux | journals | journeaux} = dei giornali
+? un prix → des ___ {prix | prixs | prices} = dei prezzi
+? un œil → des ___ {yeux | œils | œux} = degli occhi
+? un bureau → des ___ {bureaux | bureaus | bureau} = degli uffici
+? un jeu → des ___ {jeux | jeus | jeu} = dei giochi
+? un genou → des ___ {genoux | genous | genoues} = delle ginocchia
+? un pays → des ___ {pays | payss | payx} = dei paesi
+
+## aggettivi | A1 | 19 | L'accordo degli aggettivi
+Il femminile si fa di solito aggiungendo **-e**; il plurale aggiungendo **-s**.
+
+| maschile | femminile |
+|---|---|
+| petit | **petite** |
+| rouge | **rouge** (invariato) |
+| heureux | **heureuse** |
+| sportif | **sportive** |
+| premier | **première** |
+| italien | **italienne** |
+| bon | **bonne** |
+| blanc | **blanche** |
+| beau | **belle** |
+| nouveau | **nouvelle** |
+| vieux | **vieille** |
+
+- La **-e** fa sentire la consonante finale: **petit** (peti) / **petite** (petit).
+- La maggior parte segue il nome; **beau, bon, grand, petit, jeune, vieux, nouveau, joli** lo precedono.
+### drill
+? Une ___ fille. {petite | petit | petits} = Una bambina piccola.
+? Elle est ___. {italienne | italien | italiene} = È italiana.
+? Une femme ___. {heureuse | heureux | heureuxe} = Una donna felice.
+? Une ___ voiture. {belle | beau | bel} = Una bella macchina.
+? Une chemise ___. {blanche | blanc | blance} = Una camicia bianca.
+? C'est une ___ idée. {bonne | bon | bone} = È una buona idea.
+? Une ___ maison. {vieille | vieux | vieuse} = Una vecchia casa.
+? Des chaussures ___. {noires | noire | noirs} = Delle scarpe nere.
+? Ma ___ année à Paris. {première | premier | premiere} = Il mio primo anno a Parigi.
+? Elle est très ___. {sportive | sportif | sportife} = È molto sportiva.
+
+## presente_er | A1 | 22 | Il presente dei verbi in -er
+Si toglie **-er** e si aggiungono: **-e, -es, -e, -ons, -ez, -ent**.
+
+| parler | |
+|---|---|
+| je | parl**e** |
+| tu | parl**es** |
+| il, elle | parl**e** |
+| nous | parl**ons** |
+| vous | parl**ez** |
+| ils, elles | parl**ent** |
+
+- **-e, -es, -e, -ent** sono **muti**: quattro forme si pronunciano uguali.
+- **manger** → nous **mangeons**; **commencer** → nous **commençons**.
+- **acheter** → j'**achète**; **appeler** → j'**appelle**.
+- **Aller** finisce in -er ma è irregolare.
+### drill
+? Tu ___ français ? {parles | parle | parlez} = Parli francese?
+? Nous ___ à Rome. {habitons | habitez | habitent} = Abitiamo a Roma.
+? Ils ___ la télé. {regardent | regarde | regardons} = Guardano la TV.
+? Vous ___ où ? {travaillez | travaillons | travaillent} = Dove lavorate?
+? J'___ la musique. {aime | aimes | aiment} = Mi piace la musica.
+? Elle ___ le dîner. {prépare | prépares | préparent} = Prepara la cena.
+? Nous ___ à midi. {mangeons | mangons | mangez} = Mangiamo a mezzogiorno. // la e conserva il suono
+? Nous ___ demain. {commençons | commencons | commencez} = Cominciamo domani.
+? J'___ du pain. {achète | achete | achètes} = Compro il pane.
+? Tu t'___ comment ? {appelles | appeles | appelle} = Come ti chiami?
+
+## negazione | A1 | 23 | La negazione
+La negazione circonda il verbo: **ne … pas**.
+
+- **Je ne parle pas** italien. = Non parlo italiano.
+- Davanti a vocale: **n'** → **Il n'est pas** là.
+- Dopo la negazione **un, une, des, du** diventano **de**: **Je n'ai pas de voiture.**
+- Ma con **être** restano: **Ce n'est pas un chien.**
+- Altre negazioni: **ne … jamais** (mai), **ne … plus** (non più), **ne … rien** (niente), **ne … personne** (nessuno).
+
+> Parlando, il **ne** spesso sparisce: **J'sais pas.** Nello scritto va messo.
+### drill
+? Je ___ parle pas anglais. {ne | n' | pas} = Non parlo inglese.
+? Il ___ est pas là. {n' | ne | non} = Non è qui.
+? Je n'ai pas ___ frère. {de | un | des} = Non ho un fratello. // dopo la negazione un diventa de
+? Ce n'est pas ___ problème. {un | de | d'} = Non è un problema. // con être l'articolo resta
+? Nous ne mangeons ___ de viande. {jamais | pas jamais | non} = Non mangiamo mai carne.
+? Il n'y a ___ de pain. {plus | non | pas plus de} = Non c'è più pane.
+? Je ne vois ___. {rien | pas rien | aucun} = Non vedo niente.
+? Elle ne connaît ___ ici. {personne | rien pas | nul pas} = Non conosce nessuno qui.
+? Tu n'aimes pas ___ café ? {le | de | du} = Non ti piace il caffè? // con aimer l'articolo resta
+? On n'a pas ___ argent. {d' | de | l'} = Non abbiamo soldi.
+
+## domande | A1 | 24 | Fare domande
+Tre modi, dal più familiare al più formale:
+
+- intonazione: **Tu viens ?**
+- con **est-ce que**: **Est-ce que tu viens ?**
+- inversione: **Viens-tu ?**
+
+| parola | significato |
+|---|---|
+| **qui** | chi |
+| **que, qu'est-ce que** | che cosa |
+| **où** | dove |
+| **quand** | quando |
+| **comment** | come |
+| **pourquoi** | perché |
+| **combien (de)** | quanto |
+| **quel, quelle** | quale |
+
+> Alla domanda **pourquoi ?** si risponde con **parce que**.
+### drill
+? ___ tu habites ? {Où | Qui | Quel} = Dove abiti?
+? ___ est-ce ? {Qui | Où | Combien} = Chi è?
+? ___ tu t'appelles ? {Comment | Combien | Quel} = Come ti chiami?
+? ___ heure est-il ? {Quelle | Quel | Comment} = Che ora è?
+? ___ ça coûte ? {Combien | Comment | Quand} = Quanto costa?
+? ___ tu pars ? — Demain. {Quand | Où | Pourquoi} = Quando parti? — Domani.
+? ___ tu ris ? — Parce que c'est drôle. {Pourquoi | Parce que | Comment} = Perché ridi?
+? ___ que tu veux ? {Qu'est-ce | Est-ce | Quoi est} = Che cosa vuoi?
+? ___ vous parlez italien ? {Est-ce que | Qu'est-ce que | Qui est-ce} = Parla italiano?
+? Tu as ___ de frères ? {combien | comment | quel} = Quanti fratelli hai?
+
+## paesi | A1 | 25 | Città e paesi: à, en, au, aux
+| dove | con | esempio |
+|---|---|---|
+| città | **à** | à Paris, à Rome |
+| paese femminile (in -e) | **en** | en France, en Italie |
+| paese maschile | **au** | au Japon, au Portugal |
+| paese plurale | **aux** | aux États-Unis |
+
+- Vale sia per «in» sia per «a» (moto e stato): **je vais en Espagne**.
+- Provenienza: **de** (città, femminili) e **du / des** (maschili, plurali): **je viens d'Italie**, **du Canada**.
+- Paesi maschili che cominciano per vocale vogliono **en**: **en Iran**.
+### drill
+? J'habite ___ Milan. {à | en | au} = Abito a Milano.
+? Nous allons ___ France. {en | à | au} = Andiamo in Francia.
+? Il travaille ___ Japon. {au | en | à} = Lavora in Giappone.
+? Elle vit ___ États-Unis. {aux | au | en} = Vive negli Stati Uniti.
+? Tu vas ___ Italie ? {en | au | à} = Vai in Italia?
+? Je viens ___ Canada. {du | de | au} = Vengo dal Canada.
+? Ils viennent ___ Espagne. {d' | du | de l'} = Vengono dalla Spagna.
+? On part ___ Portugal. {au | en | à} = Partiamo per il Portogallo.
+? Ma tante habite ___ Belgique. {en | au | à la} = Mia zia abita in Belgio. // la Belgique è femminile
+? Il arrive ___ Londres. {de | du | à la} = Arriva da Londra.
+
+## ir_partir | A1 | 31 | I verbi in -ir: finir e partir
+Due famiglie diverse.
+
+| | finir (con -iss-) | partir |
+|---|---|---|
+| je | fin**is** | par**s** |
+| tu | fin**is** | par**s** |
+| il | fin**it** | par**t** |
+| nous | fin**issons** | part**ons** |
+| vous | fin**issez** | part**ez** |
+| ils | fin**issent** | part**ent** |
+
+- Come **finir**: choisir, réussir, grandir, réfléchir, remplir.
+- Come **partir**: sortir, dormir, sentir, servir, mentir.
+### drill
+? Je ___ à six heures. {finis | finit | finisse} = Finisco alle sei.
+? Nous ___ un film. {choisissons | choisons | choisissez} = Scegliamo un film.
+? Le train ___ à midi. {part | pars | partit} = Il treno parte a mezzogiorno.
+? Les enfants ___. {dorment | dormissent | dort} = I bambini dormono.
+? Tu ___ ce soir ? {sors | sort | sortis} = Esci stasera?
+? Vous ___ bientôt ? {partez | partissez | partent} = Partite presto?
+? Elle ___ toujours. {réussit | réussie | réussis} = Lei riesce sempre.
+? Ils ___ vite. {grandissent | grandent | grandit} = Crescono in fretta.
+? Ça ___ bon. {sent | sens | sentit} = Ha un buon odore.
+? Nous ___ tard. {sortons | sortissons | sortez} = Usciamo tardi.
+
+## riflessivi | A1 | 38 | I verbi riflessivi
+Il pronome va davanti al verbo: **me, te, se, nous, vous, se**.
+
+| se lever | |
+|---|---|
+| je | **me** lève |
+| tu | **te** lèves |
+| il, elle | **se** lève |
+| nous | **nous** levons |
+| vous | **vous** levez |
+| ils, elles | **se** lèvent |
+
+- Davanti a vocale: **m', t', s'** → **je m'appelle**.
+- Negazione: **je ne me lève pas**.
+- All'infinito il pronome segue la persona: **je vais me coucher**.
+- Alcuni sono riflessivi solo in francese o solo in italiano: **se promener** (passeggiare), **rester** (rimanersene).
+### drill
+? Je ___ lève à sept heures. {me | te | se} = Mi alzo alle sette.
+? Tu ___ appelles comment ? {t' | te | s'} = Come ti chiami?
+? Il ___ couche tard. {se | me | le} = Va a letto tardi.
+? Nous ___ promenons. {nous | se | vous} = Passeggiamo.
+? Vous ___ reposez ? {vous | nous | se} = Vi riposate?
+? Elles ___ habillent. {s' | se | les} = Si vestono.
+? Je ne ___ souviens pas. {me | se | te} = Non mi ricordo.
+? Je vais ___ doucher. {me | se | te} = Vado a farmi la doccia.
+? Le matin, on ___ dépêche. {se | nous | on} = La mattina ci sbrighiamo.
+? Tu vas ___ ennuyer. {t' | s' | te} = Ti annoierai.
+
+## partitivi | A1 | 44 | I partitivi: du, de la, de l', des
+Indicano una quantità non precisata: in italiano spesso non mettiamo niente.
+
+| | |
+|---|---|
+| **du** pain | pane (masch.) |
+| **de la** soupe | zuppa (femm.) |
+| **de l'** eau | acqua (vocale) |
+| **des** fruits | frutta, frutti (plur.) |
+
+- Dopo una **quantità** si usa solo **de**: **un kilo de pommes**, **beaucoup de lait**, **un peu de sel**.
+- Dopo la **negazione** pure: **je ne bois pas de vin**.
+- Con **aimer, adorer, détester** si usa l'articolo determinativo: **j'aime le fromage**.
+### drill
+? Je voudrais ___ pain. {du | de la | des} = Vorrei del pane.
+? Tu veux ___ soupe ? {de la | du | de} = Vuoi della zuppa?
+? Elle boit ___ eau. {de l' | du | de la} = Beve acqua.
+? Nous achetons ___ pommes. {des | du | de la} = Compriamo mele.
+? Un litre ___ lait. {de | du | de la} = Un litro di latte.
+? Beaucoup ___ amis. {d' | des | de les} = Molti amici.
+? Je ne mange pas ___ viande. {de | de la | la} = Non mangio carne.
+? J'adore ___ chocolat. {le | du | de} = Adoro il cioccolato.
+? Un peu ___ sucre. {de | du | des} = Un po' di zucchero.
+? Il prend ___ café le matin. {du | de la | de} = La mattina prende il caffè.
+
+## aller_venir | A1 | 51 | Aller, venir e le preposizioni articolate
+| | aller | venir |
+|---|---|---|
+| je | **vais** | **viens** |
+| tu | **vas** | **viens** |
+| il | **va** | **vient** |
+| nous | **allons** | **venons** |
+| vous | **allez** | **venez** |
+| ils | **vont** | **viennent** |
+
+| | le | la | l' | les |
+|---|---|---|---|---|
+| à | **au** | à la | à l' | **aux** |
+| de | **du** | de la | de l' | **des** |
+
+- **aller + infinito** = futuro vicino: **je vais partir**.
+- **venir de + infinito** = appena: **je viens d'arriver**.
+### drill
+? Je ___ au cinéma. {vais | va | allez} = Vado al cinema.
+? Tu ___ d'où ? {viens | vient | venez} = Da dove vieni?
+? Nous allons ___ marché. {au | à le | à la} = Andiamo al mercato.
+? Elle va ___ plage. {à la | au | aux} = Va in spiaggia.
+? Il va ___ toilettes. {aux | au | à les} = Va in bagno.
+? Je viens ___ bureau. {du | de le | de la} = Vengo dall'ufficio.
+? Ils ___ de Lyon. {viennent | venent | venons} = Vengono da Lione.
+? Vous allez ___ école. {à l' | au | à la} = Andate a scuola.
+? Je ___ manger. {vais | vas | viens à} = Sto per mangiare.
+? On vient ___ finir. {de | à | pour} = Abbiamo appena finito.
+
+## imperativo | A1 | 53 | L'imperativo
+Si usa la forma del presente senza soggetto: **tu**, **nous**, **vous**.
+
+| | tu | nous | vous |
+|---|---|---|---|
+| tourner | **tourne** | **tournons** | **tournez** |
+| finir | **finis** | **finissons** | **finissez** |
+| prendre | **prends** | **prenons** | **prenez** |
+
+- I verbi in **-er** (e **aller**) perdono la **-s** al **tu**: **regarde !**
+- Irregolari: **sois, soyons, soyez** (être); **aie, ayons, ayez** (avoir).
+- Negativo: **ne tourne pas**.
+- Riflessivi: **lève-toi**, ma **ne te lève pas**.
+### drill
+? ___ à droite ! (vous) {Tournez | Tourner | Tournes} = Girate a destra!
+? ___ la porte, s'il te plaît. {Ferme | Fermes | Fermer} = Chiudi la porta, per favore.
+? ___ tout droit. (vous) {Continuez | Continue | Continuons} = Prosegua dritto.
+? ___ ! On est en retard. (nous) {Partons | Partez | Pars} = Andiamo! Siamo in ritardo.
+? Ne ___ pas peur. (vous) {ayez | avez | soyez} = Non abbiate paura.
+? ___ sage ! (tu) {Sois | Es | Aie} = Fai il bravo!
+? ___-toi ! {Lève | Lèves | Lever} = Alzati!
+? Ne ___ pas trop vite. (tu) {mange | manges | manger} = Non mangiare troppo in fretta.
+? ___ la première rue. (vous) {Prenez | Prennez | Prendez} = Prendete la prima strada.
+? ___ une minute. (tu) {Attends | Attend | Attendez} = Aspetta un minuto.
+
+## modali | A2 | 57 | Potere, volere, dovere
+| | pouvoir | vouloir | devoir |
+|---|---|---|---|
+| je | **peux** | **veux** | **dois** |
+| tu | **peux** | **veux** | **dois** |
+| il | **peut** | **veut** | **doit** |
+| nous | **pouvons** | **voulons** | **devons** |
+| vous | **pouvez** | **voulez** | **devez** |
+| ils | **peuvent** | **veulent** | **doivent** |
+
+- Sono seguiti dall'infinito: **je dois partir**.
+- **Il faut + infinito** = bisogna: **il faut réserver**.
+- **Savoir** = saper fare (**je sais nager**); **pouvoir** = avere la possibilità.
+- Per chiedere con garbo: **je voudrais**, **pourriez-vous… ?**
+### drill
+? Je ne ___ pas venir. {peux | peut | pouvez} = Non posso venire.
+? Tu ___ un café ? {veux | veut | voulez} = Vuoi un caffè?
+? Elle ___ travailler demain. {doit | dois | doivent} = Deve lavorare domani.
+? Nous ___ entrer ? {pouvons | peuvons | pouvez} = Possiamo entrare?
+? Ils ___ partir. {veulent | voulent | veut} = Vogliono partire.
+? Il ___ faire attention. {faut | doit | fault} = Bisogna fare attenzione.
+? Vous ___ payer à la caisse. {devez | devoir | doivez} = Dovete pagare alla cassa.
+? Je ___ nager. {sais | peux de | connais} = So nuotare.
+? Ils ___ rester. {peuvent | pouvent | pouvons} = Possono restare.
+? Je ___ un renseignement, s'il vous plaît. {voudrais | veux de | voulais à} = Vorrei un'informazione.
+
+## jouer_faire | A2 | 65 | Sport e strumenti: jouer à, jouer de, faire de
+- **jouer à** + gioco o sport con le regole: **jouer au foot, aux cartes**.
+- **jouer de** + strumento: **jouer du piano, de la guitare**.
+- **faire de** + attività: **faire du vélo, de la natation**.
+- Con la negazione resta solo **de**: **je ne fais pas de sport**.
+
+| faire | |
+|---|---|
+| je, tu | **fais** |
+| il | **fait** |
+| nous | **faisons** |
+| vous | **faites** |
+| ils | **font** |
+### drill
+? Je joue ___ tennis. {au | du | de} = Gioco a tennis.
+? Elle joue ___ violon. {du | au | le} = Suona il violino.
+? Nous faisons ___ natation. {de la | à la | la} = Facciamo nuoto.
+? Ils jouent ___ cartes. {aux | des | les} = Giocano a carte.
+? Tu joues ___ guitare ? {de la | à la | la} = Suoni la chitarra?
+? Il fait ___ vélo. {du | au | le} = Va in bicicletta.
+? Vous ___ du sport ? {faites | faisez | font} = Fate sport?
+? Je ne fais pas ___ ski. {de | du | au} = Non scio.
+? Mes amis ___ de la danse. {font | faisent | fait} = I miei amici fanno danza.
+? On joue ___ échecs. {aux | des | à les} = Giochiamo a scacchi.
+
+## dimostrativi | A2 | 68 | Questo e quale: ce, cette, ces, quel
+| | maschile | femminile | plurale |
+|---|---|---|---|
+| questo | **ce** (**cet** davanti a vocale) | **cette** | **ces** |
+| quale | **quel** | **quelle** | **quels, quelles** |
+
+- **ce livre**, **cet homme**, **cette femme**, **ces enfants**.
+- Per distinguere: **ce livre-ci** (questo qui), **ce livre-là** (quello là).
+- Pronomi: **celui, celle, ceux, celles**: **Lequel ? — Celui-ci.**
+### drill
+? ___ garçon est drôle. {Ce | Cet | Cette} = Questo ragazzo è buffo.
+? ___ hôtel est complet. {Cet | Ce | Cette} = Quest'albergo è pieno. // h muta
+? ___ robe est jolie. {Cette | Ce | Cet} = Questo vestito è carino.
+? ___ chaussures sont chères. {Ces | Ce | Cettes} = Queste scarpe sono care.
+? ___ âge as-tu ? {Quel | Quelle | Quels} = Che età hai?
+? ___ langues parlez-vous ? {Quelles | Quels | Quelle} = Quali lingue parla?
+? Je regarde ___ arbre. {cet | ce | cette} = Guardo quest'albero.
+? Quelle valise ? — ___-ci. {Celle | Celui | Ceux} = Quale valigia? — Questa.
+? Ce manteau ou ___-là ? {celui | celle | ceux} = Questo cappotto o quello?
+? ___ jour sommes-nous ? {Quel | Quelle | Qu'est} = Che giorno è?
+
+## comparativo | A2 | 73 | Comparativo e superlativo
+| | aggettivo / avverbio | nome |
+|---|---|---|
+| più | **plus … que** | **plus de … que** |
+| meno | **moins … que** | **moins de … que** |
+| uguale | **aussi … que** | **autant de … que** |
+
+- Irregolari: **bon → meilleur**; **bien → mieux**; **mauvais → pire** (o plus mauvais).
+- Superlativo: **le / la / les** + plus, moins: **la plus belle ville du monde** (**de**, non «in»).
+### drill
+? Paul est ___ grand que Marie. {plus | plus de | le plus} = Paul è più alto di Marie.
+? Elle travaille ___ que moi. {moins | moins de | le moins} = Lavora meno di me.
+? Il est ___ grand que son père. {aussi | autant | autant de} = È alto quanto suo padre.
+? J'ai ___ de temps que toi. {plus | très | aussi} = Ho più tempo di te.
+? Ce gâteau est ___ que l'autre. {meilleur | plus bon | mieux} = Questa torta è più buona dell'altra.
+? Tu chantes ___ que moi. {mieux | meilleur | plus bien} = Canti meglio di me.
+? C'est la ville la plus belle ___ monde. {du | dans le | au} = È la città più bella del mondo.
+? Il y a ___ de monde qu'hier. {autant | aussi | si} = C'è tanta gente quanta ieri.
+? C'est le film ___ intéressant de l'année. {le moins | moins | le moindre} = È il film meno interessante dell'anno.
+? Aujourd'hui, c'est encore ___. {pire | plus pire | le pire que} = Oggi è ancora peggio.
+
+## cod_coi | A2 | 75 | I pronomi: le, la, les, lui, leur
+| | mi | ti | lo/la | gli/le | ci | vi | li/le | a loro |
+|---|---|---|---|---|---|---|---|---|
+| diretto | me | te | **le, la** | | nous | vous | **les** | |
+| indiretto | me | te | | **lui** | nous | vous | | **leur** |
+
+- Vanno **davanti** al verbo: **je le vois**, **je lui parle**.
+- Con l'infinito, davanti all'infinito: **je vais le faire**.
+- Si usa il diretto con **regarder, écouter, attendre, aider, remercier**; l'indiretto con **parler à, téléphoner à, écrire à, répondre à, demander à**.
+- All'imperativo affermativo vanno dopo: **donne-le-moi**.
+### drill
+? Ce film ? Je ___ connais. {le | lui | la} = Quel film? Lo conosco.
+? Marie ? Je ___ vois demain. {la | lui | le} = Marie? La vedo domani.
+? Tes clés ? Je ___ cherche. {les | leur | le} = Le tue chiavi? Le sto cercando.
+? Paul ? Je ___ téléphone ce soir. {lui | le | la} = Paul? Gli telefono stasera.
+? Mes parents ? Je ___ écris souvent. {leur | les | lui} = I miei genitori? Scrivo loro spesso.
+? Tu peux ___ aider ? {m' | moi | à moi} = Mi puoi aiutare?
+? Je vais ___ appeler. (lei) {l' | lui | la} = Vado a chiamarla. // davanti a vocale
+? Elle ne ___ répond pas. (a lui) {lui | le | il} = Non gli risponde.
+? Regarde-___ ! (loro) {les | leur | eux} = Guardali!
+? Nous ___ remercions. (voi) {vous | votre | leur} = Vi ringraziamo.
+
+## passe_compose | A2 | 85 | Il passé composé
+**avoir** (o **être**) al presente + participio passato. È il nostro passato prossimo, ma si usa anche dove noi diremmo il passato remoto.
+
+| infinito | participio |
+|---|---|
+| parler | **parlé** |
+| finir | **fini** |
+| attendre | **attendu** |
+| avoir | **eu** |
+| être | **été** |
+| faire | **fait** |
+| prendre | **pris** |
+| voir | **vu** |
+| pouvoir | **pu** |
+| mettre | **mis** |
+
+- **Être** si usa **être** con **avoir**: **j'ai été** (sono stato).
+- La negazione circonda l'ausiliare: **je n'ai pas mangé**.
+### drill
+? Hier, j'___ travaillé. {ai | suis | as} = Ieri ho lavorato.
+? Nous avons ___ le film. {vu | voit | voyé} = Abbiamo visto il film.
+? Tu as ___ tes devoirs ? {fait | faisé | fais} = Hai fatto i compiti?
+? Il a ___ le train. {pris | prendu | prené} = Ha preso il treno.
+? Elle a ___ malade. {été | étée | êtré} = È stata malata. // être fa il passato con avoir
+? J'ai ___ peur. {eu | avu | avé} = Ho avuto paura.
+? Vous avez ___ à midi ? {fini | finé | finit} = Avete finito a mezzogiorno?
+? Ils ont ___ le bus. {attendu | attendé | attendi} = Hanno aspettato l'autobus.
+? Je n'___ pas compris. {ai | suis | as} = Non ho capito.
+? Elle a ___ son sac sur la table. {mis | mettu | metté} = Ha messo la borsa sul tavolo.
+
+## accord_etre | A2 | 87 | Il passato con être e l'accordo
+Vogliono **être** tutti i **riflessivi** e alcuni verbi di movimento o cambiamento di stato: **aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir, rentrer**.
+
+Con **être** il participio si accorda con il soggetto:
+
+- il est **allé** · elle est **allée**
+- ils sont **allés** · elles sont **allées**
+
+> Attenzione: **j'ai passé** le vacanze, ma **je suis passé** da casa. Con un complemento oggetto **sortir, monter, descendre, passer** prendono **avoir**.
+### drill
+? Elle est ___ à huit heures. {partie | parti | partis} = È partita alle otto.
+? Nous sommes ___ au cinéma. (uomini) {allés | allé | allées} = Siamo andati al cinema.
+? Mes sœurs sont ___. {arrivées | arrivés | arrivée} = Le mie sorelle sono arrivate.
+? Il ___ né en mai. {est | a | ont} = È nato a maggio.
+? J'___ sorti le chien. {ai | suis | est} = Ho portato fuori il cane. // c'è il complemento oggetto
+? Elle s'___ levée tôt. {est | a | ai} = Si è alzata presto.
+? Ils ___ restés à la maison. {sont | ont | étaient à} = Sono rimasti a casa.
+? Vous êtes ___, madame ? {venue | venu | venus} = È venuta, signora?
+? On est ___ tard. (noi, gruppo misto) {rentrés | rentré à | rentrées à} = Siamo rientrati tardi.
+? Les enfants sont ___. {tombés | tombé | tombées} = I bambini sono caduti.
+
+## imparfait | A2 | 99 | L'imparfait
+Radice della forma **nous** del presente + **-ais, -ais, -ait, -ions, -iez, -aient**. Unico irregolare: **être** (**j'étais**).
+
+| faire | |
+|---|---|
+| je, tu | fais**ais** |
+| il | fais**ait** |
+| nous | fais**ions** |
+| vous | fais**iez** |
+| ils | fais**aient** |
+
+**Imparfait** = descrizione, abitudine, situazione. **Passé composé** = fatto concluso.
+
+- **Il pleuvait quand je suis sorti.** Pioveva quando sono uscito.
+### drill
+? Quand j'___ petit, je jouais dehors. {étais | ai été | étai} = Quando ero piccolo giocavo fuori.
+? Nous ___ tous les étés en Sicile. {allions | allons | sommes allions} = Ogni estate andavamo in Sicilia.
+? Il ___ beau ce jour-là. {faisait | a fait un | faisais} = Quel giorno faceva bello.
+? Tu ___ beaucoup. {lisais | lisait | liais} = Leggevi molto.
+? Elle dormait quand le téléphone ___. {a sonné | sonnait | sonne} = Dormiva quando è squillato il telefono.
+? Ils ___ une petite maison. {avaient | avait | avions} = Avevano una casetta.
+? Vous ___ à quelle heure, d'habitude ? {mangiez | mangez hier | mangeaient} = A che ora mangiavate di solito?
+? Hier, j'___ Paul à la gare. {ai rencontré | rencontrais | rencontre} = Ieri ho incontrato Paul in stazione.
+? Avant, je ne ___ pas le café. {buvais | boivais | bois hier} = Prima non bevevo caffè.
+? Nous ___ fatigués. {étions | sommes été | étaient} = Eravamo stanchi.
+
+## y_en | A2 | 106 | I pronomi y ed en
+**Y** sostituisce un luogo o **à + cosa**: ci, vi.
+
+- **Tu vas à Paris ? — Oui, j'y vais.**
+- **Tu penses à ton examen ? — Oui, j'y pense.**
+
+**En** sostituisce **de + qualcosa** o una quantità: ne.
+
+- **Tu veux du café ? — Oui, j'en veux.**
+- **Tu as des frères ? — J'en ai deux.**
+- **Il parle de son voyage ? — Il en parle.**
+
+> Il numero si ripete dopo il verbo: **j'en ai trois** (ne ho tre).
+### drill
+? Tu vas au marché ? — Oui, j'___ vais. {y | en | le} = Vai al mercato? — Sì, ci vado.
+? Tu veux du pain ? — Oui, j'___ veux. {en | y | le} = Vuoi del pane? — Sì, ne voglio.
+? Combien d'enfants as-tu ? — J'___ ai deux. {en | y | les} = Quanti figli hai? — Ne ho due.
+? Elle habite à Nice ? — Oui, elle ___ habite. {y | en | la} = Abita a Nizza? — Sì, ci abita.
+? Vous parlez de ce film ? — Oui, nous ___ parlons. {en | y | le} = Parlate di quel film? — Sì, ne parliamo.
+? Tu penses à demain ? — Oui, j'___ pense. {y | en | lui} = Pensi a domani? — Sì, ci penso.
+? Il y a du lait ? — Non, il n'y ___ a plus. {en | y | le} = C'è latte? — No, non ce n'è più.
+? Tu as besoin de ce livre ? — Oui, j'___ ai besoin. {en | y | le} = Ti serve quel libro? — Sì, mi serve.
+? On va en Grèce. Tu ___ es déjà allé ? {y | en | la} = Andiamo in Grecia. Ci sei già stato?
+? J'ai des pommes. Tu ___ prends une ? {en | y | les} = Ho delle mele. Ne prendi una?
+
+## futur | A2 | 113 | Il futuro semplice
+Infinito + **-ai, -as, -a, -ons, -ez, -ont** (i verbi in -re perdono la e).
+
+- **je parlerai**, **tu finiras**, **il prendra**.
+
+| irregolare | radice |
+|---|---|
+| être | **ser-** |
+| avoir | **aur-** |
+| aller | **ir-** |
+| faire | **fer-** |
+| venir | **viendr-** |
+| voir | **verr-** |
+| pouvoir | **pourr-** |
+| devoir | **devr-** |
+| vouloir | **voudr-** |
+| savoir | **saur-** |
+
+> Dopo **si** ipotetico va il presente: **Si tu viens, je serai content.** Dopo **quand** va il futuro, come in italiano.
+### drill
+? Demain, je ___ tôt. {partirai | partirais | pars hier} = Domani partirò presto.
+? Il ___ beau ce week-end. {fera | faira | fait-a} = Farà bello nel fine settimana.
+? Nous ___ à la maison. {serons | êtrons | sommes-ons} = Saremo a casa.
+? Tu ___ de mes nouvelles. {auras | avras | as-ras} = Avrai mie notizie.
+? Ils ___ en train. {iront | alleront | vont-ont} = Andranno in treno.
+? Vous ___ quand ? {viendrez | venirez | venez-ez} = Quando verrete?
+? On ___. {verra | voira | voit-a} = Vedremo.
+? Je ne ___ pas venir. {pourrai | pouvrai | peux-ai} = Non potrò venire.
+? Si tu as faim, je ___ quelque chose. {préparerai | préparerais à | préparais} = Se hai fame preparerò qualcosa.
+? Quand tu ___ grand, tu comprendras. {seras | es | serais} = Quando sarai grande capirai.
+
+## conditionnel | A2 | 120 | Il condizionale presente
+Radice del futuro + desinenze dell'imperfetto: **-ais, -ais, -ait, -ions, -iez, -aient**.
+
+- cortesia: **Je voudrais…**, **Pourriez-vous… ?**
+- consiglio: **Tu devrais dormir.**
+- desiderio: **J'aimerais voyager.**
+- ipotesi: **Si** + imparfait → condizionale: **Si j'avais le temps, je viendrais.**
+
+> Dopo **si** mai il condizionale: «si j'aurais» è l'errore classico.
+### drill
+? Je ___ un thé, s'il vous plaît. {voudrais | voudrai à | veux-ais} = Vorrei un tè, per favore.
+? ___-vous m'aider ? {Pourriez | Pouvriez | Pourrez à} = Potrebbe aiutarmi?
+? Tu ___ te reposer. {devrais | devais de | doivrais} = Dovresti riposarti.
+? Si j'avais de l'argent, je ___. {voyagerais | voyagerai | voyageais} = Se avessi soldi viaggerei.
+? Si tu ___ plus tôt, tu verrais Paul. {venais | viendrais | viens-ais} = Se venissi prima vedresti Paul.
+? Nous ___ vivre à la mer. {aimerions | aimons-ions | aimerons à} = Ci piacerebbe vivere al mare.
+? Ce ___ une bonne idée. {serait | êtrait | sera-it} = Sarebbe una buona idea.
+? À ta place, j'___ le médecin. {appellerais | appellerai à | appelais à} = Al posto tuo chiamerei il medico.
+? Ils ___ venir avec nous ? {voudraient | veulraient | vouloiraient} = Vorrebbero venire con noi?
+? Il ___ partir avant midi. {faudrait | fallerait | fautrait} = Bisognerebbe partire prima di mezzogiorno.
+
+## relativi | A2 | 127 | I pronomi relativi: qui, que, où, dont
+| pronome | funzione | esempio |
+|---|---|---|
+| **qui** | soggetto | l'homme **qui** parle |
+| **que** (qu') | complemento oggetto | le film **que** j'ai vu |
+| **où** | luogo e tempo | la ville **où** je vis, le jour **où**… |
+| **dont** | sostituisce **de** + qualcosa | l'ami **dont** je t'ai parlé |
+
+- **ce qui / ce que** = ciò che: **Je ne sais pas ce que tu veux.**
+- Con **que** e il passé composé il participio si accorda: **la lettre que j'ai écrite**.
+### drill
+? La femme ___ chante est ma tante. {qui | que | dont} = La donna che canta è mia zia.
+? Le livre ___ je lis est long. {que | qui | où} = Il libro che leggo è lungo.
+? La ville ___ je suis né. {où | que | qui} = La città dove sono nato.
+? L'homme ___ je t'ai parlé. {dont | que | qui} = L'uomo di cui ti ho parlato.
+? Le jour ___ je t'ai rencontré. {où | que | quand que} = Il giorno in cui ti ho incontrato.
+? Je comprends ___ tu dis. {ce que | ce qui | que} = Capisco quello che dici.
+? Voilà ___ me plaît. {ce qui | ce que | qui} = Ecco ciò che mi piace.
+? C'est la chose ___ j'ai besoin. {dont | que | où} = È la cosa di cui ho bisogno.
+? Un ami ___ habite à Lille. {qui | qu'il | dont} = Un amico che abita a Lilla.
+? La fille ___ Paul aime. {que | qui | dont} = La ragazza che Paul ama.
+
+## doppi_pronomi | A2 | 136 | I doppi pronomi
+Ordine davanti al verbo:
+
+| 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| me, te, se, nous, vous | le, la, les | lui, leur | y | en |
+
+- **Il me le donne.** Me lo dà.
+- **Je le lui dis.** Glielo dico.
+- **Je lui en parle.** Gliene parlo.
+- Imperativo affermativo: **donne-le-moi**, **va-t'en**.
+### drill
+? Ce livre, je ___ donne. (a te) {te le | le te | tu le} = Questo libro te lo do.
+? La nouvelle, je ___ dis. (a lui) {la lui | lui la | le lui} = La notizia gliela dico.
+? Les photos, il ___ montre. (a noi) {nous les | les nous | nos les} = Le foto ce le mostra.
+? Des fleurs ? Je ___ offre. (a lei) {lui en | en lui | la en} = Fiori? Gliene regalo.
+? Il y a du pain ? Je ___ ai vu. {y en | en y | le y} = C'è del pane? Ce n'ho visto.
+? Le colis, je ___ envoie. (a loro) {le leur | leur le | les leur} = Il pacco lo spedisco loro.
+? Donne-___ ! (lo, a me) {le-moi | moi-le | me-le} = Dammelo!
+? Ne ___ dis pas. (a me, la cosa) {me le | le me | moi le} = Non dirmelo.
+? La clé, je ___ rends demain. (a voi) {vous la | la vous | votre la} = La chiave ve la rendo domani.
+? Des nouvelles ? Il ne ___ donne jamais. (a me) {m'en | en me | me y} = Notizie? Non me ne dà mai.
+
+## subjonctif | B1 | 141 | Il congiuntivo (subjonctif)
+Radice di **ils** al presente + **-e, -es, -e, -ions, -iez, -ent** (nous e vous come l'imparfait).
+
+| irregolari | que je… |
+|---|---|
+| être | **sois** |
+| avoir | **aie** |
+| aller | **aille** |
+| faire | **fasse** |
+| pouvoir | **puisse** |
+| savoir | **sache** |
+| vouloir | **veuille** |
+
+Si usa dopo: **il faut que**, **je veux que**, **je suis content que**, **je doute que**, **pour que**, **avant que**, **bien que**, **à condition que**.
+
+> Dopo **espérer que** e **je pense que** (affermativo) va l'**indicativo**.
+### drill
+? Il faut que tu ___. {viennes | viens | venais} = Bisogna che tu venga.
+? Je veux que vous ___ là. {soyez | êtes | serez} = Voglio che siate lì.
+? Je suis content que tu ___ le temps. {aies | as | auras} = Sono contento che tu abbia tempo.
+? Il faut que j'___ à la banque. {aille | vais | alle} = Bisogna che vada in banca.
+? Bien qu'il ___ froid, je sors. {fasse | fait | fera} = Benché faccia freddo, esco.
+? J'espère que tu ___ bien. {vas | ailles | allasses} = Spero che tu stia bene. // espérer vuole l'indicativo
+? Je parle lentement pour que tu ___ comprendre. {puisses | peux | pourras} = Parlo piano perché tu possa capire.
+? Je pense qu'il ___ raison. {a | ait | aie} = Penso che abbia ragione. // penser affermativo: indicativo
+? Je ne crois pas qu'elle le ___. {sache | sait | saura} = Non credo che lo sappia.
+? Il faut que nous ___ maintenant. {partions | partons | partirons} = Bisogna che partiamo adesso.
+
+## connettivi | B1 | 150 | I connettivi del discorso
+| funzione | connettivi |
+|---|---|
+| causa | **parce que, car, comme, puisque, à cause de, grâce à** |
+| conseguenza | **donc, alors, c'est pourquoi, si bien que, du coup** |
+| opposizione | **mais, pourtant, cependant, en revanche, alors que** |
+| concessione | **même si** (ind.), **bien que** (cong.), **malgré** (+ nome) |
+| ordine | **d'abord, ensuite, puis, enfin** |
+
+- **Grâce à** per cause positive, **à cause de** per le negative.
+- **Comme** causale va all'inizio della frase.
+### drill
+? Je reste ici ___ il pleut. {parce qu' | pourtant | à cause d'} = Resto qui perché piove.
+? ___ il est tard, on rentre. {Comme | Car | Donc} = Siccome è tardi, rientriamo.
+? Il a réussi ___ son travail. {grâce à | à cause de | parce que} = Ce l'ha fatta grazie al suo lavoro.
+? Le vol est annulé ___ la grève. {à cause de | grâce à | puisque} = Il volo è cancellato per lo sciopero.
+? Je suis fatigué, ___ je vais dormir. {donc | pourtant | car} = Sono stanco, quindi vado a dormire.
+? Il pleut, ___ il sort sans parapluie. {pourtant | donc | parce que} = Piove, eppure esce senza ombrello.
+? ___ la pluie, nous sortons. {Malgré | Bien que | Même si} = Nonostante la pioggia usciamo.
+? ___ il soit riche, il vit simplement. {Bien qu' | Même s' | Malgré qu' en} = Benché sia ricco vive semplicemente.
+? ___ il est riche, il n'est pas heureux. {Même s' | Bien qu' | Malgré} = Anche se è ricco non è felice.
+? Elle adore la mer, ___ lui préfère la montagne. {alors que | car | c'est pourquoi} = Lei adora il mare, mentre lui preferisce la montagna.
+
+## gerondif | B1 | 157 | Il gerundio: en + -ant
+Radice di **nous** + **-ant**: **en mangeant, en finissant, en faisant**. Irregolari: **étant, ayant, sachant**.
+
+Indica:
+
+- simultaneità: **Il chante en travaillant.**
+- modo: **On apprend en lisant.**
+- condizione: **En partant tôt, tu arriveras à l'heure.**
+
+> Il soggetto del gerundio è quello della frase. «Sto mangiando» **non** si dice così: **je suis en train de manger**.
+### drill
+? Il lit en ___. {mangeant | mangant | mangé} = Legge mangiando.
+? Elle apprend en ___ la radio. {écoutant | écouté | écoutante} = Impara ascoltando la radio.
+? Je suis tombé en ___. {courant | couré | courir} = Sono caduto correndo.
+? On grossit en ___ trop de sucre. {prenant | prendant | pris} = Si ingrassa prendendo troppo zucchero.
+? En ___ attention, tu réussiras. {faisant | faiant | fesant à} = Facendo attenzione ce la farai.
+? En ___ à l'heure, tu aurais la place. {arrivant | arrivé | arriver} = Arrivando in orario avresti il posto.
+? ___ fatigué, il est rentré. {Étant | Êtant | En été} = Essendo stanco è rientrato.
+? Elle est partie en ___ au revoir. {disant | dirant | dit} = Se n'è andata salutando.
+? Je travaille en ___ de la musique. {écoutant | écoute | écoutent} = Lavoro ascoltando musica.
+? Je suis ___ de cuisiner. {en train | en mangeant | à train} = Sto cucinando.
+
+## plus_que_parfait | B1 | 169 | Il trapassato: plus-que-parfait
+**avoir** o **être** all'imparfait + participio: un fatto avvenuto **prima** di un altro fatto passato.
+
+- **J'avais déjà mangé quand il est arrivé.**
+- **Elle était partie avant midi.**
+
+L'accordo del participio segue le regole del passé composé.
+### drill
+? Quand je suis arrivé, le train ___ parti. {était | avait | est été} = Quando sono arrivato il treno era partito.
+? Il m'a dit qu'il ___ tout vu. {avait | était | a été} = Mi ha detto che aveva visto tutto.
+? Nous ___ déjà fini. {avions | étions | avons eu à} = Avevamo già finito.
+? Elle ___ sortie avant l'orage. {était | avait | a} = Era uscita prima del temporale.
+? Tu n'___ jamais vu la mer avant ? {avais | étais | aurais à} = Non avevi mai visto il mare prima?
+? Ils ___ rentrés très tard la veille. {étaient | avaient | ont été} = Erano rientrati tardissimo la sera prima.
+? J'___ oublié mes clés. {avais | étais | serais} = Avevo dimenticato le chiavi.
+? Vous ___ réservé ? {aviez | étiez | avez-iez} = Avevate prenotato?
+? Ils s'___ rencontrés à Nice. {étaient | avaient | ont} = Si erano conosciuti a Nizza.
+? La lettre qu'il avait ___. {écrite | écrit à | écrivée} = La lettera che aveva scritto.
+
+## discorso_indiretto | B1 | 171 | Il discorso indiretto
+| diretto | indiretto |
+|---|---|
+| « Je viens. » | Il dit **qu'il** vient. |
+| « Tu viens ? » | Il demande **si** je viens. |
+| « Que fais-tu ? » | Il demande **ce que** je fais. |
+| « Viens ! » | Il me dit **de** venir. |
+
+Con il verbo al passato i tempi scalano:
+
+| presente → | imparfait |
+|---|---|
+| passé composé → | plus-que-parfait |
+| futur → | conditionnel |
+
+- **demain → le lendemain**, **hier → la veille**, **aujourd'hui → ce jour-là**.
+### drill
+? Il dit ___ il est fatigué. {qu' | si | ce qu'} = Dice che è stanco.
+? Elle demande ___ tu viens. {si | que | ce que} = Chiede se vieni.
+? Il me demande ___ je veux. {ce que | que est | quoi que de} = Mi chiede che cosa voglio.
+? Le professeur nous dit ___ écouter. {d' | que | à} = Il professore ci dice di ascoltare.
+? Il a dit qu'il ___ malade. {était | est été | serait été} = Ha detto che era malato.
+? Elle a dit qu'elle ___ le lendemain. {viendrait | viendra à | venait été} = Ha detto che sarebbe venuta il giorno dopo.
+? Il a dit qu'il ___ le film la veille. {avait vu | a vu demain | verrait} = Ha detto che aveva visto il film il giorno prima.
+? Je lui ai demandé où il ___. {habitait | habite-t-il | habitera-t-il} = Gli ho chiesto dove abitava.
+? Il m'a demandé de ne pas ___. {partir | pars | parti} = Mi ha chiesto di non partire.
+? Elle a demandé ___ s'était passé. {ce qui | ce que à | que} = Ha chiesto che cosa fosse successo.
+
+## passivo | B1 | 177 | La forma passiva
+**être** (nel tempo che serve) + participio accordato con il soggetto; l'agente è introdotto da **par**.
+
+- attivo: **La police arrête le voleur.**
+- passivo: **Le voleur est arrêté par la police.**
+
+Alternative frequenti:
+
+- **on** + attivo: **On a construit ce pont en 1900.**
+- **se** + infinito: **Ça se voit.**
+### drill
+? La maison ___ construite en 1950. {a été | a eu | est eu} = La casa è stata costruita nel 1950.
+? Le gâteau est ___ par ma mère. {fait | faite | fais} = La torta è fatta da mia madre.
+? Les lettres sont ___ chaque matin. {distribuées | distribués | distribué} = Le lettere sono distribuite ogni mattina.
+? Ce roman a été écrit ___ Camus. {par | de la | depuis} = Questo romanzo è stato scritto da Camus.
+? La décision ___ prise demain. {sera | aura | est été} = La decisione sarà presa domani.
+? ___ parle français ici. {On | Il | Se} = Qui si parla francese.
+? Ce mot ne ___ pas. {se dit | est dire | dit se} = Questa parola non si dice.
+? Les enfants ont été ___. {invités | invité | invitées à} = I bambini sono stati invitati.
+? La ville est entourée ___ montagnes. {de | par les | des les} = La città è circondata da montagne.
+? La porte a ___ ouverte. {été | êtée | étée} = La porta è stata aperta.
+
+## verbi_preposizioni | B1 | 195 | Verbi e preposizioni
+| senza preposizione | con **à** | con **de** |
+|---|---|---|
+| aimer, vouloir, pouvoir, savoir, devoir, préférer, espérer | commencer, apprendre, réussir, aider, continuer, inviter | finir, arrêter, essayer, décider, oublier, refuser, avoir envie |
+
+- **penser à** qualcuno (rivolgere il pensiero) · **penser de** (avere un'opinione).
+- **jouer à** un gioco, **jouer de** uno strumento.
+- Trappole: **téléphoner à** qqn, **demander à** qqn, **attendre** qqn (senza preposizione), **remercier** qqn **de**.
+### drill
+? J'apprends ___ nager. {à | de | per} = Imparo a nuotare.
+? Il a fini ___ travailler. {de | à | per} = Ha finito di lavorare.
+? Nous essayons ___ comprendre. {de | à | pour à} = Cerchiamo di capire.
+? Elle commence ___ parler français. {à | de | pour} = Comincia a parlare francese.
+? J'espère ___ te voir. {(niente) | de | à} = Spero di vederti. // espérer regge l'infinito senza preposizione
+? Tu as réussi ___ dormir ? {à | de | en} = Sei riuscito a dormire?
+? Je pense souvent ___ toi. {à | de | en} = Penso spesso a te.
+? N'oublie pas ___ fermer. {de | à | pour} = Non dimenticare di chiudere.
+? J'ai envie ___ sortir. {de | à | pour} = Ho voglia di uscire.
+? Merci ___ m'avoir aidé. {de | à | pour de} = Grazie di avermi aiutato.
+
+## passe_simple | B1 | 218 | Il passé simple (da riconoscere)
+È il passato remoto dei libri, delle fiabe e dei giornali: **si riconosce**, non si usa parlando.
+
+| | parler | finir | être | avoir | faire |
+|---|---|---|---|---|---|
+| il | parla | finit | **fut** | **eut** | **fit** |
+| ils | parlèrent | finirent | **furent** | **eurent** | **firent** |
+
+- **venir → il vint**, **voir → il vit**, **pouvoir → il put**, **prendre → il prit**.
+### drill
+? « Il fut roi. » Che verbo è «fut»? {être | faire | fuir} = Fu re.
+? « Ils eurent peur. » Che verbo è «eurent»? {avoir | être | errer} = Ebbero paura.
+? « Elle fit un vœu. » Che verbo è «fit»? {faire | finir | fier} = Espresse un desiderio.
+? « Il vint le soir. » {venir | voir | vivre} = Venne la sera.
+? « Elle vit la mer. » {voir | venir | vivre} = Vide il mare.
+? « Ils prirent la route. » {prendre | prier | partir} = Si misero in cammino.
+? « Il ne put répondre. » {pouvoir | devoir | poser} = Non poté rispondere.
+? « Ils chantèrent toute la nuit. » Qual è il passé composé? {ils ont chanté | ils chantaient | ils chanteront} = Cantarono tutta la notte.
+
+## cond_passe | B1 | 230 | Il condizionale passato
+**avoir** o **être** al condizionale + participio.
+
+- rimpianto: **J'aurais aimé venir.** Mi sarebbe piaciuto venire.
+- rimprovero: **Tu aurais dû m'appeler.** Avresti dovuto chiamarmi.
+- notizia non confermata: **Le voleur aurait pris la fuite.**
+
+> «Sarei potuto» = **j'aurais pu** (con avoir).
+### drill
+? Tu ___ dû me le dire. {aurais | serais | avais-ais} = Avresti dovuto dirmelo.
+? J'___ aimé vous accompagner. {aurais | serais | aurai à} = Mi sarebbe piaciuto accompagnarvi.
+? Nous ___ partis plus tôt. {serions | aurions | sommes-ions} = Saremmo partiti prima.
+? Il ___ pu venir. {aurait | serait | a-rait} = Sarebbe potuto venire.
+? Elle ___ restée chez elle. {serait | aurait | sera-it} = Sarebbe rimasta a casa.
+? Vous n'___ pas dû partir. {auriez | seriez | avriez} = Non sareste dovuti partire.
+? D'après la radio, il y ___ eu un accident. {aurait | serait | aura-it} = Secondo la radio ci sarebbe stato un incidente.
+? Ils ___ voulu rester. {auraient | seraient | ont-aient} = Avrebbero voluto restare.
+? On ___ dit un rêve. {aurait | serait | a-rais} = Sembrava un sogno.
+
+## ipotesi | B1 | 232 | Le tre ipotesi con «si»
+| condizione | conseguenza | esempio |
+|---|---|---|
+| **si** + presente | presente, futuro, imperativo | Si tu veux, on **ira**. |
+| **si** + imparfait | condizionale presente | Si tu voulais, on **irait**. |
+| **si** + plus-que-parfait | condizionale passato | Si tu avais voulu, on **serait allés**. |
+
+> Dopo **si** ipotetico: **mai** futuro, **mai** condizionale, **mai** congiuntivo. «Si s'il» → **s'il**.
+### drill
+? S'il ___ beau, nous sortirons. {fait | fera | fasse} = Se farà bello usciremo.
+? Si j'___ riche, je voyagerais. {étais | serais | sois} = Se fossi ricco viaggerei.
+? Si tu avais su, tu ___ venu. {serais | aurais | seras} = Se avessi saputo saresti venuto.
+? Si elle ___ étudié, elle aurait réussi. {avait | aurait | ait} = Se avesse studiato ce l'avrebbe fatta.
+? Si vous ___ faim, mangez. {avez | aurez | ayez} = Se avete fame mangiate.
+? Si on partait maintenant, on ___ à midi. {arriverait | arrivera | arrivait} = Se partissimo ora arriveremmo a mezzogiorno.
+? Si j'avais eu le temps, je t'___ appelé. {aurais | avais | aurai} = Se avessi avuto tempo ti avrei chiamato.
+? Qu'est-ce que tu ferais si tu ___ au loto ? {gagnais | gagnerais | gagnes} = Che faresti se vincessi al lotto?
+
+## lequel | B2 | 265 | I relativi composti: lequel
+| | masch. | femm. | masch. pl. | femm. pl. |
+|---|---|---|---|---|
+| | **lequel** | **laquelle** | **lesquels** | **lesquelles** |
+| con à | **auquel** | à laquelle | **auxquels** | **auxquelles** |
+| con de | **duquel** | de laquelle | **desquels** | **desquelles** |
+
+Si usano dopo una preposizione: **la raison pour laquelle**, **le projet auquel je pense**, **l'ami avec qui / avec lequel**.
+### drill
+? La raison pour ___ je pars. {laquelle | lequel | quoi la} = La ragione per cui parto.
+? Le stylo avec ___ j'écris. {lequel | laquelle | quoi le} = La penna con cui scrivo.
+? Le projet ___ je pense. {auquel | à lequel | duquel} = Il progetto a cui penso.
+? Les réunions ___ je participe. {auxquelles | auxquels | à lesquelles} = Le riunioni a cui partecipo.
+? La table sur ___ est le vase. {laquelle | lequel | que} = Il tavolo su cui è il vaso.
+? Les amis sans ___ je serais perdu. {lesquels | lesquelles | que} = Gli amici senza cui sarei perso.
+? Le parc au milieu ___ il y a un lac. {duquel | de qui | dont le} = Il parco in mezzo al quale c'è un lago.
+? Une chose à ___ je tiens. {laquelle | lequel | quoi} = Una cosa a cui tengo.
+
+## participio_presente | B2 | 279 | Participio presente e aggettivo verbale
+- **Participio presente** (invariabile): equivale a «che + verbo»: **les personnes parlant français**.
+- **Aggettivo verbale** (si accorda): **des histoires passionnantes**.
+
+Alcune coppie cambiano grafia:
+
+| participio | aggettivo |
+|---|---|
+| fatigu**ant** | fatig**ant** |
+| convainqu**ant** | convainc**ant** |
+| différ**ant** | différ**ent** |
+| précéd**ant** | précéd**ent** |
+### drill
+? Des nouvelles ___. {inquiétantes | inquiétant | inquiétants} = Notizie preoccupanti.
+? Les étudiants ___ l'italien peuvent s'inscrire. {parlant | parlants | parlante} = Gli studenti che parlano italiano possono iscriversi.
+? C'est un travail ___. {fatigant | fatiguant | fatigante} = È un lavoro faticoso.
+? Des arguments ___. {convaincants | convainquant | convainquants} = Argomenti convincenti.
+? Une femme ___ un chapeau. {portant | portante | porté} = Una donna che porta un cappello.
+? Deux avis ___. {différents | différants | différant} = Due pareri diversi.
+? L'année ___. {précédente | précédant | précédante} = L'anno precedente.
+? ___ malade, il n'a pas pu venir. {Étant | Étante | Été} = Essendo malato non è potuto venire.
+
+## temporali | B2 | 295 | Le congiunzioni di tempo e il modo
+| con il **congiuntivo** | con l'**indicativo** |
+|---|---|
+| **avant que**, **jusqu'à ce que**, **en attendant que** | **après que**, **dès que**, **aussitôt que**, **pendant que**, **quand** |
+
+- Stesso soggetto: **avant de** + infinito; **après** + infinito passato (**après avoir mangé**).
+- Con **dès que** e **quand** nel futuro si usa il futuro anteriore per l'azione che precede: **dès que j'aurai fini**.
+### drill
+? Partons avant qu'il ne ___ nuit. {fasse | fait | fera} = Partiamo prima che faccia buio.
+? Reste là jusqu'à ce que je ___. {revienne | reviens | reviendrai} = Resta lì finché non torno.
+? Dès que j'___ fini, je t'appelle. {aurai | aie | aurais} = Appena avrò finito ti chiamo.
+? Après qu'il ___ parti, on a ri. {est | soit | serait} = Dopo che se n'è andato abbiamo riso.
+? Pendant que tu ___, je travaille. {dors | dormes | dormirais} = Mentre dormi lavoro.
+? Avant de ___, ferme la fenêtre. {sortir | que tu sortes | sorti} = Prima di uscire chiudi la finestra.
+? Après ___ mangé, il a dormi. {avoir | ayant | être} = Dopo aver mangiato ha dormito.
+? En attendant que le bus ___, je lis. {arrive | arrivera | arrivait} = Aspettando che arrivi l'autobus, leggo.

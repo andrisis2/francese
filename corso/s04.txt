@@ -43,20 +43,6 @@ trouver = trovare [v] /truvé/
 la télé = la tivù [f] /la telé/
 la radio = la radio [f] /la radiò/
 
-### Verbi
-parler = parlare | présent: parle, parles, parle, parlons, parlez, parlent
-manger = mangiare | présent: mange, manges, mange, mangeons, mangez, mangent
-travailler = lavorare | présent: travaille, travailles, travaille, travaillons, travaillez, travaillent
-écouter = ascoltare | présent: écoute, écoutes, écoute, écoutons, écoutez, écoutent
-regarder = guardare | présent: regarde, regardes, regarde, regardons, regardez, regardent
-habiter = abitare | présent: habite, habites, habite, habitons, habitez, habitent
-aimer = amare | présent: aime, aimes, aime, aimons, aimez, aiment
-jouer = giocare | présent: joue, joues, joue, jouons, jouez, jouent
-chanter = cantare | présent: chante, chantes, chante, chantons, chantez, chantent
-étudier = studiare | présent: étudie, étudies, étudie, étudions, étudiez, étudient
-chercher = cercare | présent: cherche, cherches, cherche, cherchons, cherchez, cherchent
-trouver = trovare | présent: trouve, trouves, trouve, trouvons, trouvez, trouvent
-
 ### Frasi
 Je travaille dans un hôtel. = Lavoro in un albergo.
 Tu écoutes la radio le matin ? = Ascolti la radio la mattina?
@@ -132,12 +118,6 @@ grave = grave [agg] /grav/
 la viande = la carne [f] /la viãd/
 le poisson = il pesce [m] /lë puassõ/
 le sport = lo sport [m] /lë spor/
-
-### Verbi
-fumer = fumare | présent: fume, fumes, fume, fumons, fumez, fument
-danser = ballare | présent: danse, danses, danse, dansons, dansez, dansent
-détester = detestare | présent: déteste, détestes, déteste, détestons, détestez, détestent
-comprendre = capire | présent: comprends, comprends, comprend, comprenons, comprenez, comprennent
 
 ### Frasi
 Je ne comprends pas. = Non capisco.
@@ -217,10 +197,6 @@ le sens = il senso, il significato [m] /lë sãs/
 répéter = ripetere [v] /repeté/
 lentement = lentamente [avv] /lãtmã/
 
-### Verbi
-faire = fare | présent: fais, fais, fait, faisons, faites, font
-répéter = ripetere | présent: répète, répètes, répète, répétons, répétez, répètent
-
 ### Frasi
 Est-ce que vous parlez italien ? = Parla italiano?
 Qu'est-ce que tu fais le week-end ? = Che cosa fai nel fine settimana?
@@ -292,9 +268,6 @@ au, aux = al, ai, in (paese) [prep] /o/
 la capitale = la capitale [f] /la kapitàl/
 le nord = il nord [m] /lë nor/
 le sud = il sud [m] /lë süd/
-
-### Verbi
-aller = andare | présent: vais, vas, va, allons, allez, vont
 
 ### Frasi
 Je vais en France cet été. = Quest'estate vado in Francia.
@@ -370,10 +343,6 @@ le prix = il prezzo [m] /lë prì/
 l'adresse = l'indirizzo [f] /ladrès/
 coûter = costare [v] /kuté/
 compter = contare [v] /kõté/
-
-### Verbi
-coûter = costare | présent: coûte, coûtes, coûte, coûtons, coûtez, coûtent
-compter = contare | présent: compte, comptes, compte, comptons, comptez, comptent
 
 ### Frasi
 Ça coûte combien ? = Quanto costa?

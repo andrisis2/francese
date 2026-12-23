@@ -1,0 +1,148 @@
+## 👋 Saluti e cortesia
+Bonjour ! = Buongiorno!
+Bonsoir ! = Buonasera!
+Salut ! = Ciao!
+Au revoir ! = Arrivederci!
+À bientôt ! = A presto!
+À demain ! = A domani!
+S'il vous plaît. = Per favore.
+Merci beaucoup. = Grazie mille.
+Je vous en prie. = Prego.
+Excusez-moi. = Mi scusi.
+Je suis désolé(e). = Mi dispiace.
+Bonne journée ! = Buona giornata!
+Enchanté(e). = Piacere.
+Comment allez-vous ? = Come sta?
+Ça va et toi ? = Tutto bene, e tu?
+
+## 🆘 Capirsi
+Je ne comprends pas. = Non capisco.
+Vous pouvez répéter ? = Può ripetere?
+Plus lentement, s'il vous plaît. = Più lentamente, per favore.
+Comment ça s'écrit ? = Come si scrive?
+Qu'est-ce que ça veut dire ? = Che cosa vuol dire?
+Comment dit-on « grazie » en français ? = Come si dice «grazie» in francese?
+Vous parlez italien ? = Parla italiano?
+Je parle un peu français. = Parlo un po' di francese.
+Je suis en train d'apprendre. = Sto imparando.
+Vous pouvez me l'écrire ? = Me lo può scrivere?
+
+## 🚇 Muoversi
+Où est la station de métro ? = Dov'è la stazione della metro?
+Un ticket, s'il vous plaît. = Un biglietto, per favore.
+C'est direct ? = È diretto?
+Je descends à la prochaine. = Scendo alla prossima.
+Ce train va à Lyon ? = Questo treno va a Lione?
+À quelle heure part le bus ? = A che ora parte l'autobus?
+Je cherche cette adresse. = Cerco questo indirizzo.
+C'est loin à pied ? = È lontano a piedi?
+Arrêtez-vous ici, s'il vous plaît. = Si fermi qui, per favore.
+Je me suis perdu(e). = Mi sono perso/a.
+
+## 🛏️ Alloggio
+J'ai une réservation. = Ho una prenotazione.
+Vous avez une chambre libre ? = Avete una camera libera?
+C'est combien par nuit ? = Quanto costa a notte?
+Le petit-déjeuner est compris ? = La colazione è compresa?
+La douche ne marche pas. = La doccia non funziona.
+Il n'y a pas d'eau chaude. = Non c'è acqua calda.
+Je peux avoir une serviette ? = Posso avere un asciugamano?
+Quel est le code du wifi ? = Qual è il codice del wifi?
+À quelle heure faut-il partir ? = A che ora bisogna lasciare la stanza?
+Je voudrais rester une nuit de plus. = Vorrei restare una notte in più.
+
+## 🍽️ Bar e ristorante
+Une table pour deux, s'il vous plaît. = Un tavolo per due, per favore.
+La carte, s'il vous plaît. = Il menu, per favore.
+Qu'est-ce que vous conseillez ? = Che cosa consiglia?
+Je vais prendre le plat du jour. = Prendo il piatto del giorno.
+Je suis végétarien(ne). = Sono vegetariano/a.
+Je suis allergique aux noix. = Sono allergico alle noci.
+Une carafe d'eau, s'il vous plaît. = Una caraffa d'acqua, per favore.
+C'était très bon. = Era molto buono.
+L'addition, s'il vous plaît. = Il conto, per favore.
+On peut payer séparément ? = Possiamo pagare separatamente?
+
+## 🛍️ Acquisti
+C'est combien ? = Quanto costa?
+Je regarde seulement, merci. = Do solo un'occhiata, grazie.
+Je peux l'essayer ? = Posso provarlo?
+Vous avez une autre taille ? = Avete un'altra taglia?
+C'est trop cher. = È troppo caro.
+Je le prends. = Lo prendo.
+Vous acceptez la carte ? = Accettate la carta?
+Je voudrais un sac, s'il vous plaît. = Vorrei un sacchetto, per favore.
+Je peux l'échanger ? = Posso cambiarlo?
+C'est pour offrir. = È per un regalo.
+
+## 🚑 Emergenze e salute
+Au secours ! = Aiuto!
+Appelez une ambulance ! = Chiamate un'ambulanza!
+J'ai besoin d'un médecin. = Ho bisogno di un medico.
+J'ai mal ici. = Ho male qui.
+Je me sens mal. = Mi sento male.
+Où est la pharmacie la plus proche ? = Dov'è la farmacia più vicina?
+On m'a volé mon portefeuille. = Mi hanno rubato il portafoglio.
+J'ai perdu mon passeport. = Ho perso il passaporto.
+Où est le commissariat ? = Dov'è il commissariato?
+C'est urgent. = È urgente.
+
+## 🤝 Amici e inviti
+Tu fais quoi ce week-end ? = Che fai questo fine settimana?
+Ça te dit d'aller au cinéma ? = Ti va di andare al cinema?
+Avec plaisir ! = Con piacere!
+Désolé(e), je ne peux pas. = Mi spiace, non posso.
+Une autre fois, peut-être. = Magari un'altra volta.
+On se retrouve où ? = Dove ci troviamo?
+J'arrive dans dix minutes. = Arrivo tra dieci minuti.
+Fais comme chez toi. = Fa' come a casa tua.
+Tu m'as manqué. = Mi sei mancato/a.
+Tiens-moi au courant. = Tienimi aggiornato.
+
+## 💼 Lavoro
+J'ai une réunion à dix heures. = Ho una riunione alle dieci.
+Je vous envoie le document. = Le mando il documento.
+Pouvez-vous me rappeler ? = Può richiamarmi?
+Je suis à votre disposition. = Sono a sua disposizione.
+On pourrait reporter à demain ? = Potremmo rimandare a domani?
+Je ne suis pas tout à fait d'accord. = Non sono del tutto d'accordo.
+Permettez-moi d'ajouter une chose. = Permettetemi di aggiungere una cosa.
+Je m'en occupe. = Ci penso io.
+Bon courage ! = Buon lavoro! (forza!)
+Cordialement = Cordiali saluti
+
+## ✉️ Telefono e e-mail
+Allô, qui est à l'appareil ? = Pronto, chi parla?
+C'est de la part de qui ? = Chi devo dire?
+Ne quittez pas. = Resti in linea.
+Je vous rappelle plus tard. = La richiamo più tardi.
+La communication est mauvaise. = La linea è disturbata.
+Madame, Monsieur, = Gentili Signori,
+Je vous écris au sujet de... = Vi scrivo riguardo a...
+Veuillez trouver ci-joint... = In allegato trovate...
+Dans l'attente de votre réponse. = In attesa di una vostra risposta.
+Veuillez agréer mes salutations distinguées. = Distinti saluti.
+
+## 🗣️ Dire la propria
+À mon avis... = Secondo me...
+Je trouve que... = Trovo che...
+Ça dépend. = Dipende.
+Tu as raison. = Hai ragione.
+Je ne suis pas d'accord. = Non sono d'accordo.
+C'est vrai, mais... = È vero, ma...
+Par exemple... = Per esempio...
+En revanche... = Invece...
+Autrement dit... = In altre parole...
+Pour conclure... = Per concludere...
+
+## 💬 Reazioni di tutti i giorni
+Ah bon ? = Ah sì?
+C'est pas grave. = Non fa niente.
+Tant mieux ! = Meglio così!
+Tant pis. = Pazienza.
+N'importe quoi ! = Ma figurati!
+Ça m'est égal. = Per me è uguale.
+J'en ai marre. = Sono stufo/a.
+Laisse tomber. = Lascia perdere.
+Ça marche ! = Va bene!
+C'est pas terrible. = Non è un granché.

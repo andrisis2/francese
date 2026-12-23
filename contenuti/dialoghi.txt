@@ -1,0 +1,381 @@
+## 👋 Une première rencontre | Un primo incontro | A1
+scena: Due persone si conoscono a una festa di quartiere.
+ruoli: Camille | Luca
+A: Salut ! Je m'appelle Camille. Et toi ? = Ciao! Mi chiamo Camille. E tu?
+B: Moi, c'est Luca. Enchanté ! = Io sono Luca. Piacere!
+A: Tu es d'où, Luca ? = Di dove sei, Luca?
+B: Je suis italien, je viens de Bologne. = Sono italiano, vengo da Bologna.
+A: Ah, l'Italie ! Tu habites ici maintenant ? = Ah, l'Italia! Adesso abiti qui?
+B: Oui, j'habite à Lyon depuis un mois. = Sì, abito a Lione da un mese.
+A: Et tu parles très bien français ! = E parli molto bene il francese!
+B: Merci, mais j'apprends encore. = Grazie, ma sto ancora imparando.
++ enchanté = piacere
++ depuis un mois = da un mese
++ encore = ancora
+nota: «Moi, c'est Luca» è il modo più naturale di presentarsi a voce. «Enchantée» (con una e in più) se a dirlo è una donna: la pronuncia non cambia.
+
+## ☕ Au café | Al bar | A1
+scena: Si ordina al banco di un caffè parigino.
+ruoli: il cameriere | la cliente
+A: Bonjour, madame. Vous désirez ? = Buongiorno, signora. Cosa desidera?
+B: Bonjour ! Je voudrais un café, s'il vous plaît. = Buongiorno! Vorrei un caffè, per favore.
+A: Un expresso ou un grand crème ? = Un espresso o un caffellatte grande?
+B: Un grand crème. Vous avez des croissants ? = Un caffellatte grande. Avete cornetti?
+A: Bien sûr. Vous en voulez un ? = Certo. Ne vuole uno?
+B: Oui, et un verre d'eau aussi. = Sì, e anche un bicchiere d'acqua.
+A: Voilà. Bonne journée ! = Ecco. Buona giornata!
+B: L'addition, s'il vous plaît. = Il conto, per favore.
+A: Ça fait six euros cinquante. = Sono sei euro e cinquanta.
+B: Voici. Merci, au revoir ! = Ecco. Grazie, arrivederci!
++ un grand crème = un caffellatte grande
++ une carafe d'eau = una caraffa d'acqua (gratis)
++ l'addition = il conto
+nota: In Francia «un café» è l'espresso. L'acqua del rubinetto in caraffa (**une carafe d'eau**) è gratuita.
+
+## 🥖 À la boulangerie | In panetteria | A1
+scena: La coda in panetteria, la mattina.
+ruoli: la panettiera | il cliente
+A: Bonjour, monsieur ! Qu'est-ce qu'il vous faut ? = Buongiorno, signore! Cosa le serve?
+B: Une baguette tradition, s'il vous plaît. = Una baguette «tradition», per favore.
+A: Bien cuite ou pas trop ? = Ben cotta o non troppo?
+B: Pas trop cuite. Et deux pains au chocolat. = Non troppo cotta. E due fagottini al cioccolato.
+A: Et avec ceci ? = E poi?
+B: C'est tout, merci. = È tutto, grazie.
+A: Cinq euros vingt. Vous payez comment ? = Cinque euro e venti. Come paga?
+B: Par carte, s'il vous plaît. = Con la carta, per favore.
+A: Allez-y. Bonne journée ! = Prego. Buona giornata!
+B: Merci, à vous aussi ! = Grazie, anche a lei!
++ bien cuit = ben cotto
++ avec ceci ? = e poi?
++ à vous aussi = anche a lei
+nota: In un negozio si saluta **sempre**, entrando e uscendo: senza «bonjour» si passa per maleducati.
+
+## 🚆 À la gare | In stazione | A2
+scena: Un biglietto per Marsiglia allo sportello.
+ruoli: la viaggiatrice | l'impiegato
+A: Bonjour. Je voudrais un billet pour Marseille, pour demain. = Buongiorno. Vorrei un biglietto per Marsiglia, per domani.
+B: Un aller simple ou un aller-retour ? = Solo andata o andata e ritorno?
+A: Un aller-retour. Je reviens dimanche soir. = Andata e ritorno. Torno domenica sera.
+B: Il y a un train à huit heures douze. = C'è un treno alle otto e dodici.
+A: Il est direct ? = È diretto?
+B: Oui, vous arrivez à onze heures trente. = Sì, arriva alle undici e mezza.
+A: Ça coûte combien en seconde classe ? = Quanto costa in seconda classe?
+B: Quatre-vingt-dix euros. Vous avez une carte de réduction ? = Novanta euro. Ha una tessera sconto?
+A: Non. C'est quel quai ? = No. Che binario è?
+B: Le quai sera affiché vingt minutes avant le départ. = Il binario compare venti minuti prima della partenza.
+A: Il faut composter le billet ? = Bisogna obliterare il biglietto?
+B: Non, avec un billet électronique, ce n'est pas nécessaire. = No, con il biglietto elettronico non serve.
++ un aller-retour = un andata e ritorno
++ le quai = il binario
++ affiché = indicato sul tabellone
++ composter = obliterare
+nota: Il **TGV** (train à grande vitesse) va prenotato: i prezzi salgono avvicinandosi alla data.
+
+## 🏨 À l'hôtel | In albergo | A2
+scena: Arrivo alla reception, la sera.
+ruoli: il cliente | la receptionist
+A: Bonsoir. J'ai réservé une chambre au nom de Ferrari. = Buonasera. Ho prenotato una camera a nome Ferrari.
+B: Bonsoir ! Oui, une chambre double pour trois nuits. = Buonasera! Sì, una matrimoniale per tre notti.
+A: C'est ça. Le petit-déjeuner est compris ? = Esatto. La colazione è compresa?
+B: Oui, il est servi de sept heures à dix heures. = Sì, si serve dalle sette alle dieci.
+A: Parfait. Il y a le wifi dans la chambre ? = Perfetto. C'è il wifi in camera?
+B: Bien sûr, le code est sur la carte. = Certo, il codice è sulla tessera.
+A: À quelle heure faut-il libérer la chambre ? = A che ora bisogna lasciare la camera?
+B: Avant midi. Voici votre clé, c'est au deuxième étage. = Entro mezzogiorno. Ecco la chiave, è al secondo piano.
+A: Est-ce qu'on peut laisser les bagages après le départ ? = Si possono lasciare i bagagli dopo la partenza?
+B: Oui, sans problème. Bon séjour ! = Sì, nessun problema. Buon soggiorno!
++ compris = compreso
++ libérer la chambre = lasciare la camera
++ un séjour = un soggiorno
+nota: In Francia il piano terra è **le rez-de-chaussée**: «au deuxième étage» corrisponde al nostro secondo piano.
+
+## 🗺️ Demander son chemin | Chiedere la strada | A2
+scena: In centro, senza batteria sul telefono.
+ruoli: il turista | una passante
+A: Excusez-moi, madame, je cherche la place de la Mairie. = Mi scusi, signora, cerco piazza del Municipio.
+B: Alors, vous continuez tout droit jusqu'au feu. = Allora, vada sempre dritto fino al semaforo.
+A: Jusqu'au feu, d'accord. Et après ? = Fino al semaforo, va bene. E poi?
+B: Au feu, vous tournez à gauche. = Al semaforo giri a sinistra.
+A: C'est loin d'ici ? = È lontano da qui?
+B: Non, à dix minutes à pied. = No, dieci minuti a piedi.
+A: Il y a un arrêt de bus près d'ici ? = C'è una fermata dell'autobus qui vicino?
+B: Oui, juste en face de la pharmacie. = Sì, proprio di fronte alla farmacia.
+A: Merci beaucoup, c'est très gentil ! = Grazie mille, molto gentile!
+B: Je vous en prie. Bonne promenade ! = Si figuri. Buona passeggiata!
++ tout droit = sempre dritto
++ le feu = il semaforo
++ en face de = di fronte a
++ je vous en prie = si figuri, prego
+nota: Attenzione: **droit** (dritto) e **droite** (destra) si somigliano. «Tout droit» è dritto, «à droite» è a destra.
+
+## 🛍️ Dans un magasin | In un negozio di vestiti | A2
+scena: Si cerca un maglione.
+ruoli: la commessa | il cliente
+A: Bonjour, je peux vous aider ? = Buongiorno, posso aiutarla?
+B: Oui, je cherche un pull pour l'hiver. = Sì, cerco un maglione per l'inverno.
+A: Vous faites quelle taille ? = Che taglia porta?
+B: Je fais du M. Vous l'avez en bleu ? = Porto la M. Ce l'ha in blu?
+A: Oui, le voici. Voulez-vous l'essayer ? = Sì, eccolo. Lo vuole provare?
+B: Volontiers. Où sont les cabines ? = Volentieri. Dove sono i camerini?
+A: Au fond à droite. Alors, ça vous va ? = In fondo a destra. Allora, le va bene?
+B: Il est un peu trop grand. Vous avez la taille en dessous ? = È un po' troppo grande. Ha la taglia più piccola?
+A: Voilà. Celui-ci vous va très bien. = Ecco. Questo le sta benissimo.
+B: Je le prends. Il est en solde ? = Lo prendo. È in saldo?
+A: Oui, moins trente pour cent. = Sì, meno trenta per cento.
++ la taille = la taglia
++ essayer = provare
++ les cabines = i camerini
++ les soldes = i saldi
+nota: «Ça vous va ?» vuol dire «le sta bene?»: **aller à quelqu'un** = stare bene addosso.
+
+## 🩺 Chez le médecin | Dal medico | A2
+scena: Una visita per un brutto raffreddore.
+ruoli: il medico | la paziente
+A: Bonjour, qu'est-ce qui ne va pas ? = Buongiorno, cosa c'è che non va?
+B: J'ai mal à la gorge et à la tête depuis trois jours. = Ho mal di gola e di testa da tre giorni.
+A: Vous avez de la fièvre ? = Ha la febbre?
+B: Un peu, trente-huit hier soir. = Un po', trentotto ieri sera.
+A: Vous toussez ? = Ha la tosse?
+B: Oui, surtout la nuit. = Sì, soprattutto di notte.
+A: Ouvrez la bouche. C'est une angine. = Apra la bocca. È una tonsillite.
+B: C'est grave ? = È grave?
+A: Non, mais il faut vous reposer et boire beaucoup. = No, ma deve riposarsi e bere molto.
+B: Vous me donnez une ordonnance ? = Mi fa una ricetta?
+A: Oui. Prenez ce médicament trois fois par jour. = Sì. Prenda questa medicina tre volte al giorno.
+B: Merci, docteur. = Grazie, dottore.
++ tousser = tossire
++ une angine = una tonsillite
++ une ordonnance = una ricetta medica
+nota: **Une ordonnance** è la ricetta del medico; **une recette** è quella di cucina. In farmacia si riconosce dalla croce verde.
+
+## 📞 Prendre rendez-vous | Prendere appuntamento | A2
+scena: Una telefonata allo studio di un dentista.
+ruoli: la segretaria | il paziente
+A: Cabinet du docteur Martin, bonjour ! = Studio del dottor Martin, buongiorno!
+B: Bonjour, je voudrais prendre un rendez-vous. = Buongiorno, vorrei prendere un appuntamento.
+A: C'est pour une urgence ? = È un'urgenza?
+B: Pas vraiment, mais j'ai un peu mal à une dent. = Non proprio, ma ho un po' male a un dente.
+A: Jeudi à quinze heures, ça vous convient ? = Giovedì alle quindici le va bene?
+B: Jeudi je travaille. Vous n'avez rien vendredi matin ? = Giovedì lavoro. Non ha niente venerdì mattina?
+A: Vendredi à neuf heures et quart. = Venerdì alle nove e un quarto.
+B: C'est parfait. = Perfetto.
+A: C'est à quel nom ? = A che nome?
+B: Rossi, R-O-S-S-I. = Rossi, R-O-S-S-I.
+A: Très bien, à vendredi ! = Benissimo, a venerdì!
++ ça vous convient ? = le va bene?
++ à quel nom ? = a che nome?
++ à vendredi = a venerdì
+nota: Al telefono si risponde «**Allô ?**»; in un ufficio si dice il nome dello studio o della ditta.
+
+## 🍽️ Au restaurant | Al ristorante | A2
+scena: Cena per due in un bistrot.
+ruoli: il cameriere | la cliente
+A: Bonsoir, vous avez réservé ? = Buonasera, avete prenotato?
+B: Oui, une table pour deux au nom de Bianchi. = Sì, un tavolo per due a nome Bianchi.
+A: Suivez-moi. Voici la carte. = Seguitemi. Ecco il menu.
+B: Quel est le plat du jour ? = Qual è il piatto del giorno?
+A: Un confit de canard avec des pommes de terre. = Coscia d'anatra confit con patate.
+B: Je vais prendre ça. Et en entrée, une soupe à l'oignon. = Prendo quello. E come antipasto una zuppa di cipolle.
+A: Et comme boisson ? = E da bere?
+B: Un verre de vin rouge et une carafe d'eau. = Un bicchiere di vino rosso e una caraffa d'acqua.
+A: Tout s'est bien passé ? = È andato tutto bene?
+B: C'était délicieux ! Je prendrais bien un dessert. = Era squisito! Prenderei volentieri un dolce.
+A: Nous avons une crème brûlée maison. = Abbiamo una crème brûlée fatta in casa.
++ la carte = il menu (alla carta)
++ le menu = il menu fisso
++ une entrée = un antipasto, primo piatto leggero
++ maison = fatto in casa
+nota: **Le menu** è la formula a prezzo fisso, **la carte** l'elenco di tutti i piatti. **L'entrée** è l'inizio del pasto, non il piatto principale.
+
+## 🏠 Visiter un appartement | Visitare un appartamento | B1
+scena: Un'agente mostra un bilocale in affitto.
+ruoli: l'aspirante inquilino | l'agente
+A: Bonjour, je viens visiter l'appartement de la rue des Lilas. = Buongiorno, vengo a visitare l'appartamento di rue des Lilas.
+B: Entrez ! C'est un deux-pièces de quarante mètres carrés. = Entri! È un bilocale di quaranta metri quadrati.
+A: Il est très lumineux. Le loyer, c'est combien ? = È molto luminoso. Quant'è l'affitto?
+B: Sept cent cinquante euros par mois, charges comprises. = Settecentocinquanta euro al mese, spese comprese.
+A: Et le chauffage, il est électrique ? = E il riscaldamento è elettrico?
+B: Non, c'est un chauffage collectif au gaz. = No, è centralizzato a gas.
+A: Quels documents faut-il préparer ? = Quali documenti bisogna preparare?
+B: Vos trois dernières fiches de paie et un garant. = Le ultime tre buste paga e un garante.
+A: Je n'ai un contrat que depuis deux mois. = Ho un contratto solo da due mesi.
+B: Dans ce cas, il vous faudra absolument un garant. = In quel caso le servirà per forza un garante.
+A: D'accord. Je vous envoie mon dossier ce soir. = Va bene. Le mando i documenti stasera.
++ le loyer = l'affitto
++ les charges = le spese condominiali
++ une fiche de paie = una busta paga
++ un garant = un garante
++ le dossier = la pratica, i documenti
+nota: **Un deux-pièces** ha due locali (la cucina e il bagno non contano). «Ne… que» vuol dire **solo**.
+
+## 💼 Un entretien d'embauche | Un colloquio di lavoro | B1
+scena: Colloquio per un posto in un'agenzia di viaggi.
+ruoli: la responsabile | il candidato
+A: Parlez-moi un peu de votre parcours. = Mi parli un po' del suo percorso.
+B: J'ai fait des études de tourisme à Florence, puis j'ai travaillé deux ans dans un hôtel. = Ho studiato turismo a Firenze, poi ho lavorato due anni in un albergo.
+A: Pourquoi voulez-vous travailler chez nous ? = Perché vuole lavorare da noi?
+B: J'aime le contact avec les clients et vous travaillez beaucoup avec l'Italie. = Mi piace il contatto con i clienti e voi lavorate molto con l'Italia.
+A: Quelles sont vos qualités ? = Quali sono le sue qualità?
+B: Je suis organisé et je reste calme quand il y a un problème. = Sono organizzato e resto calmo quando c'è un problema.
+A: Et un défaut ? = E un difetto?
+B: J'ai du mal à dire non, mais j'y travaille. = Faccio fatica a dire di no, ma ci sto lavorando.
+A: Quand pourriez-vous commencer ? = Quando potrebbe cominciare?
+B: Je serais disponible à partir du mois prochain. = Sarei disponibile dal mese prossimo.
+A: Très bien, nous vous recontacterons la semaine prochaine. = Molto bene, la ricontatteremo la settimana prossima.
++ le parcours = il percorso (di studi e lavoro)
++ avoir du mal à = fare fatica a
++ à partir de = a partire da
+nota: Nei colloqui si usa sempre il **vous** e il condizionale di cortesia: «je serais», «pourriez-vous».
+
+## 🎉 Organiser une soirée | Organizzare una serata | B1
+scena: Due amici preparano una festa a sorpresa.
+ruoli: Julie | Marco
+A: Tu sais que samedi, c'est l'anniversaire de Léa ? = Lo sai che sabato è il compleanno di Léa?
+B: Oui ! On devrait lui faire une surprise. = Sì! Dovremmo farle una sorpresa.
+A: Bonne idée. Chez toi ou chez moi ? = Buona idea. A casa tua o mia?
+B: Chez moi, il y a plus de place. = Da me, c'è più spazio.
+A: Alors je m'occupe du gâteau et tu te charges des boissons ? = Allora io penso alla torta e tu alle bibite?
+B: Ça marche. Il faudra que quelqu'un l'amène sans qu'elle se doute de rien. = Va bene. Bisognerà che qualcuno la porti senza che sospetti nulla.
+A: Son frère peut le faire. Je lui en parlerai. = Può farlo suo fratello. Gliene parlerò.
+B: Et on invite qui ? = E chi invitiamo?
+A: Une quinzaine de personnes, pas plus. = Una quindicina di persone, non di più.
+B: Du coup, j'envoie un message au groupe ce soir. = Allora stasera mando un messaggio al gruppo.
++ se charger de = occuparsi di
++ ça marche = va bene, ci sto
++ se douter de = sospettare, immaginare
++ du coup = quindi, allora (parlato)
+nota: **Du coup** è l'intercalare più usato del francese di oggi: vale «quindi, allora».
+
+## 🔧 Un problème à la maison | Un guasto in casa | B1
+scena: Perdita d'acqua: si chiama il proprietario.
+ruoli: l'inquilina | il proprietario
+A: Allô, monsieur Dubois ? Je suis désolée de vous déranger. = Pronto, signor Dubois? Mi scusi se la disturbo.
+B: Pas de souci. Qu'est-ce qui se passe ? = Nessun problema. Che succede?
+A: Il y a une fuite d'eau sous l'évier de la cuisine. = C'è una perdita d'acqua sotto il lavello della cucina.
+B: Depuis quand ? = Da quando?
+A: Je m'en suis aperçue en rentrant du travail. = Me ne sono accorta rientrando dal lavoro.
+B: Vous avez coupé l'eau ? = Ha chiuso l'acqua?
+A: Oui, mais le sol est déjà tout mouillé. = Sì, ma il pavimento è già tutto bagnato.
+B: J'appelle un plombier tout de suite. = Chiamo subito un idraulico.
+A: Il pourrait passer ce soir ? = Potrebbe passare stasera?
+B: Je vais essayer. Sinon, demain à la première heure. = Ci provo. Altrimenti domani di prima mattina.
+A: Merci, je vous enverrai des photos pour l'assurance. = Grazie, le manderò delle foto per l'assicurazione.
++ une fuite = una perdita
++ l'évier = il lavello
++ un plombier = un idraulico
++ à la première heure = di primissima mattina
+nota: **Pas de souci** è il «nessun problema» di tutti i giorni.
+
+## 🧾 Faire une réclamation | Fare un reclamo | B1
+scena: Un elettrodomestico appena comprato non funziona.
+ruoli: la cliente | l'addetto
+A: Bonjour, j'ai acheté cette cafetière la semaine dernière et elle ne marche plus. = Buongiorno, ho comprato questa caffettiera la settimana scorsa e non funziona più.
+B: Vous avez le ticket de caisse ? = Ha lo scontrino?
+A: Le voici. Je voudrais être remboursée. = Eccolo. Vorrei essere rimborsata.
+B: Nous ne remboursons pas, mais nous pouvons l'échanger. = Non rimborsiamo, ma possiamo cambiarla.
+A: Le produit est sous garantie, non ? = Il prodotto è in garanzia, no?
+B: Bien sûr, deux ans. Qu'est-ce qui ne fonctionne pas exactement ? = Certo, due anni. Cosa non funziona esattamente?
+A: Elle s'allume, mais l'eau ne chauffe pas. = Si accende, ma l'acqua non si scalda.
+B: Je vais la tester. Si le défaut est confirmé, on vous en donne une neuve. = La provo. Se il difetto è confermato, gliene diamo una nuova.
+A: Et s'il n'y en a plus en stock ? = E se non ce ne sono più in magazzino?
+B: Dans ce cas, vous aurez un avoir ou un remboursement. = In tal caso avrà un buono o un rimborso.
++ un ticket de caisse = uno scontrino
++ rembourser = rimborsare
++ un avoir = un buono acquisto
++ neuf, neuve = nuovo di fabbrica
+nota: **Neuf** = appena fabbricato; **nouveau** = nuovo per chi parla, diverso da prima.
+
+## 🌍 Parler de l'environnement | Parlare di ambiente | B2
+scena: Due colleghi discutono in pausa pranzo.
+ruoli: Inès | Paolo
+A: Tu as vu que la ville veut interdire les voitures dans le centre ? = Hai visto che il comune vuole vietare le auto in centro?
+B: Oui, et je trouve que c'est une bonne chose, à condition qu'il y ait plus de bus. = Sì, e secondo me è una cosa buona, a patto che ci siano più autobus.
+A: Justement, les transports en commun sont déjà saturés. = Appunto, i mezzi pubblici sono già strapieni.
+B: C'est vrai, mais si on attend que tout soit parfait, on ne fera jamais rien. = È vero, ma se aspettiamo che sia tutto perfetto non faremo mai niente.
+A: Et les gens qui habitent loin ? Ils n'ont pas le choix. = E chi abita lontano? Non ha scelta.
+B: Il faudrait prévoir des parkings à l'entrée de la ville. = Bisognerebbe prevedere dei parcheggi all'ingresso della città.
+A: Certes, pourtant cela coûtera une fortune. = Certo, eppure costerà una fortuna.
+B: La pollution coûte encore plus cher, surtout pour la santé. = L'inquinamento costa ancora di più, soprattutto per la salute.
+A: Admettons. Je demande quand même à voir. = Ammettiamolo. Comunque voglio vedere.
+B: Rendez-vous dans un an, alors ! = Allora ne riparliamo fra un anno!
++ à condition que = a patto che (+ congiuntivo)
++ les transports en commun = i mezzi pubblici
++ certes = certo, d'accordo (concessione)
++ je demande à voir = voglio vedere
+nota: Per dibattere con garbo si concede prima di ribattere: **c'est vrai, mais… / certes, pourtant…**
+
+## 📰 Commenter l'actualité | Commentare le notizie | B2
+scena: Una notizia sull'intelligenza artificiale fa discutere.
+ruoli: Hugo | Sara
+A: D'après un article, la moitié des métiers auraient à changer d'ici vingt ans. = Secondo un articolo, metà dei mestieri dovrebbe cambiare entro vent'anni.
+B: Il faut se méfier des chiffres : on ne sait pas qui a fait l'étude. = Bisogna diffidare delle cifre: non si sa chi ha fatto lo studio.
+A: Tu ne crois pas que ce soit sérieux ? = Non credi che sia una cosa seria?
+B: Si, je crois que le changement est réel, mais personne ne peut le mesurer. = Sì, credo che il cambiamento sia reale, ma nessuno può misurarlo.
+A: Moi, ce qui m'inquiète, c'est que les gens n'y soient pas préparés. = A me preoccupa che la gente non sia preparata.
+B: C'est justement pour cela qu'on devrait investir dans la formation. = È proprio per questo che si dovrebbe investire nella formazione.
+A: Encore faudrait-il que les entreprises jouent le jeu. = Bisognerebbe però che le aziende facessero la loro parte.
+B: Elles y ont tout intérêt, qu'elles le veuillent ou non. = Ci hanno tutto l'interesse, che lo vogliano o no.
+A: Tu es bien optimiste ! = Sei proprio ottimista!
+B: Disons que je préfère agir plutôt que de m'inquiéter. = Diciamo che preferisco agire piuttosto che preoccuparmi.
++ d'après = secondo
++ se méfier de = diffidare di
++ jouer le jeu = stare al gioco, fare la propria parte
++ qu'ils le veuillent ou non = che lo vogliano o no
+nota: Il **condizionale** («auraient à changer») segnala una notizia non confermata. Alla domanda negativa si risponde **si** per contraddire.
+
+## 🎬 Après le film | Dopo il film | B1
+scena: Due amiche escono dal cinema.
+ruoli: Manon | Giulia
+A: Alors, qu'est-ce que tu en as pensé ? = Allora, che te ne è sembrato?
+B: J'ai bien aimé, surtout les acteurs. = Mi è piaciuto, soprattutto gli attori.
+A: Moi, je me suis un peu ennuyée au début. = Io all'inizio mi sono un po' annoiata.
+B: C'est vrai que l'histoire met du temps à démarrer. = È vero che la storia ci mette un po' a partire.
+A: Et la fin, tu l'as comprise ? = E il finale l'hai capito?
+B: Je crois qu'il ne revient jamais, mais on peut en douter. = Credo che non torni mai più, ma si può dubitarne.
+A: J'aurais préféré une fin plus claire. = Avrei preferito un finale più chiaro.
+B: Au contraire, c'est ce qui m'a plu. = Al contrario, è quello che mi è piaciuto.
+A: En tout cas, la musique était magnifique. = In ogni caso la musica era magnifica.
+B: Là-dessus, je suis entièrement d'accord. = Su questo sono del tutto d'accordo.
++ s'ennuyer = annoiarsi
++ mettre du temps à = metterci tempo a
++ en tout cas = in ogni caso
++ là-dessus = su questo
+nota: **J'ai bien aimé** è «mi è piaciuto abbastanza»: in francese «bien» attenua.
+
+## 🚗 En panne sur la route | In panne per strada | B1
+scena: L'auto si ferma: si chiama il soccorso stradale.
+ruoli: l'automobilista | l'operatore
+A: Bonjour, je suis en panne sur l'autoroute. = Buongiorno, sono in panne in autostrada.
+B: Vous êtes en sécurité ? Mettez votre gilet et restez derrière la barrière. = È al sicuro? Indossi il gilet e resti dietro il guardrail.
+A: Oui, c'est fait. La voiture a chauffé, puis elle s'est arrêtée. = Sì, già fatto. La macchina si è surriscaldata e poi si è fermata.
+B: Pouvez-vous me dire où vous vous trouvez ? = Può dirmi dove si trova?
+A: Entre Aix et Nice, après la sortie trente-six. = Tra Aix e Nizza, dopo l'uscita trentasei.
+B: Quelle est la plaque d'immatriculation ? = Qual è la targa?
+A: C'est une plaque italienne, je vous l'épelle. = È una targa italiana, gliela detto lettera per lettera.
+B: Une dépanneuse arrivera d'ici quarante minutes. = Un carro attrezzi arriverà entro quaranta minuti.
+A: Est-ce que ce sera pris en charge par mon assurance ? = Sarà coperto dalla mia assicurazione?
+B: Il faudra le vérifier sur votre contrat. = Bisognerà controllarlo sul contratto.
++ une panne = un guasto
++ une dépanneuse = un carro attrezzi
++ épeler = dire lettera per lettera
++ pris en charge = coperto, a carico
+nota: In autostrada in Francia si chiama dalle colonnine arancioni o il **112**.
+
+## 🗳️ Un débat entre amis | Un dibattito tra amici | B2
+scena: Si parla di settimana lavorativa di quattro giorni.
+ruoli: Clément | Elena
+A: La semaine de quatre jours, franchement, je n'y crois pas. = La settimana di quattro giorni, sinceramente, non ci credo.
+B: Pourquoi ? Plusieurs entreprises l'ont essayée avec succès. = Perché? Diverse aziende l'hanno provata con successo.
+A: Parce que le travail ne disparaît pas : on le concentre, c'est tout. = Perché il lavoro non sparisce: lo si concentra e basta.
+B: À moins qu'on supprime les réunions inutiles. = A meno di eliminare le riunioni inutili.
+A: Admettons. Mais dans un hôpital, comment tu fais ? = Ammettiamolo. Ma in un ospedale come fai?
+B: Il faudrait embaucher, je te l'accorde. = Bisognerebbe assumere, te lo concedo.
+A: Et avec quel argent ? = E con quali soldi?
+B: Des salariés moins fatigués tombent moins souvent malades. = Dipendenti meno stanchi si ammalano meno spesso.
+A: C'est un argument, encore que rien ne le prouve à long terme. = È un argomento, anche se niente lo dimostra a lungo termine.
+B: Raison de plus pour essayer avant de juger. = Un motivo in più per provare prima di giudicare.
++ franchement = sinceramente
++ embaucher = assumere
++ encore que = anche se (+ congiuntivo)
++ raison de plus = a maggior ragione
+nota: **Je te l'accorde** = te lo concedo. «Encore que» aggiunge una riserva a quello che si è appena detto.

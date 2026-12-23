@@ -1,0 +1,232 @@
+## Je m'appelle Marco. = Mi chiamo Marco. | A1
+Je :: io (il soggetto si dice sempre)
+m'appelle :: mi chiamo (s'appeler; me diventa m' davanti a vocale)
+Marco :: Marco
+nota: Verbo riflessivo: il pronome **me** precede il verbo, come in italiano.
+
+## Comment ça va ? = Come va? | A1
+Comment :: come
+ça :: questo, la cosa (forma parlata di «cela»)
+va :: va (verbo aller)
+nota: Si risponde **ça va** (bene), **ça va bien**, **comme ci comme ça** (così così).
+
+## J'ai vingt-cinq ans. = Ho venticinque anni. | A1
+J'ai :: ho (je + ai, con elisione)
+vingt-cinq :: venticinque (col trattino)
+ans :: anni (la s non si pronuncia; qui la t di vingt si sente)
+nota: L'età si dice con **avoir**, come in italiano; **ans** non si può omettere.
+
+## Est-ce que tu parles italien ? = Parli italiano? | A1
+Est-ce que :: formula che trasforma la frase in domanda (non si traduce)
+tu :: tu
+parles :: parli (la s è muta)
+italien :: italiano (le lingue sono maschili e minuscole)
+nota: Si può anche dire **Tu parles italien ?** alzando la voce, o **Parles-tu italien ?** nel registro curato.
+
+## Il n'y a pas de lait. = Non c'è latte. | A1
+Il n'y a pas :: non c'è (negazione di «il y a»)
+de :: al posto del partitivo «du», per la negazione
+lait :: latte
+nota: **Il y a** vale sia «c'è» sia «ci sono». Dopo la negazione **du, de la, des** diventano **de**.
+
+## C'est la maison de mes parents. = È la casa dei miei genitori. | A1
+C'est :: è
+la maison :: la casa
+de :: di
+mes parents :: i miei genitori (possessivo senza articolo)
+nota: Il possesso si esprime con **de**. **Parents** vuol dire genitori (i parenti sono anche «parents», lo dice il contesto).
+
+## Je voudrais un café, s'il vous plaît. = Vorrei un caffè, per favore. | A1
+Je voudrais :: vorrei (condizionale di cortesia di vouloir)
+un café :: un caffè
+s'il vous plaît :: per favore (alla lettera «se vi piace»)
+nota: A chi si dà del tu si dice **s'il te plaît**.
+
+## Nous allons au cinéma ce soir. = Stasera andiamo al cinema. | A1
+Nous allons :: noi andiamo (aller)
+au :: al (à + le)
+cinéma :: cinema
+ce soir :: stasera
+nota: Nel parlato **nous** diventa quasi sempre **on**: **on va au ciné**.
+
+## Tu veux de l'eau ? = Vuoi dell'acqua? | A1
+Tu veux :: vuoi (vouloir)
+de l' :: dell' (partitivo davanti a vocale)
+eau :: acqua (si legge «o»)
+nota: Il partitivo è obbligatorio in francese anche quando in italiano diciamo solo «vuoi acqua?».
+
+## Je me lève à sept heures. = Mi alzo alle sette. | A1
+Je me lève :: mi alzo (se lever, con accento grave)
+à :: a
+sept heures :: le sette («ore» si dice sempre)
+nota: Si sente «sèteur»: la t si lega a **heures** (la h è muta).
+
+## Qu'est-ce que tu fais dans la vie ? = Che lavoro fai? | A2
+Qu'est-ce que :: che cosa
+tu fais :: fai
+dans la vie :: nella vita
+nota: È il modo più naturale di chiedere il mestiere. Si risponde **Je suis infirmier** (senza articolo).
+
+## Il faut prendre la deuxième rue à gauche. = Bisogna prendere la seconda strada a sinistra. | A2
+Il faut :: bisogna (verbo impersonale falloir)
+prendre :: prendere
+la deuxième rue :: la seconda via
+à gauche :: a sinistra
+nota: **Il faut** + infinito è generico; per dire a chi tocca: **il faut que tu prennes…**
+
+## J'ai mal à la tête. = Ho mal di testa. | A2
+J'ai :: ho
+mal :: male
+à la tête :: alla testa
+nota: Lo schema **avoir mal à** vale per tutto il corpo: **au dos**, **aux dents**, **à la gorge**.
+
+## Ce pull me plaît beaucoup. = Questo maglione mi piace molto. | A2
+Ce pull :: questo maglione
+me plaît :: mi piace (plaire à)
+beaucoup :: molto
+nota: **Plaire** funziona come «piacere». Più comune: **j'aime beaucoup ce pull**.
+
+## Tu me manques. = Mi manchi. | A2
+Tu :: tu (chi manca è il soggetto)
+me :: a me
+manques :: manchi
+nota: Stessa costruzione dell'italiano: non dire «je te manque», che vuol dire «ti manco».
+
+## Je vais le faire demain. = Lo farò domani. | A2
+Je vais :: sto per (futuro vicino)
+le :: lo (davanti all'infinito)
+faire :: fare
+demain :: domani
+nota: Il pronome sta davanti al verbo che lo regge, l'infinito.
+
+## Hier, nous sommes allés à la plage. = Ieri siamo andati al mare. | A2
+Hier :: ieri
+nous sommes allés :: siamo andati (aller vuole être; la s segna il plurale)
+à la plage :: in spiaggia
+nota: In francese si «va in spiaggia» o **au bord de la mer**: «au mer» non esiste.
+
+## Qu'est-ce que tu as fait ce week-end ? = Che hai fatto nel fine settimana? | A2
+Qu'est-ce que :: che cosa
+tu as fait :: hai fatto (passé composé di faire)
+ce week-end :: questo fine settimana
+nota: Per il tempo non serve «nel»: **ce week-end, ce matin, l'été dernier**.
+
+## Elle s'est réveillée en retard. = Si è svegliata tardi. | A2
+Elle :: lei
+s'est réveillée :: si è svegliata (riflessivo con être, participio femminile)
+en retard :: in ritardo
+nota: **Tard** = tardi (ora avanzata); **en retard** = in ritardo rispetto al previsto.
+
+## Quand j'étais petit, je voulais être pilote. = Da piccolo volevo fare il pilota. | A2
+Quand :: quando
+j'étais petit :: ero piccolo
+je voulais :: volevo
+être pilote :: fare il pilota (alla lettera «essere pilota»)
+nota: Con i mestieri niente articolo dopo **être**. L'imparfait descrive uno stato che durava.
+
+## J'habite ici depuis trois ans. = Abito qui da tre anni. | A2
+J'habite :: abito (presente, perché l'azione continua)
+ici :: qui
+depuis :: da
+trois ans :: tre anni
+nota: **Depuis** = da (dura ancora); **pendant** = per (durata chiusa); **il y a** = fa.
+
+## Je viens de finir. = Ho appena finito. | A2
+Je viens de :: ho appena (venir de + infinito)
+finir :: finire
+nota: Al passato: **je venais de finir** = avevo appena finito.
+
+## Il n'y a que toi qui puisses le faire. = Solo tu puoi farlo. | B1
+Il n'y a que toi :: ci sei solo tu (ne… que = soltanto)
+qui :: che
+puisses :: possa (congiuntivo dopo un'affermazione esclusiva)
+le faire :: farlo
+nota: **Ne… que** non è una vera negazione: restringe.
+
+## Il faut que je parte. = Bisogna che io vada. | B1
+Il faut que :: bisogna che
+je parte :: io parta (congiuntivo di partir)
+nota: Come in italiano, dopo una necessità va il congiuntivo. Con lo stesso soggetto generico: **il faut partir**.
+
+## Je ne pense pas qu'il ait raison. = Non penso che abbia ragione. | B1
+Je ne pense pas que :: non penso che
+il ait :: egli abbia (congiuntivo di avoir)
+raison :: ragione (senza articolo)
+nota: Affermando si usa l'indicativo: **je pense qu'il a raison**. È la differenza più netta con l'italiano.
+
+## Si j'avais le temps, j'apprendrais le piano. = Se avessi tempo imparerei il piano. | B1
+Si j'avais :: se avessi (si + imparfait, non congiuntivo)
+le temps :: il tempo
+j'apprendrais :: imparerei
+le piano :: il pianoforte
+nota: L'errore tipico italiano è mettere il congiuntivo dopo **si**: in francese ci va l'imparfait.
+
+## Je te remercie de m'avoir aidé. = Ti ringrazio di avermi aiutato. | B1
+Je te remercie :: ti ringrazio
+de :: di
+m'avoir aidé :: avermi aiutato (il pronome precede l'ausiliare)
+nota: **Merci de** + infinito passato ringrazia per una cosa già fatta.
+
+## Plus je lis, plus j'ai envie de lire. = Più leggo, più ho voglia di leggere. | B1
+Plus je lis :: più leggo
+plus j'ai envie :: più ho voglia
+de lire :: di leggere
+nota: Come in italiano, senza «et»: **plus… plus**, **moins… moins**.
+
+## C'est à toi de choisir. = Tocca a te scegliere. | B1
+C'est à toi :: tocca a te
+de choisir :: scegliere
+nota: **C'est à moi** può voler dire «tocca a me» oppure «è mio».
+
+## Il vaut mieux que tu restes. = È meglio che tu resti. | B1
+Il vaut mieux que :: è meglio che (valoir mieux)
+tu restes :: tu resti (congiuntivo)
+nota: **Rester** non vuol dire «restare senza»: è semplicemente rimanere.
+
+## Je m'en souviendrai toute ma vie. = Me ne ricorderò per tutta la vita. | B1
+Je m'en souviendrai :: me ne ricorderò (se souvenir de → en)
+toute ma vie :: tutta la mia vita
+nota: **Se souvenir de** qualcosa, ma **se rappeler** qualcosa (senza de).
+
+## Quoi qu'il arrive, je serai là. = Qualunque cosa accada, ci sarò. | B2
+Quoi qu' :: qualunque cosa
+il arrive :: succeda (congiuntivo, soggetto impersonale)
+je serai là :: ci sarò
+nota: **Quoi que** (due parole) = qualunque cosa; **quoique** = benché.
+
+## Encore faudrait-il qu'il le sache. = Bisognerebbe però che lo sapesse. | B2
+Encore :: però (introduce una riserva)
+faudrait-il :: bisognerebbe (inversione)
+qu'il le sache :: che lo sapesse (congiuntivo presente)
+nota: Costruzione del registro curato: **encore faut-il que** = a patto che sia vero.
+
+## Je crains qu'il ne soit trop tard. = Temo che sia troppo tardi. | B2
+Je crains que :: temo che
+il ne soit :: sia (il «ne» espletivo non nega)
+trop tard :: troppo tardi
+nota: Il **ne** dopo craindre, avant que, à moins que non significa «non».
+
+## À peine était-il parti que le téléphone sonna. = Era appena uscito quando squillò il telefono. | B2
+À peine :: appena
+était-il parti :: era partito (inversione dopo à peine)
+que :: quando
+le téléphone sonna :: il telefono squillò (passé simple)
+nota: Stile narrativo: il passé simple e l'inversione si incontrano nei romanzi.
+
+## Loin de me décourager, cet échec m'a donné envie de recommencer. = Invece di scoraggiarmi, quel fallimento mi ha fatto venire voglia di ricominciare. | B2
+Loin de me décourager :: lungi dallo scoraggiarmi
+cet échec :: questo fallimento
+m'a donné envie de :: mi ha dato voglia di
+recommencer :: ricominciare
+nota: **Loin de** + infinito sostituisce con eleganza una frase con «au lieu de».
+
+## Il aurait mieux valu qu'on se taise. = Sarebbe stato meglio che stessimo zitti. | B2
+Il aurait mieux valu :: sarebbe stato meglio
+qu'on se taise :: che ci tacessimo (congiuntivo presente, anche dopo un passato)
+nota: Nel francese corrente il congiuntivo presente sostituisce l'imperfetto del congiuntivo.
+
+## Pour peu qu'on s'y intéresse, c'est passionnant. = Basta interessarsene un po' e diventa appassionante. | B2
+Pour peu que :: basta che, per poco che
+on s'y intéresse :: ci si interessi (congiuntivo)
+c'est passionnant :: è appassionante
+nota: **S'intéresser à** → **s'y intéresser**.
