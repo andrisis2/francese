@@ -1,0 +1,444 @@
+# Settimana 28 | Ambiente
+
+## Giorno 190 | Il clima
+obiettivo: Parlare di cambiamento climatico.
+breve: le réchauffement, la canicule, la fonte des glaces, les émissions.
+
+### Lezione
+#### Le constat
+**La planète se réchauffe. Les canicules sont plus fréquentes, les glaciers fondent et le niveau de la mer monte.**
+
+| Cause | Effet |
+| **les gaz à effet de serre** | **le réchauffement** |
+| **la déforestation** | **la perte de biodiversité** |
+| **la surconsommation** | **l'épuisement des ressources** |
+
+---
+#### Exprimer l'évolution
+**de plus en plus, de moins en moins, au fur et à mesure que, à mesure que.**
+
+> **Au fur et à mesure que la température monte, les glaciers reculent.**
+
+### Parole
+le climat = il clima [m] /lë klimà/
+la canicule = l'ondata di caldo [f] /la kanikül/
+le glacier = il ghiacciaio [m] /lë glasié/
+fondre = sciogliersi [v] /fõdr/
+l'effet de serre = l'effetto serra [m] /lefè dë sèr/
+les émissions = le emissioni [f] /lez emisiõ/
+la déforestation = la deforestazione [f] /la deforestasiõ/
+la biodiversité = la biodiversità [f] /la biodiversité/
+au fur et à mesure = man mano che [espr] /o für é a mëzür/
+se réchauffer = riscaldarsi [v] /së reshofé/
+reculer = arretrare [v] /rëkülé/
+inquiétant = preoccupante [agg] /ẽkietã/
+l'urgence = l'urgenza [f] /lürjãs/
+agir = agire [v] /ajìr/
+
+### Frasi
+La planète se réchauffe de plus en plus. = Il pianeta si scalda sempre di più.
+Les glaciers fondent à cause de la chaleur. | Les glaciers fondent à cause du réchauffement. = I ghiacciai si sciolgono per il caldo.
+Il y a eu trois canicules cet été. = Quest'estate ci sono state tre ondate di caldo.
+Il faut réduire les émissions. = Bisogna ridurre le emissioni.
+La situation est très inquiétante. = La situazione è molto preoccupante.
+Il est urgent d'agir. = È urgente agire.
+La forêt recule chaque année. = La foresta arretra ogni anno.
+
+### Esercizi
+? La Terre se ___. {réchauffe | réchauffer | chauffe de} = La Terra si scalda.
+? «l'ondata di caldo» è… {la canicule | la chaleur douce | la canne}
+? Les glaces ___. {fondent | fondissent | se font} = I ghiacci si sciolgono.
+? Au fur et à ___ que la mer monte. {mesure | mesurer | mètre} = Man mano che il mare sale.
+? Il faut ___ les émissions de CO2. {réduire | séduire | reconduire} = Bisogna ridurre le emissioni.
+> Scrivi «l'effetto serra» → l'effet de serre = l'effetto serra
+~ Les hivers sont de moins en moins froids. = Gli inverni sono sempre meno freddi.
+@ Aujourd'hui, à Lyon, il fera quarante degrés. → Che cosa c'è? {un'ondata di caldo | una tempesta | un'alluvione} = Oggi a Lione ci saranno quaranta gradi.
+% La biodiversité est menacée. = La biodiversità è minacciata.
+? Il est urgent ___ agir. {d' | à | que} = È urgente agire.
+
+### Traduci
+Le climat change. = Il clima cambia.
+Les étés sont de plus en plus chauds. = Le estati sono sempre più calde.
+Nous devons agir maintenant. | On doit agir maintenant. = Dobbiamo agire ora.
+La mer monte à cause des glaces. | La mer monte parce que les glaces fondent. = Il mare sale perché i ghiacci si sciolgono.
+Il faut que nous protégions la planète. | Il faut qu'on protège la planète. = Bisogna che proteggiamo il pianeta.
+J'ai peur que la forêt disparaisse. = Temo che la foresta scompaia.
+
+### Vivo
+- Notizie (20 min): cerca un articolo francese sul clima e segna cause ed effetti.
+- Parlato (10 min): riassumilo in un minuto.
+
+## Giorno 191 | Energia e risorse
+obiettivo: Parlare di energia e risparmio.
+breve: les énergies renouvelables, le nucléaire, économiser, gaspiller.
+
+### Lezione
+#### Les sources d'énergie
+| Fossiles | Renouvelables | Autre |
+| **le pétrole** | **le solaire** | **le nucléaire** |
+| **le gaz** | **l'éolien** | |
+| **le charbon** | **l'hydraulique** | |
+
+La Francia produce gran parte dell'elettricità col **nucléaire**: se ne discute molto.
+
+---
+#### Au quotidien
+- **J'éteins la lumière en sortant.**
+- **Je baisse le chauffage.**
+- **On prend des douches courtes.**
+- **On consomme moins.**
+
+### Parole
+produire = produrre [v] /prodüìr/
+la colline = la collina [f] /la kolìn/
+le pétrole = il petrolio [m] /lë petròl/
+le gaz = il gas [m] /lë gaz/
+le charbon = il carbone [m] /lë sharbõ/
+le solaire = l'energia solare [m] /lë solèr/
+l'éolien = l'eolico [m] /leoliẽ/
+le nucléaire = il nucleare [m] /lë nükleèr/
+renouvelable = rinnovabile [agg] /rënuvëlàbl/
+l'électricité = l'elettricità [f] /lelektrisité/
+consommer = consumare [v] /kõsomé/
+la consommation = il consumo [f] /la kõsomasiõ/
+baisser = abbassare [v] /besé/
+la ressource = la risorsa [f] /la rësùrs/
+épuiser = esaurire [v] /epüizé/
+les panneaux solaires = i pannelli solari [m] /le panó solèr/
+
+### Frasi
+Nous avons installé des panneaux solaires. = Abbiamo installato dei pannelli solari.
+La France dépend beaucoup du nucléaire. = La Francia dipende molto dal nucleare.
+Éteignez la lumière quand vous sortez. = Spegnete la luce quando uscite.
+On consomme trop d'énergie. = Si consuma troppa energia.
+Les ressources ne sont pas infinies. = Le risorse non sono infinite.
+J'ai baissé le chauffage d'un degré. = Ho abbassato il riscaldamento di un grado.
+L'éolien et le solaire sont des énergies renouvelables. = Eolico e solare sono energie rinnovabili.
+
+### Esercizi
+? Les panneaux ___ produisent de l'électricité. {solaires | solaire | soleils} = I pannelli solari producono elettricità.
+? «rinnovabile» è… {renouvelable | renouvellé à | nouvelable}
+? Pour économiser, je ___ le chauffage. {baisse | monte | gaspille} = Per risparmiare abbasso il riscaldamento.
+? Le charbon est une énergie ___. {fossile | renouvelable | éolienne} = Il carbone è un'energia fossile.
+> Scrivi «il consumo» → la consommation = il consumo
+~ Si on continue ainsi, on va épuiser les ressources. = Se continuiamo così esauriremo le risorse.
+@ Une famille a réduit sa consommation de gaz de vingt pour cent. → Quanto ha ridotto? {20% | 12% | 2%} = Una famiglia ha ridotto il consumo di gas del venti per cento.
+% L'électricité coûte cher. = L'elettricità costa cara.
+? J'éteins la lumière ___ sortant. {en | à | par} = Spengo la luce uscendo.
+
+### Traduci
+Il faut économiser l'énergie. = Bisogna risparmiare energia.
+Le gaz coûte de plus en plus cher. = Il gas costa sempre di più.
+Nous consommons moins qu'avant. | On consomme moins qu'avant. = Consumiamo meno di prima.
+Éteins la télé, s'il te plaît. = Spegni la tivù, per favore.
+Il y a des éoliennes sur la colline. | Il y a de l'éolien ici. = Ci sono pale eoliche sulla collina.
+On pourrait produire notre électricité. = Potremmo produrre la nostra elettricità.
+
+### Vivo
+- Azione (20 min): fai il giro di casa e di' come risparmiare.
+- Dibattito (10 min): nucleare sì o no: tre argomenti per parte.
+
+## Giorno 192 | I rifiuti e il riciclo
+obiettivo: Parlare di raccolta differenziata e zero sprechi.
+breve: trier, le verre, le plastique, le compost, jetable, réutilisable.
+
+### Lezione
+#### Le tri
+| Contenitore | Che cosa |
+| **le bac jaune** | carta, plastica, metallo |
+| **le conteneur à verre** | vetro |
+| **la poubelle grise / noire** | indifferenziato |
+| **le compost** | scarti organici |
+
+---
+#### Réduire
+- **refuser** les sacs en plastique
+- **réutiliser** les bouteilles
+- **acheter en vrac** (sfuso)
+- **réparer** au lieu de jeter
+
+> **Zéro déchet** è un movimento molto vivo in Francia.
+
+### Parole
+trier = differenziare [v] /trié/
+le tri = la raccolta differenziata [m] /lë tri/
+le plastique = la plastica [m] /lë plastìk/
+le carton = il cartone [m] /lë kartõ/
+le métal = il metallo [m] /lë metàl/
+les ordures = l'immondizia [f] /lez ordür/
+la benne = il cassonetto [f] /la bèn/
+le compost = il compost [m] /lë kõpòst/
+jetable = usa e getta [agg] /jëtàbl/
+réutilisable = riutilizzabile [agg] /reütilizàbl/
+jeter = buttare [v] /jëté/
+en vrac = sfuso [espr] /ã vrak/
+l'emballage = l'imballaggio [m] /lãbalàj/
+le gaspillage = lo spreco [m] /lë gaspijàj/
+
+### Frasi
+Chez nous, on trie les déchets. = Da noi si fa la differenziata.
+Le verre va dans ce conteneur. | Le verre se jette ici. = Il vetro va in questo contenitore.
+Il faut réduire les emballages. = Bisogna ridurre gli imballaggi.
+J'achète le riz en vrac. = Compro il riso sfuso.
+Ne jette pas ça, on peut le réparer. = Non buttarlo, si può riparare.
+Les gobelets jetables sont interdits ici. | Les verres jetables sont interdits ici. = Qui i bicchieri usa e getta sono vietati.
+Le gaspillage alimentaire est énorme. | Le gaspillage est énorme. = Lo spreco alimentare è enorme.
+
+### Esercizi
+? Le verre va avec ___. {le verre | le compost | le carton} = Il vetro va col vetro.
+? Les épluchures vont dans le ___. {compost | carton | métal} = Le bucce vanno nel compost.
+? Il contrario di «jetable» è… {réutilisable | recyclé | sale}
+? Il ne faut pas ___ les piles à la poubelle. {jeter | trier | acheter} = Non si buttano le pile nel cestino.
+? J'achète les pâtes en ___. {vrac | paquet unique | boîte jetable} = Compro la pasta sfusa.
+> Scrivi «lo spreco» → le gaspillage = lo spreco
+~ Nous prenons nos propres sacs au supermarché. = Al supermercato portiamo le nostre borse.
+@ La benne à verre est au bout de la rue. → Dov'è il contenitore del vetro? {in fondo alla via | davanti alla porta | in cantina} = Il cassonetto del vetro è in fondo alla via.
+% Il faut trier les déchets. = Bisogna differenziare i rifiuti.
+? Je refuse les sacs en ___. {plastique | plâtre | papier froissé} = Rifiuto i sacchetti di plastica.
+
+### Traduci
+Où est-ce que je jette cette bouteille ? = Dove butto questa bottiglia?
+Je trie le verre et le carton. = Differenzio vetro e cartone.
+Il y a trop d'emballages. = Ci sono troppi imballaggi.
+C'est mieux de réparer que de jeter. = È meglio riparare che buttare.
+Nous ne voulons plus de plastique. | On ne veut plus de plastique. = Non vogliamo più plastica.
+Si tout le monde triait, la ville serait plus propre. = Se tutti differenziassero, la città sarebbe più pulita.
+
+### Vivo
+- Parlato (20 min): come differenziate i rifiuti in casa? Spiegalo.
+- Lettura (10 min): leggi le istruzioni di riciclo su tre confezioni.
+
+## Giorno 193 | La città sostenibile
+obiettivo: Immaginare una città più verde.
+breve: les pistes cyclables, les zones piétonnes, les espaces verts, les transports en commun.
+
+### Lezione
+#### Des idées pour la ville
+- **développer les pistes cyclables**
+- **créer des zones piétonnes**
+- **planter des arbres**
+- **rendre les transports en commun gratuits**
+- **végétaliser les toits**
+
+---
+#### Rendre + adjectif
+**rendre** vale «rendere»: **rendre la ville plus agréable**, **Ça me rend heureux.**
+
+> Non si usa **faire** + aggettivo: «mi fa felice» è **ça me rend heureux**.
+
+### Parole
+nerveux = nervoso [agg; femminile nerveuse] /nervö/
+le centre = il centro [m] /lë sãtr/
+la piste cyclable = la pista ciclabile [f] /la pist siklàbl/
+la zone piétonne = la zona pedonale [f] /la zon pietòn/
+le piéton = il pedone [m] /lë pietõ/
+les espaces verts = le aree verdi [m] /lez espàs vèr/
+les transports en commun = i mezzi pubblici [m] /le trãspòr ã komẽ/
+planter = piantare [v] /plãté/
+le toit = il tetto [m] /lë tuà/
+végétaliser = rendere verde [v] /vejetalizé/
+développer = sviluppare [v] /devëlopé/
+rendre gratuit = rendere gratuito [espr] /rãdr gratüì/
+durable = sostenibile, duraturo [agg] /düràbl/
+la qualité de vie = la qualità della vita [f] /la kalité dë vi/
+l'urbanisme = l'urbanistica [m] /lürbanìsm/
+le riverain = il residente di una via [m] /lë rivërẽ/
+
+### Frasi
+Il faudrait plus de pistes cyclables. = Ci vorrebbero più piste ciclabili.
+Le centre est devenu piéton. = Il centro è diventato pedonale.
+On a planté des arbres sur la place. = Hanno piantato alberi in piazza.
+Les espaces verts rendent la ville plus agréable. = Le aree verdi rendono la città più gradevole.
+Les transports en commun devraient être gratuits. = I mezzi pubblici dovrebbero essere gratuiti.
+Les riverains ne sont pas tous d'accord. = I residenti non sono tutti d'accordo.
+C'est une solution durable. = È una soluzione sostenibile.
+
+### Esercizi
+? Les vélos roulent sur les pistes ___. {cyclables | cyclistes | piétonnes} = Le bici vanno sulle ciclabili.
+? «pedone» è… {piéton | pied | pédale}
+? Ça me ___ heureux. {rend | fait | donne} = Mi rende felice.
+? Un jardin sur un ___. {toit | sol | plafond de cave} = Un giardino sul tetto.
+> Scrivi «sostenibile» → durable = sostenibile
+~ La qualité de vie est meilleure qu'avant. = La qualità della vita è migliore di prima.
+@ La mairie veut rendre le centre piéton le week-end. → Che cosa vuole il comune? {centro pedonale nel fine settimana | più parcheggi | meno alberi} = Il comune vuole il centro pedonale nel fine settimana.
+% Il faudrait planter des arbres. = Bisognerebbe piantare alberi.
+? Il faut ___ les transports en commun. {développer | démolir | dépenser} = Bisogna sviluppare i mezzi pubblici.
+
+### Traduci
+Je voudrais plus d'espaces verts dans mon quartier. = Vorrei più verde nel mio quartiere.
+Les voitures ne peuvent plus entrer au centre. = Le auto non possono più entrare in centro.
+Si la mairie plantait des arbres, il ferait moins chaud. = Se il comune piantasse alberi farebbe meno caldo.
+C'est une bonne idée de prendre les transports en commun. = È una buona idea usare i mezzi pubblici.
+Le bruit rend les gens nerveux. | Le bruit énerve les gens. = Il rumore rende nervosa la gente.
+Il y a une piste cyclable près de chez moi. = C'è una ciclabile vicino a casa mia.
+
+### Vivo
+- Progetto (25 min): disegna la tua città ideale e presentala.
+- Scrittura (5 min): tre proposte al sindaco.
+
+## Giorno 194 | Proporre soluzioni
+obiettivo: Formulare proposte e discuterle.
+breve: Il suffirait de… / On n'a qu'à… / Pourquoi ne pas… ? / Il serait temps que…
+
+### Lezione
+#### Proposer
+| Formule | Esempio |
+| **Il suffirait de** + inf | **Il suffirait de prendre le vélo.** |
+| **Pourquoi ne pas** + inf | **Pourquoi ne pas essayer ?** |
+| **On n'a qu'à** + inf | **On n'a qu'à demander.** |
+| **Il serait temps que** + subj | **Il serait temps qu'on agisse.** |
+| **Ce serait mieux de** + inf | **Ce serait mieux de partir tôt.** |
+
+---
+#### Répondre
+**C'est une piste à explorer. · Ça ne résoudra rien. · Encore faut-il que ça soit possible.**
+
+### Parole
+il suffirait de = basterebbe [espr] /il süfirè dë/
+suffire = bastare [v] /süfìr/
+on n'a qu'à = basta [espr] /õ na ka/
+il serait temps que = sarebbe ora che [espr] /il sërè tã kë/
+résoudre = risolvere [v] /rezudr/
+la piste = la pista, l'ipotesi [f] /la pist/
+envisager = prevedere, considerare [v] /ãvizajé/
+mettre en place = mettere in atto [espr] /mètr ã plas/
+encourager = incoraggiare [v] /ãkurajé/
+sensibiliser = sensibilizzare [v] /sãsibilizé/
+taxer = tassare [v] /taksé/
+la taxe = la tassa [f] /la taks/
+l'initiative = l'iniziativa [f] /linisiatìv/
+collectif = collettivo [agg; femminile collective] /kolektìf/
+
+### Frasi
+Il suffirait de prendre moins la voiture. = Basterebbe usare meno l'auto.
+On n'a qu'à leur demander. = Basta chiederglielo.
+Pourquoi ne pas mettre en place des vélos gratuits ? = Perché non mettere bici gratuite?
+Il serait temps que les villes agissent. = Sarebbe ora che le città agissero.
+Cela ne résout pas le problème. | Ça ne résout pas le problème. = Questo non risolve il problema.
+C'est une piste à envisager. = È un'ipotesi da considerare.
+Il faut encourager les initiatives collectives. = Bisogna incoraggiare le iniziative collettive.
+
+### Esercizi
+? Il suffirait ___ prendre le bus. {de | à | que} = Basterebbe prendere l'autobus.
+? On n'a ___ demander. {qu'à | que de | pas qu'en} = Basta chiedere.
+? Il serait temps qu'on ___. {agisse | agit | agira} = Sarebbe ora di agire.
+? Ça ne ___ rien. {résout | résolve | résoudre} = Non risolve niente.
+? Pourquoi ne ___ essayer ? {pas | plus de | jamais de} = Perché non provare?
+> Scrivi «risolvere» → résoudre = risolvere
+> Scrivi «l'iniziativa» → l'initiative = l'iniziativa
+~ On pourrait taxer les emballages inutiles. = Si potrebbero tassare gli imballaggi inutili.
+@ Et si on organisait des covoiturages ? | Et si on partageait les voitures ? → Che cosa propone? {di condividere le auto | di vietare le auto | di comprare auto nuove} = E se condividessimo le auto?
+% Il serait temps d'agir. = Sarebbe ora di agire.
+
+### Traduci
+Il suffirait d'éteindre les lumières la nuit. = Basterebbe spegnere le luci di notte.
+On pourrait planter un arbre pour chaque enfant. = Si potrebbe piantare un albero per ogni bambino.
+Cette solution ne résout rien. = Questa soluzione non risolve niente.
+Il serait temps que nous changions nos habitudes. | Il serait temps qu'on change nos habitudes. = Sarebbe ora di cambiare abitudini.
+Pourquoi ne pas commencer aujourd'hui ? = Perché non cominciare oggi?
+Il faut sensibiliser les jeunes. = Bisogna sensibilizzare i giovani.
+
+### Vivo
+- Parlato (25 min): tre problemi del tuo quartiere e, per ciascuno, due proposte.
+- Scrittura (5 min): la migliore in una lettera di cinque righe.
+
+## Giorno 195 | Le preposizioni dei verbi
+obiettivo: Non sbagliare à e de dopo i verbi.
+breve: commencer à, essayer de, réussir à, finir de, aider à, penser à / penser de.
+
+### Lezione
+#### À, de ou rien ?
+| **+ à** | **+ de** | **diretto** |
+| commencer à | arrêter de | aimer |
+| apprendre à | essayer de | vouloir |
+| réussir à | finir de | pouvoir |
+| aider à | oublier de | devoir |
+| continuer à | décider de | préférer |
+| s'habituer à | avoir besoin de | espérer |
+
+---
+#### Deux sens
+- **penser à** (pensare a) / **penser de** (avere un'opinione)
+- **tenir à** (tenerci) / **tenir de** (somigliare)
+- **manquer à** (mancare a qualcuno) / **manquer de** (scarseggiare di)
+
+> Nelle domande: **À quoi tu penses ? De quoi tu parles ?** La preposizione resta davanti.
+
+### Parole
+à quoi = a che cosa [pron] /a kuà/
+de quoi = di che cosa [pron] /dë kuà/
+apprendre à faire = imparare a fare [espr] /aprãdr a fèr/
+tenir de = somigliare a [espr] /tënìr dë/
+manquer de = scarseggiare di [espr] /mãké dë/
+se mettre à = mettersi a [espr] /së mètr a/
+avoir du mal à = fare fatica a [espr] /avuàr dü mal a/
+se contenter de = accontentarsi di [espr] /së kõtãté dë/
+se contenter = accontentarsi [v] /së kõtãté/
+s'occuper à = dedicarsi a [espr] /soküpé a/
+tarder à = tardare a [espr] /tardé a/
+tarder = tardare [v] /tardé/
+hésiter à = esitare a [espr] /ezité a/
+refuser de = rifiutare di [espr] /rëfüzé dë/
+
+### Frasi
+Il commence à pleuvoir. = Comincia a piovere.
+J'ai oublié de fermer la porte. = Ho dimenticato di chiudere la porta.
+Elle a réussi à trouver un travail. = È riuscita a trovare lavoro.
+De quoi parlez-vous ? = Di che cosa parlate?
+À quoi tu penses ? = A che cosa pensi?
+J'ai du mal à me réveiller. = Faccio fatica a svegliarmi.
+Il tient beaucoup de son père. = Somiglia molto a suo padre.
+
+### Esercizi
+? J'essaie ___ comprendre. {de | à | -} = Cerco di capire.
+? Il apprend ___ conduire. {à | de | pour} = Impara a guidare.
+? Elle veut ___ partir. {- | de | à} = Vuole partire.
+? Nous avons décidé ___ rester. {de | à | que de à} = Abbiamo deciso di restare.
+? À quoi ___ ? → «A che cosa pensi?» {tu penses | penses-tu à | de tu penses} = A che cosa pensi?
+? Aide-moi ___ porter la valise. {à | de | pour de} = Aiutami a portare la valigia.
+> Scrivi «fare fatica a» → avoir du mal à = fare fatica a
+~ Je me suis mis à chanter. = Mi sono messo a cantare.
+% N'hésite pas à m'appeler. = Non esitare a chiamarmi.
+@ Le magasin manque de personnel. | Nous manquons de temps. → Che cosa manca? {personale o tempo | soldi | spazio} = Manca il tempo.
+
+### Traduci
+J'ai commencé à étudier le français. = Ho cominciato a studiare francese.
+Tu as oublié de m'appeler. = Ti sei dimenticato di chiamarmi.
+Elle continue à travailler. = Continua a lavorare.
+Il a refusé de répondre. = Ha rifiutato di rispondere.
+De quoi as-tu besoin ? | De quoi est-ce que tu as besoin ? = Di che cosa hai bisogno?
+Nous avons réussi à dormir. | On a réussi à dormir. = Siamo riusciti a dormire.
+
+### Vivo
+- Parlato (20 min): venti frasi con venti verbi della tabella.
+- Palestra (10 min): gli esercizi sulle preposizioni nella sezione «Palestra».
+
+## Giorno 196 | Ripasso e test del modulo 7
+obiettivo: Leggere un articolo su un quartiere che cambia.
+
+### Lettura | Un quartier qui change | Un quartiere che cambia
+Il y a dix ans, la rue des Lilas était l'une des plus bruyantes de la ville. = Dieci anni fa via dei Lillà era una delle più rumorose della città.
+Les voitures y passaient jour et nuit et personne n'osait laisser jouer les enfants. = Le auto ci passavano giorno e notte e nessuno osava lasciar giocare i bambini.
+En 2022, la mairie a décidé de la rendre piétonne. = Nel 2022 il comune ha deciso di renderla pedonale.
+Des arbres ont été plantés et une piste cyclable a été créée. = Sono stati piantati alberi ed è stata creata una ciclabile.
+Certains commerçants avaient peur de perdre leurs clients. = Alcuni negozianti temevano di perdere i clienti.
+Aujourd'hui, ils reconnaissent qu'ils s'étaient trompés : on vient à pied, on prend le temps, on achète davantage. = Oggi ammettono che si erano sbagliati: si viene a piedi, si va con calma, si compra di più.
+Tout n'est pas parfait : le compost collectif sent parfois mauvais. = Non è tutto perfetto: il compost condominiale a volte puzza.
+Mais une habitante résume : « Je n'aurais jamais cru entendre des oiseaux sous ma fenêtre. » = Ma un'abitante riassume: «Non avrei mai creduto di sentire gli uccelli sotto la finestra.»
+
+### Domande
+? Com'era la via dieci anni fa? {molto rumorosa | pedonale | piena di alberi}
+? Che cosa ha deciso il comune? {di renderla pedonale | di costruire un parcheggio | di chiudere i negozi}
+? Che cosa temevano i negozianti? {di perdere i clienti | di pagare più tasse | di dover chiudere di notte}
+? Che cosa dice l'abitante? {sente gli uccelli | dorme peggio | vuole traslocare}
+
+### Traduci
+La rue est devenue piétonne. = La via è diventata pedonale.
+Des arbres ont été plantés sur la place. = In piazza sono stati piantati alberi.
+Les commerçants pensaient qu'ils perdraient des clients. = I negozianti pensavano che avrebbero perso clienti.
+Il y a beaucoup moins de bruit qu'avant. = C'è molto meno rumore di prima.
+Il faudrait faire la même chose dans notre quartier. | On devrait faire la même chose dans notre quartier. = Bisognerebbe fare lo stesso nel nostro quartiere.
+
+### Vivo
+- Scrittura (25 min): il tuo quartiere dieci anni fa e oggi, venti righe.
+- Parlato (5 min): la conclusione a voce.
