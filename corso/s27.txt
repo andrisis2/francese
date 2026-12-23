@@ -1,0 +1,447 @@
+# Settimana 27 | Tecnologia
+
+## Giorno 183 | Il computer e il telefono
+obiettivo: Usare il lessico tecnico quotidiano.
+breve: le clavier, la souris, la clé USB, télécharger, enregistrer, imprimer.
+
+### Lezione
+#### Le matériel
+**l'ordinateur portable, le clavier, la souris, l'écran, l'imprimante, la tablette, le chargeur, la clé USB.**
+
+---
+#### Les actions
+| | |
+| **allumer / éteindre** | accendere / spegnere |
+| **télécharger** | scaricare |
+| **enregistrer** (ou **sauvegarder**) | salvare |
+| **imprimer** | stampare |
+| **cliquer** | cliccare |
+| **taper** | digitare |
+| **redémarrer** | riavviare |
+
+> **Ça bugue** = va in errore. **Ça rame** = è lentissimo.
+
+### Parole
+déchargé = scarico [agg] /desharjé/
+le clavier = la tastiera [m] /lë klavié/
+la souris = il mouse, il topo [f] /la surì/
+l'imprimante = la stampante [f] /lẽprimãt/
+le chargeur = il caricabatterie [m] /lë sharjör/
+la tablette = il tablet [f] /la tablèt/
+télécharger = scaricare [v] /telesharjé/
+imprimer = stampare [v] /ẽprimé/
+cliquer = cliccare [v] /kliké/
+taper = digitare, battere [v] /tapé/
+redémarrer = riavviare [v] /rëdemaré/
+le fichier = il file [m] /lë fishié/
+le dossier (computer) = la cartella [m] /lë dosié/
+ça rame = è lentissimo [espr] /sa ram/
+ça bugue = va in errore [espr] /sa büg/
+
+### Frasi
+Mon ordinateur rame, je vais le redémarrer. = Il computer va lentissimo, lo riavvio.
+Enregistre ton fichier avant de fermer. = Salva il file prima di chiudere.
+Où est mon chargeur ? = Dov'è il caricabatterie?
+Il faut télécharger l'application. = Bisogna scaricare l'app.
+L'imprimante ne marche jamais quand on en a besoin. = La stampante non funziona mai quando serve.
+Cliquez sur le bouton vert. = Cliccate sul pulsante verde.
+Tapez votre mot de passe. = Digitate la password.
+
+### Esercizi
+? «scaricare» è… {télécharger | décharger | charger}
+? Con il ___ si scrive. {clavier | chargeur | dossier} = Con la tastiera si scrive.
+? La ___ est le petit appareil qu'on déplace sur la table. {souris | tablette | clé} = Il mouse è il piccolo apparecchio.
+? Avant de fermer, il faut ___ le fichier. {enregistrer | imprimer | taper} = Prima di chiudere bisogna salvare.
+> Scrivi «stampare» → imprimer = stampare
+> Scrivi «il caricabatterie» → le chargeur = il caricabatterie
+~ Ma tablette n'a plus de batterie. = Il mio tablet è scarico.
+@ Ça bugue tout le temps depuis la mise à jour. | Ça bugue depuis ce matin. → Problema? {va in errore | è scarico | non si accende} = Da stamattina va in errore.
+% Il faut éteindre l'ordinateur. = Bisogna spegnere il computer.
+
+### Traduci
+Mon téléphone est déchargé. | Mon portable n'a plus de batterie. = Il mio telefono è scarico.
+Je dois imprimer ce document. = Devo stampare questo documento.
+As-tu téléchargé le fichier ? | Tu as téléchargé le fichier ? = Hai scaricato il file?
+Allume l'ordinateur, s'il te plaît. = Accendi il computer, per favore.
+Mon ordinateur est trop lent. = Il mio computer è troppo lento.
+Si ça ne marche pas, redémarre. = Se non funziona, riavvia.
+
+### Vivo
+- Impostazioni (20 min): metti il computer in francese e leggi i menu.
+- Parlato (10 min): spiega a un nonno come mandare una foto.
+
+## Giorno 184 | Se faire + infinito
+obiettivo: Dire «farsi fare qualcosa».
+breve: Je me fais couper les cheveux. Elle s'est fait voler son sac.
+
+### Lezione
+#### Faire et se faire
+- **faire** + infinito = far fare: **Je fais réparer ma voiture.**
+- **se faire** + infinito = farsi fare: **Je me fais couper les cheveux.**
+
+#### Quand on subit
+**se faire** serve anche per ciò che capita di spiacevole:
+
+- **Je me suis fait voler mon portable.** (me l'hanno rubato)
+- **Il s'est fait gronder.** (è stato sgridato)
+
+---
+#### Deux détails
+1. Il participio **fait** davanti a un infinito **non si accorda**: **Elle s'est fait opérer.**
+2. L'ordine: pronome + faire + infinito: **Je le fais venir.**
+
+> Parlando: **Tu t'es fait avoir !** (ti hanno fregato!)
+
+### Parole
+faire réparer = far riparare [espr] /fèr reparé/
+se faire couper les cheveux = farsi tagliare i capelli [espr] /së fèr kupé le shëvö/
+faire venir = far venire [espr] /fèr vënìr/
+se faire voler = farsi rubare [espr] /së fèr volé/
+se faire opérer = farsi operare [espr] /së fèr operé/
+opérer = operare [v] /operé/
+gronder = sgridare [v] /grõdé/
+livrer = consegnare a domicilio [v] /livré/
+la livraison = la consegna [f] /la livrezõ/
+le livreur = il fattorino [m] /lë livrör/
+le plombier = l'idraulico [m] /lë plõbié/
+l'électricien = l'elettricista [m] /lelektrisiẽ/
+le technicien = il tecnico [m] /lë teknisiẽ/
+la fuite d'eau = la perdita d'acqua [f] /la füìt dó/
+
+### Frasi
+Je vais me faire couper les cheveux. = Vado a farmi tagliare i capelli.
+Nous avons fait venir le plombier. | On a fait venir le plombier. = Abbiamo chiamato l'idraulico.
+Elle s'est fait voler son sac dans le métro. = Le hanno rubato la borsa in metro.
+Fais-toi livrer une pizza. = Fatti portare una pizza.
+Il s'est fait opérer du genou. = Si è fatto operare al ginocchio.
+Je dois faire réparer la fuite d'eau. = Devo far riparare la perdita.
+Ça me fait rire. = Mi fa ridere.
+
+### Esercizi
+? Je me fais ___ les cheveux. {couper | coupé | coupe} = Mi faccio tagliare i capelli.
+? Elle s'est ___ voler son vélo. {fait | faite | faits} = Le hanno rubato la bici.
+? Nous avons ___ réparer le chauffage. {fait | faite | faits} = Abbiamo fatto riparare il riscaldamento.
+? Il ___ fait venir le médecin. {a | s'est | est} = Ha fatto venire il medico.
+? «l'idraulico» è… {le plombier | l'électricien | le livreur}
+> (se faire) Je / couper les cheveux (passé composé) → je me suis fait couper les cheveux
+> Scrivi «la consegna» → la livraison = la consegna
+~ La livraison sera faite demain matin. = La consegna sarà domattina.
+@ Mon fils s'est fait gronder par sa maîtresse. → Che cosa è successo? {è stato sgridato | è stato premiato | si è fatto male} = Mio figlio è stato sgridato dalla maestra.
+% Fais-le entrer. = Fallo entrare.
+
+### Traduci
+Je fais réparer mon vélo. = Faccio riparare la bici.
+Elle se fait couper les cheveux ce matin. = Stamattina si fa tagliare i capelli.
+Il s'est fait voler son portefeuille. = Gli hanno rubato il portafoglio.
+Ce film me fait pleurer. = Questo film mi fa piangere.
+Tu peux faire livrer le colis chez moi. = Puoi far consegnare il pacco da me.
+Nous devons appeler un électricien. | On doit appeler un électricien. = Dobbiamo chiamare un elettricista.
+
+### Vivo
+- Parlato (20 min): che cosa fai da te e che cosa ti fai fare? Due minuti.
+- Scrittura (10 min): telefona (per iscritto) all'idraulico.
+
+## Giorno 185 | L'intelligenza artificiale
+obiettivo: Discutere di un tema di attualità.
+breve: l'IA, un logiciel, automatiser, menacer, remplacer.
+
+### Lezione
+#### Le sujet du siècle
+**L'intelligence artificielle (IA)** écrit des textes, traduit, reconnaît des images.
+
+| Espoirs | Inquiétudes |
+| **gagner du temps** | **la perte d'emplois** |
+| **aider les médecins** | **la désinformation** |
+| **apprendre les langues** | **la dépendance** |
+
+---
+#### Pour débattre
+- **D'un côté…, de l'autre…**
+- **Personne ne peut nier que…**
+- **Encore faut-il que…** (bisogna però che…)
+
+> Con **Encore faut-il que** serve il congiuntivo.
+
+### Parole
+l'intelligence artificielle = l'intelligenza artificiale [f] /lẽtelijãs artifisièl/
+automatiser = automatizzare [v] /otomatizé/
+remplacer = sostituire [v] /rãplasé/
+menacer = minacciare [v] /mënasé/
+la menace = la minaccia [f] /la mënàs/
+l'emploi = l'impiego, il posto di lavoro [m] /lãpluà/
+la donnée = il dato [f] /la doné/
+le robot = il robot [m] /lë robó/
+la machine = la macchina [f] /la mashìn/
+apprivoiser = addomesticare, familiarizzare [v] /apriuazé/
+la dépendance = la dipendenza [f] /la depãdãs/
+d'un côté ... de l'autre = da una parte ... dall'altra [espr] /dẽ koté ... dë lótr/
+encore faut-il que = bisogna però che [espr] /ãkòr fótil kë/
+le progrès = il progresso [m] /lë progrè/
+
+### Frasi
+L'intelligence artificielle va changer beaucoup de métiers. = L'intelligenza artificiale cambierà molti mestieri.
+Des robots remplacent certains ouvriers. = I robot sostituiscono alcuni operai.
+Il ne faut pas avoir peur du progrès. = Non bisogna temere il progresso.
+C'est un outil utile, encore faut-il qu'on sache s'en servir. = È uno strumento utile, bisogna però saperlo usare.
+D'un côté c'est pratique, de l'autre c'est inquiétant. | D'un côté c'est pratique, de l'autre ça fait peur. = Da una parte è comodo, dall'altra preoccupa.
+Nos données sont précieuses. = I nostri dati sono preziosi.
+La menace est réelle. | La menace est vraie. = La minaccia è reale.
+
+### Esercizi
+? «sostituire» è… {remplacer | replacer | déplacer}
+? Les machines ___ certains emplois. {menacent | menacer | menacé} = Le macchine minacciano alcuni posti.
+? Encore faut-il qu'on ___ s'en servir. {sache | sait | savait} = Bisogna però saperlo usare.
+? D'un côté…, de ___… {l'autre | l'autrement | un autre côté de} = Da una parte…, dall'altra…
+> Scrivi «il dato» → la donnée = il dato
+~ Personne ne sait ce que sera le travail dans vingt ans. = Nessuno sa come sarà il lavoro fra vent'anni.
+@ Je pense que les robots ne remplaceront jamais les infirmiers. → Opinione? {i robot non sostituiranno gli infermieri | li sostituiranno presto | gli infermieri diventeranno robot} = Penso che i robot non sostituiranno mai gli infermieri.
+% C'est un progrès incroyable. = È un progresso incredibile.
+? J'utilise l'IA ___ apprendre le français. {pour | à | de} = Uso l'IA per imparare il francese.
+
+### Traduci
+Les robots font une partie du travail. = I robot fanno una parte del lavoro.
+Il est possible que certains métiers disparaissent. = È possibile che alcuni mestieri scompaiano.
+On ne peut pas nier que ce soit utile. = Non si può negare che sia utile.
+J'ai peur que les gens ne lisent plus. = Temo che la gente non legga più.
+Elle utilise un logiciel pour traduire. = Usa un programma per tradurre.
+Il faut protéger nos données. = Bisogna proteggere i nostri dati.
+
+### Vivo
+- Dibattito (25 min): difendi e attacca l'IA, un minuto e mezzo per parte.
+- Chloé (5 min): chiedi alla tutor che cosa ne pensa e rispondile.
+
+## Giorno 186 | Vita privata
+obiettivo: Parlare di riservatezza e diritti.
+breve: la vie privée, les données personnelles, consentir, les cookies.
+
+### Lezione
+#### La vie privée
+**Le RGPD** (Regolamento europeo sui dati) protegge i cittadini: ogni sito deve chiedere il **consentement**.
+
+**Accepter / Refuser les cookies**.
+
+---
+#### Expressions utiles
+- **Je tiens à ma vie privée.**
+- **Ça ne me regarde pas.** Non sono affari miei.
+- **Mêle-toi de tes affaires !** Fatti gli affari tuoi!
+- **Je n'ai rien à cacher, mais…**
+- **Être surveillé / être fiché**
+
+### Parole
+la vie privée = la vita privata [f] /la vi privé/
+les données personnelles = i dati personali [f] /le doné personèl/
+le consentement = il consenso [m] /lë kõsãtëmã/
+consentir = acconsentire [v] /kõsãtìr/
+les cookies = i cookie [m] /le kukì/
+surveiller = sorvegliare [v] /sürveié/
+la surveillance = la sorveglianza [f] /la sürveiãs/
+cacher = nascondere [v] /kashé/
+la caméra = la telecamera [f] /la kamerà/
+ficher = schedare [v] /fishé/
+ça ne me regarde pas = non sono affari miei [espr] /sa në më rëgard pa/
+mêle-toi de tes affaires = fatti gli affari tuoi [espr] /mèl tuà dë tez afèr/
+le citoyen = il cittadino [m] /lë situaiẽ/
+la liberté d'expression = la libertà di espressione [f] /la libèrté dekspresiõ/
+
+### Frasi
+Je tiens beaucoup à ma vie privée. = Tengo molto alla mia vita privata.
+Vous pouvez refuser les cookies. = Potete rifiutare i cookie.
+Il y a des caméras dans toute la rue. = Ci sono telecamere in tutta la strada.
+Sans votre consentement, on ne peut pas utiliser vos données. = Senza il consenso non si possono usare i dati.
+Ne cache rien à ton médecin. = Non nascondere niente al medico.
+Ça ne me regarde pas. = Non sono affari miei.
+Les citoyens ont le droit de savoir. = I cittadini hanno il diritto di sapere.
+
+### Esercizi
+? Je tiens ___ ma vie privée. {à | de | en} = Tengo alla mia vita privata.
+? «il consenso» è… {le consentement | le contentement | le commencement}
+? Il a ___ la clé sous le tapis. {caché | cherché de | couché} = Ha nascosto la chiave sotto lo zerbino.
+? «sorvegliare» è… {surveiller | réveiller | survoler}
+> Scrivi «i dati personali» → les données personnelles = i dati personali
+~ Cette application sait tout sur moi. = Questa app sa tutto di me.
+@ Mêle-toi de tes affaires ! → Che tono ha? {brusco: fatti gli affari tuoi | gentile | di ringraziamento} = Fatti gli affari tuoi!
+% Je refuse tous les cookies. = Rifiuto tutti i cookie.
+? Nous sommes ___ par des caméras. {surveillés | surveillée | surveiller} = Siamo sorvegliati da telecamere.
+
+### Traduci
+Je ne veux pas que mes données soient vendues. = Non voglio che i miei dati vengano venduti.
+Il y a une caméra devant la porte. = C'è una telecamera davanti alla porta.
+Qu'est-ce que tu caches ? = Che cosa nascondi?
+Vous devez accepter les règles. = Dovete accettare le regole.
+Bien que je n'aie rien à cacher, je préfère le silence. | Bien que je n'aie rien à cacher, je préfère la discrétion. = Anche se non ho niente da nascondere, preferisco il silenzio.
+C'est ma vie, pas la tienne. = È la mia vita, non la tua.
+
+### Vivo
+- Lettura (20 min): leggi l'informativa sui cookie di un sito francese e riassumila in tre frasi.
+- Parlato (10 min): quanto ti importa la privacy? Spiega.
+
+## Giorno 187 | Vantaggi e svantaggi
+obiettivo: Pesare i pro e i contro con ordine.
+breve: D'une part / d'autre part, certes… mais, en fin de compte.
+
+### Lezione
+#### Peser le pour et le contre
+| Fonction | Expression |
+| **concéder** | **Certes, …** / **Il est vrai que…** |
+| **répondre** | **mais / cependant** |
+| **ajouter** | **qui plus est, / de surcroît** |
+| **conclure** | **en fin de compte, / tout bien pesé** |
+
+---
+#### Exemple
+**Certes, le téléphone nous fait gagner du temps. Cependant, il nous en fait perdre aussi. En fin de compte, tout dépend de l'usage qu'on en fait.**
+
+> **Certes… mais** è la mossa più elegante del dibattito francese: prima concedi, poi ribatti.
+
+### Parole
+certes = certo (concessivo) [avv] /sert/
+il est vrai que = è vero che [espr] /il è vrè kë/
+en fin de compte = in fin dei conti [espr] /ã fẽ dë kõt/
+tout bien pesé = a conti fatti [espr] /tu biẽ pëzé/
+de surcroît = per giunta [espr] /dë sürcruà/
+peser le pour et le contre = valutare i pro e i contro [espr] /pëzé lë pur é lë kõtr/
+peser = pesare [v] /pëzé/
+l'usage = l'uso [m] /lüzàj/
+le bénéfice = il beneficio [m] /lë benefìs/
+le risque = il rischio [m] /lë risk/
+la nuisance = il disturbo, il danno [f] /la nüizãs/
+nuisible = nocivo [agg] /nüizìbl/
+bénéfique = benefico [agg] /benefìk/
+l'équilibre = l'equilibrio [m] /lekilìbr/
+
+### Frasi
+Certes, c'est rapide, mais c'est cher. = Certo, è veloce, ma è caro.
+Il est vrai que les écrans fatiguent. = È vero che gli schermi stancano.
+Le bénéfice est supérieur au risque. | Le bénéfice est plus grand que le risque. = Il beneficio supera il rischio.
+En fin de compte, tout est question d'équilibre. = In fin dei conti è tutta questione di equilibrio.
+Ce bruit est une vraie nuisance. = Questo rumore è un vero disturbo.
+Il faut peser le pour et le contre. = Bisogna valutare pro e contro.
+Le tabac est nuisible à la santé. = Il tabacco è nocivo alla salute.
+
+### Esercizi
+? ___, c'est utile, mais c'est dangereux. {Certes | Certain | Certainement pas} = Certo, è utile, ma pericoloso.
+? En fin de ___. {compte | conte | comte} = In fin dei conti.
+? Le contraire de «bénéfique» est… {nuisible | nuisance | nocive}
+? Tout bien ___, je reste ici. {pesé | pensé à | posé de} = A conti fatti resto qui.
+> Scrivi «il rischio» → le risque = il rischio
+> Scrivi «l'equilibrio» → l'équilibre = l'equilibrio
+~ L'usage des écrans doit être limité. = L'uso degli schermi va limitato.
+@ Certes le vélo est lent, mais il est bon pour la santé. → Che conclusione? {la bici fa bene nonostante la lentezza | la bici è inutile | la bici è veloce} = Certo la bici è lenta, ma fa bene.
+% C'est un risque inutile. = È un rischio inutile.
+
+### Traduci
+Certes, il est gentil, mais il est paresseux. = Certo è gentile, ma è pigro.
+Le sport est bénéfique pour la santé. = Lo sport fa bene alla salute.
+Il y a des risques et des avantages. = Ci sono rischi e vantaggi.
+En fin de compte, nous restons à la maison. | En fin de compte, on reste à la maison. = Alla fine restiamo a casa.
+Je dois réfléchir avant de choisir. = Devo riflettere prima di scegliere.
+Il est vrai que la ville est bruyante. = È vero che la città è rumorosa.
+
+### Vivo
+- Parlato (25 min): pro e contro dello smartphone a scuola: due minuti con «certes… mais».
+- Scrittura (5 min): la conclusione in due frasi.
+
+## Giorno 188 | Il francese della rete
+obiettivo: Leggere i messaggi abbreviati.
+breve: slt, bjr, stp, mdr, pk, tkt, dsl, jsp.
+
+### Lezione
+#### Les abréviations
+| Scritto | Per esteso | Italiano |
+| **slt** | salut | ciao |
+| **bjr** | bonjour | buongiorno |
+| **stp / svp** | s'il te / vous plaît | per favore |
+| **pk / pq** | pourquoi | perché |
+| **bcp** | beaucoup | molto |
+| **tkt** | t'inquiète | tranquillo |
+| **mdr** | mort de rire | ahah |
+| **dsl** | désolé | scusa |
+| **jsp** | je (ne) sais pas | boh |
+| **a+** | à plus tard | a dopo |
+
+---
+#### Attention
+Sono solo per amici: in una mail di lavoro sono vietatissimi.
+
+> **T'inquiète** (senza «ne») è il «tranquillo» più comune del francese parlato.
+
+### Parole
+le chemin = la strada, il cammino [m] /lë shëmẽ/
+l'abréviation = l'abbreviazione [f] /labreviasiõ/
+mort de rire = morto dal ridere [espr] /mor dë rir/
+t'inquiète = tranquillo [espr] /tẽkièt/
+à plus = a dopo [espr] /a plüs/
+le texto abrégé = l'SMS abbreviato [m] /lë tekstó abrejé/
+abréger = abbreviare [v] /abrejé/
+le smiley = la faccina [m] /lë smailè/
+familier = familiare, colloquiale [agg; femminile familière] /familié/
+soutenu = ricercato, formale [agg; femminile soutenue] /sutënü/
+le registre = il registro (linguistico) [m] /lë rëjìstr/
+ça marche pour moi = per me va bene [espr] /sa marsh pur muà/
+grave (fam. «d'accord à fond») = eccome [espr] /grav/
+trop bien = che bello! [espr] /tró biẽ/
+j'en peux plus = non ne posso più [espr] /jã pö plü/
+
+### Frasi
+Slt, tu vas bien ? = Ciao, stai bene?
+Tkt, je gère. | Tkt, je m'en occupe. = Tranquillo, ci penso io.
+Dsl, j'ai oublié ! = Scusa, mi sono dimenticato!
+Mdr, t'es sérieux ? = Ahah, sei serio?
+Ça marche, à plus ! = Va bene, a dopo!
+C'est un registre très familier. = È un registro molto colloquiale.
+J'en peux plus ! = Non ne posso più!
+
+### Esercizi
+? «stp» significa… {s'il te plaît | salut tout le monde | sans te parler}
+? «mdr» significa… {mort de rire | merci de rien | mes désolations respectueuses}
+? «bcp» significa… {beaucoup | bonne chance pour | bien compris}
+? In un'e-mail di lavoro si scrive… {Bonjour Madame, | Slt, | Bjr,}
+? «tkt» significa… {t'inquiète | tu quittes | tout le temps}
+> Scrivi «abbreviare» → abréger = abbreviare
+~ Ce mot est très familier, évite-le au travail. = Questa parola è molto colloquiale, evitala al lavoro.
+@ Jsp pk il est pas venu. → Che cosa significa? {non so perché non è venuto | so perché non è venuto | non è venuto perché sta male} = Non so perché non è venuto.
+% C'est trop bien ! = Che bello!
+? Il francese «soutenu» è… {ricercato | familiare | gergale}
+
+### Traduci
+Ne t'inquiète pas, je vais t'aider. = Non preoccuparti, ti aiuterò.
+Désolé, j'ai oublié ton anniversaire. = Scusa, ho dimenticato il tuo compleanno.
+Ça me fait beaucoup rire. = Mi fa molto ridere.
+On se voit plus tard. = Ci vediamo dopo.
+Ce message est trop familier. = Questo messaggio è troppo colloquiale.
+Je n'en peux plus. = Non ne posso più.
+
+### Vivo
+- Messaggi (20 min): riscrivi per esteso dieci SMS abbreviati e viceversa.
+- Lettura (10 min): leggi i commenti sotto un video francese.
+
+## Giorno 189 | Ripasso della settimana
+obiettivo: Leggere una piccola inchiesta sul telefono.
+
+### Lettura | Une semaine sans téléphone | Una settimana senza telefono
+Manon, vingt-deux ans, a décidé de vivre une semaine sans son téléphone. = Manon, ventidue anni, ha deciso di vivere una settimana senza telefono.
+« Le premier jour, j'ai cherché mon portable au moins cinquante fois », avoue-t-elle. = «Il primo giorno ho cercato il telefono almeno cinquanta volte», ammette.
+Elle a dû imprimer son billet de train et demander son chemin à des inconnus. = Ha dovuto stampare il biglietto del treno e chiedere la strada a sconosciuti.
+Ses amis pensaient qu'elle s'était fait voler son téléphone. = I suoi amici pensavano che le avessero rubato il telefono.
+Certes, elle a manqué quelques messages importants. = Certo, ha perso alcuni messaggi importanti.
+Cependant, elle a lu trois livres et dormi comme un bébé. = Però ha letto tre libri e dormito come un bambino.
+« Je ne pense pas que je puisse vivre sans, mais je sais que je peux m'en passer un peu. » = «Non penso di poter vivere senza, ma so che posso farne a meno un po'.»
+En fin de compte, elle éteint désormais son téléphone chaque soir à neuf heures. = Alla fine ora spegne il telefono ogni sera alle nove.
+
+### Domande
+? Che cosa ha fatto Manon? {è stata una settimana senza telefono | ha cambiato telefono | ha cancellato i social}
+? Che cosa pensavano gli amici? {che le avessero rubato il telefono | che fosse malata | che fosse partita}
+? Che cosa ha guadagnato? {tre libri letti e un buon sonno | nuovi amici | un lavoro}
+? Che cosa fa adesso? {spegne il telefono alle nove di sera | non usa più il telefono | legge solo la sera}
+
+### Traduci
+Je ne peux pas vivre sans mon téléphone. = Non posso vivere senza il telefono.
+Elle a dû demander son chemin. = Ha dovuto chiedere la strada.
+Nous avons lu pendant des heures. | On a lu pendant des heures. = Abbiamo letto per ore.
+J'éteins mon portable à neuf heures. = Spengo il telefono alle nove.
+Certes, c'est difficile, mais c'est possible. = Certo è difficile, ma possibile.
+
+### Vivo
+- Sfida (20 min): un'ora senza telefono, poi racconta com'è andata.
+- Scrittura (10 min): il diario di quell'ora in francese.

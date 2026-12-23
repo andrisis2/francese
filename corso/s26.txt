@@ -1,0 +1,454 @@
+# Settimana 26 | Media e informazione
+
+## Giorno 176 | Giornali e notiziari
+obiettivo: Seguire le notizie francesi.
+breve: un journal, une émission, la une, un titre, une chaîne.
+
+### Lezione
+#### Les médias
+| Support | Vocabulaire |
+| **la presse écrite** | un journal, un magazine, la une |
+| **la télévision** | une chaîne, le journal télévisé (le « vingt heures ») |
+| **la radio** | une station, une émission, un animateur |
+| **internet** | un site, une alerte, un podcast |
+
+---
+#### Les rubriques
+**Politique · Économie · Société · International · Culture · Sport · Faits divers · Météo**
+
+#### Comprendre un titre
+I titoli omettono spesso il verbo e l'articolo: **Grève : trafic perturbé jeudi**.
+
+> Comincia dai **titoli** e dalle prime due righe: danno il 70% dell'informazione.
+
+### Parole
+la presse = la stampa [f] /la pres/
+la une = la prima pagina [f] /la ün/
+la chaîne = il canale [f] /la shèn/
+l'émission = la trasmissione [f] /lemisiõ/
+le journal télévisé = il telegiornale [m] /lë jurnàl televizé/
+l'animateur = il conduttore [m] /lanimatör/
+le journaliste = il giornalista [m] /lë jurnalìst/
+l'actualité = l'attualità [f] /laktüalité/
+les infos = le notizie [f] /lez ẽfó/
+la rubrique = la rubrica [f] /la rübrìk/
+s'informer = informarsi [v] /sẽformé/
+diffuser = trasmettere, diffondere [v] /difüzé/
+le podcast = il podcast [m] /lë podkàst/
+en direct = in diretta [espr] /ã dirèkt/
+
+### Frasi
+Je regarde le journal de vingt heures. = Guardo il telegiornale delle venti.
+Cette nouvelle fait la une de tous les journaux. = La notizia è in prima pagina su tutti i giornali.
+Tu as vu les infos ? = Hai visto le notizie?
+L'émission est diffusée en direct. = La trasmissione va in onda in diretta.
+Pour m'informer, j'écoute la radio. = Per informarmi ascolto la radio.
+La journaliste pose des questions difficiles. = La giornalista fa domande difficili.
+J'écoute un podcast en marchant. = Ascolto un podcast camminando.
+
+### Esercizi
+? La prima pagina di un giornale è… {la une | la première feuille | le titre}
+? Un canale televisivo è… {une chaîne | un canal | une station}
+? Le match est diffusé en ___. {direct | directe | temps vrai} = La partita è trasmessa in diretta.
+? Je m'informe ___ lisant la presse. {en | à | par} = Mi informo leggendo i giornali.
+> Scrivi «il giornalista» → le journaliste = il giornalista
+~ Les infos d'aujourd'hui ne sont pas bonnes. = Le notizie di oggi non sono buone.
+@ Grève des transports : trafic très perturbé ce jeudi à Paris. → Di che cosa parla il titolo? {uno sciopero dei trasporti | un incidente | una festa} = Sciopero dei trasporti: forti disagi giovedì a Parigi.
+% C'est une émission très intéressante. | C'est une très bonne émission. = È una trasmissione molto interessante.
+? Il contrario di «en direct» è… {enregistré | en ligne | en cours} = registrato.
+
+### Traduci
+Je lis le journal tous les matins. = Leggo il giornale ogni mattina.
+Sur quelle chaîne est le match ? = Su che canale è la partita?
+Elle est journaliste à la radio. = È giornalista radiofonica.
+Nous ne regardons plus la télé. | On ne regarde plus la télé. = Non guardiamo più la tivù.
+Cette émission commence à neuf heures. = Questa trasmissione comincia alle nove.
+Tu devrais écouter ce podcast. = Dovresti ascoltare questo podcast.
+
+### Vivo
+- Notizie (25 min): apri un sito di notizie francese, leggi cinque titoli e spiegali.
+- Ascolto (5 min): l'inizio di un radiogiornale: quante notizie riconosci?
+
+## Giorno 177 | La forma passiva
+obiettivo: Capire e formare il passivo, tipico delle notizie.
+breve: être + participio (accordato) + par: La loi a été votée.
+
+### Lezione
+#### Le passif
+| Actif | Passif |
+| **La police arrête le voleur.** | **Le voleur est arrêté par la police.** |
+| **On a construit ce pont en 1900.** | **Ce pont a été construit en 1900.** |
+| **La mairie ouvrira la piscine.** | **La piscine sera ouverte par la mairie.** |
+
+Il tempo è quello di **être**; il participio concorda col soggetto.
+
+---
+#### Par ou de ?
+**par** con azioni (**volé par un inconnu**), **de** con stati e sentimenti (**aimé de tous**, **entouré d'arbres**).
+
+#### Éviter le passif
+Il francese preferisce spesso **on**: **On m'a volé mon vélo.**
+
+### Parole
+la pierre = la pietra [f] /la pièr/
+la forme passive = la forma passiva [f] /la form pasìv/
+par (agente) = da [prep] /par/
+construire = costruire [v] /kõstrüìr/
+détruire = distruggere [v] /detrüìr/
+la loi = la legge [f] /la luà/
+voter = votare [v] /voté/
+adopter = approvare, adottare [v] /adopté/
+inaugurer = inaugurare [v] /inoguré/
+rénover = ristrutturare [v] /renové/
+le monument = il monumento [m] /lë monümã/
+la mairie a décidé = il comune ha deciso [espr] /la merì a desidé/
+les autorités = le autorità [f] /lez otorité/
+évacuer = evacuare [v] /evaküé/
+élu = eletto [agg; femminile élue] /elü/
+
+### Frasi
+La loi a été adoptée hier. = La legge è stata approvata ieri.
+Ce musée sera rénové l'année prochaine. = Il museo sarà ristrutturato l'anno prossimo.
+Le nouveau maire a été élu dimanche. | La nouvelle maire a été élue dimanche. = Il nuovo sindaco è stato eletto domenica.
+L'immeuble a été évacué par les pompiers. = Il palazzo è stato evacuato dai pompieri.
+Ce pont est construit en pierre. = Questo ponte è costruito in pietra.
+La route est fermée par la police. = La strada è chiusa dalla polizia.
+On m'a volé mon portable. = Mi hanno rubato il telefono.
+
+### Esercizi
+? La loi ___ votée hier. {a été | a | est été} = La legge è stata votata ieri.
+? Les maisons ont été ___. {détruites | détruit | détruits} = Le case sono state distrutte.
+? Le pont sera ___ par le maire. {inauguré | inaugurée | inaugurer} = Il ponte sarà inaugurato dal sindaco.
+? Elle est aimée ___ tous. {de | par | à} = È amata da tutti.
+? «La polizia arresta l'uomo» al passivo: {L'homme est arrêté par la police. | L'homme a arrêté la police. | L'homme est arrêtant.}
+> Scrivi «la legge» → la loi = la legge
+> (passivo, passé composé) La ville / évacuer → la ville a été évacuée
+~ Ce château a été construit il y a cinq siècles. = Questo castello è stato costruito cinque secoli fa.
+@ La piscine municipale sera fermée pour travaux jusqu'en mars. → Fino a quando è chiusa? {marzo | maggio | dicembre} = La piscina comunale sarà chiusa per lavori fino a marzo.
+% Le voleur a été arrêté. = Il ladro è stato arrestato.
+
+### Traduci
+Cette église a été construite en pierre. = Questa chiesa è stata costruita in pietra.
+Le musée est ouvert par la mairie. | La mairie ouvre le musée. = Il museo è aperto dal comune.
+Mon vélo a été volé. = La mia bicicletta è stata rubata.
+La lettre sera envoyée demain. = La lettera sarà spedita domani.
+Il est aimé de ses élèves. = È amato dai suoi alunni.
+On parle français dans ce pays. = In questo paese si parla francese.
+
+### Vivo
+- Notizie (20 min): trova cinque passivi in un sito di notizie e volgili all'attivo.
+- Parlato (10 min): la storia di un monumento della tua città.
+
+## Giorno 178 | La nominalizzazione
+obiettivo: Trasformare verbi in nomi, come nei titoli.
+breve: ouvrir → l'ouverture; augmenter → l'augmentation; partir → le départ.
+
+### Lezione
+#### Du verbe au nom
+| Suffisso | Verbe → Nom |
+| **-tion / -sion** (f) | augmenter → **l'augmentation**; décider → **la décision** |
+| **-ment** (m) | changer → **le changement** |
+| **-ure** (f) | ouvrir → **l'ouverture**; fermer → **la fermeture** |
+| **-age** (m) | passer → **le passage** |
+| radice | partir → **le départ**; arriver → **l'arrivée**; hausser → **la hausse** |
+
+---
+#### Dans les titres
+- **Les prix augmentent.** → **Hausse des prix.**
+- **Le musée rouvre.** → **Réouverture du musée.**
+
+> Nel linguaggio formale i nomi sostituiscono frasi intere: **après son départ** = après qu'il est parti.
+
+### Parole
+l'augmentation = l'aumento [f] /logmãtasiõ/
+augmenter = aumentare [v] /ogmãté/
+diminuer = diminuire [v] /diminüé/
+la diminution = la diminuzione [f] /la diminüsiõ/
+la décision = la decisione [f] /la desiziõ/
+l'ouverture = l'apertura [f] /luvertür/
+la fermeture = la chiusura [f] /la fermëtür/
+le départ = la partenza [m] /lë depàr/
+l'arrivée = l'arrivo [f] /larivé/
+la construction = la costruzione [f] /la kõstrüksiõ/
+la suppression = la soppressione [f] /la süpresiõ/
+supprimer = sopprimere, abolire [v] /süprimé/
+la création = la creazione [f] /la kreasiõ/
+créer = creare [v] /kreé/
+
+### Frasi
+L'augmentation des prix inquiète les familles. = L'aumento dei prezzi preoccupa le famiglie.
+L'ouverture du nouveau magasin est prévue lundi. = L'apertura del nuovo negozio è prevista lunedì.
+Après le départ du train, il n'y avait plus personne. = Dopo la partenza del treno non c'era più nessuno.
+La suppression de cette ligne de bus est une mauvaise nouvelle. = La soppressione della linea di autobus è una brutta notizia.
+On annonce la création de cent emplois. | On annonce la création de cent postes. = Si annuncia la creazione di cento posti di lavoro.
+La décision sera prise demain. = La decisione sarà presa domani.
+Le nombre de touristes a diminué. = Il numero di turisti è diminuito.
+
+### Esercizi
+? Nome di «augmenter» → {l'augmentation | l'augmentement | l'augmenture}
+? Nome di «fermer» → {la fermeture | la fermation | le fermage}
+? Nome di «partir» → {le départ | la partie | le partement}
+? Nome di «changer» → {le changement | la changeation | le changure}
+? «Le musée ouvre» in un titolo → {Ouverture du musée | Ouvrir du musée | Ouvert le musée}
+> décider → la décision
+> arriver → l'arrivée
+~ La construction de l'école a commencé en mai. = La costruzione della scuola è cominciata a maggio.
+% La fermeture est prévue ce soir. = La chiusura è prevista stasera.
+@ Hausse du prix du billet à partir de janvier. → Che cosa succede? {il biglietto costerà di più | costerà di meno | sarà abolito} = Aumento del prezzo del biglietto da gennaio.
+
+### Traduci
+L'arrivée du printemps me rend heureux. = L'arrivo della primavera mi rende felice.
+Les prix ont beaucoup augmenté. = I prezzi sono molto aumentati.
+La fermeture du magasin est une surprise. = La chiusura del negozio è una sorpresa.
+Il faut prendre une décision. = Bisogna prendere una decisione.
+La construction du pont a duré deux ans. = La costruzione del ponte è durata due anni.
+Ils veulent supprimer ce train. = Vogliono abolire questo treno.
+
+### Vivo
+- Titoli (20 min): inventa dieci titoli di giornale nominali sulla tua settimana.
+- Lettura (10 min): sottolinea i nomi in -tion di un articolo e risali al verbo.
+
+## Giorno 179 | Il condizionale della notizia
+obiettivo: Riconoscere e dare notizie non confermate.
+breve: Il y aurait trois blessés. = Ci sarebbero tre feriti (pare).
+
+### Lezione
+#### Le conditionnel journalistique
+Il francese usa il **conditionnel** per informazioni **non verificate**:
+
+- **Le président serait malade.** (pare che sia malato)
+- **L'incendie aurait fait deux victimes.** (avrebbe fatto due vittime)
+
+Come in italiano, ma molto più frequente.
+
+---
+#### Le conditionnel passé
+**aurait / serait + participe** :
+
+- **Le voleur serait entré par le toit.**
+
+#### Signaler la source
+**selon nos informations · d'après une source proche de l'enquête · à confirmer**
+
+### Parole
+l'information = l'informazione [f] /lẽformasiõ/
+démissionner = dimettersi [v] /demisioné/
+le ministre = il ministro [m] /lë minìstr/
+il y aurait = ci sarebbero, pare ci siano [espr] /il i orè/
+selon nos informations = secondo le nostre informazioni [espr] /sëlõ noz ẽformasiõ/
+à confirmer = da confermare [espr] /a kõfirmé/
+la source = la fonte [f] /la surs/
+fiable = affidabile [agg] /fiàbl/
+officiel = ufficiale [agg; femminile officielle] /ofisièl/
+officiellement = ufficialmente [avv] /ofisièlëmã/
+démentir = smentire [v] /demãtìr/
+le démenti = la smentita [m] /lë demãtì/
+le porte-parole de la police = il portavoce della polizia [m] /lë port paròl dë la polìs/
+le bilan = il bilancio [m] /lë bilã/
+provisoire = provvisorio [agg] /provizuàr/
+le suspect = il sospettato [m] /lë süspè/
+interpeller = fermare (polizia) [v] /ẽterpelé/
+
+### Frasi
+Il y aurait une dizaine de blessés. = Ci sarebbero una decina di feriti.
+Le suspect aurait quitté le pays. = Il sospettato avrebbe lasciato il paese.
+Selon une source fiable, la réunion serait annulée. = Secondo una fonte attendibile la riunione sarebbe annullata.
+Le bilan est encore provisoire. = Il bilancio è ancora provvisorio.
+La mairie n'a pas encore confirmé. = Il comune non ha ancora confermato.
+Le porte-parole a démenti la rumeur. = Il portavoce ha smentito la voce.
+Deux personnes ont été interpellées. = Due persone sono state fermate.
+
+### Esercizi
+? Notizia non confermata: Le directeur ___ malade. {serait | sera | était} = Il direttore sarebbe malato.
+? L'accident ___ fait trois blessés. (non confermato) {aurait | a | avait eu} = L'incidente avrebbe causato tre feriti.
+? Il contrario di «confirmer» è… {démentir | mentir | dénoncer}
+? «la fonte» è… {la source | la fontaine | l'origine du feu}
+? Le voleur ___ entré par la fenêtre. (pare) {serait | aurait | était à} = Il ladro sarebbe entrato dalla finestra.
+> Scrivi «il bilancio» (di un incidente) → le bilan = il bilancio
+~ Selon nos informations, le musée rouvrirait en mai. = Secondo le nostre informazioni il museo riaprirebbe a maggio.
+@ D'après un témoin, l'homme aurait pris la fuite en voiture. → È certo? {no, è il racconto di un testimone | sì | è smentito} = Secondo un testimone l'uomo sarebbe fuggito in auto.
+% Ce n'est pas officiel. = Non è ufficiale.
+
+### Traduci
+Il y aurait beaucoup de monde. = Pare che ci sia molta gente.
+Le ministre aurait démissionné. | Le maire aurait quitté son poste. = Il sindaco si sarebbe dimesso.
+La police n'a pas encore confirmé la nouvelle. = La polizia non ha ancora confermato la notizia.
+C'est une information à confirmer. = È un'informazione da confermare.
+On dit qu'ils vont se marier. = Si dice che si sposeranno.
+Elle serait partie à l'étranger. = Sarebbe partita per l'estero.
+
+### Vivo
+- Notizie (20 min): cerca tre condizionali giornalistici in un sito francese.
+- Parlato (10 min): dai una «voce di corridoio» con le dovute cautele.
+
+## Giorno 180 | I social network
+obiettivo: Parlare della vita in rete.
+breve: publier, partager, commenter, s'abonner, un abonné.
+
+### Lezione
+#### Le vocabulaire en ligne
+| | |
+| **publier un message** | pubblicare un post |
+| **partager** | condividere |
+| **un abonné** | un follower |
+| **s'abonner** | seguire un canale |
+| **un identifiant / un mot de passe** | utente / password |
+| **bloquer / signaler** | bloccare / segnalare |
+
+---
+#### Donner son avis
+- **Les réseaux sociaux nous rapprochent… ou nous isolent ?**
+- **On y passe des heures sans s'en rendre compte.**
+
+> Il francese ufficiale ha le sue parole (**courriel**, **mot-clic** per hashtag), ma nel parlato senti soprattutto **mail** e **hashtag**.
+
+### Parole
+bloquer = bloccare [v] /bloké/
+les réseaux sociaux = i social network [m] /le rezó sosió/
+publier un message = pubblicare un post [espr] /püblié ẽ mesàj/
+commenter = commentare [v] /komãté/
+s'abonner = abbonarsi, iscriversi [v] /sabõné/
+l'abonné = l'iscritto, il follower [m] /labõné/
+l'identifiant = il nome utente [m] /lidãtifiã/
+signaler = segnalare [v] /sinhalé/
+la vidéo en ligne = il video in rete [f] /la videó ã linh/
+en ligne = in rete [espr] /ã linh/
+le profil = il profilo [m] /lë profìl/
+faire défiler = scorrere (lo schermo) [espr] /fèr defilé/
+le like = il mi piace [m] /lë laik/
+addictif = che dà dipendenza [agg; femminile addictive] /adiktìf/
+l'influenceur = l'influencer [m] /lẽflüãsör/
+
+### Frasi
+J'ai publié une photo de mes vacances. = Ho pubblicato una foto delle vacanze.
+Elle a des milliers d'abonnés. | Elle a plein d'abonnés. = Ha migliaia di follower.
+N'oubliez pas de vous abonner. = Non dimenticate di iscrivervi.
+Je passe trop de temps en ligne. = Passo troppo tempo in rete.
+J'ai oublié mon identifiant. = Ho dimenticato il nome utente.
+Il faut signaler ce message. = Bisogna segnalare questo messaggio.
+Ces applications sont vraiment addictives. = Queste app danno davvero dipendenza.
+
+### Esercizi
+? «condividere» è… {partager | publier | commenter}
+? Un follower est un ___. {abonné | abandonné | abonnement} = Un follower è un iscritto.
+? Je fais ___ l'écran sans fin. {défiler | déliter | filer} = Scorro lo schermo senza fine.
+? On y passe des heures sans s'___ rendre compte. {en | y | le} = Senza rendersene conto.
+? «il profilo» è… {le profil | le profit | la proie}
+> Scrivi «in rete» → en ligne = in rete
+~ Il commente toutes mes photos. = Commenta tutte le mie foto.
+@ J'ai supprimé l'application : je dors beaucoup mieux. → Effetto? {dorme meglio | ha più follower | lavora di più} = Ho cancellato l'app: dormo molto meglio.
+% Je ne publie jamais rien. = Non pubblico mai niente.
+
+### Traduci
+Je regarde des vidéos en ligne. = Guardo video in rete.
+Elle a changé son mot de passe. = Ha cambiato la password.
+Partage cette photo avec tes amis. = Condividi questa foto con i tuoi amici.
+On passe trop de temps sur son téléphone. = Si passa troppo tempo al telefono.
+Bien que ce soit utile, c'est addictif. = Sebbene sia utile, dà dipendenza.
+Si j'étais toi, je bloquerais cette personne. = Al posto tuo bloccherei quella persona.
+
+### Vivo
+- Dibattito (20 min): «I social ci avvicinano o ci isolano?»: un minuto per parte.
+- Impostazioni (10 min): metti un social o il telefono in francese per un giorno.
+
+## Giorno 181 | Vero o falso?
+obiettivo: Valutare una notizia e smascherare una bufala.
+breve: une infox, vérifier, une source, se méfier de.
+
+### Lezione
+#### La désinformation
+In francese «fake news» si dice anche **une infox** (info + intox).
+
+**Avant de partager, posez-vous quatre questions :**
+
+1. **Qui a publié l'information ?**
+2. **Quand ?**
+3. **Est-ce qu'une source sérieuse la confirme ?**
+4. **La photo est-elle vraiment liée à l'événement ?**
+
+---
+#### Exprimer la méfiance
+- **Je m'en méfie.** Non mi fido.
+- **Ça me paraît louche.** Mi puzza.
+- **C'est invérifiable.**
+- **On se fait avoir.** Ci cascano (ci cascano).
+
+### Parole
+le gardien = il custode [m] /lë gardiẽ/
+le site = il sito [m] /lë sit/
+l'infox = la bufala [f] /lẽfòks/
+se méfier de = diffidare di [espr] /së mefié dë/
+se méfier = diffidare [v] /së mefié/
+louche = sospetto, losco [agg] /lush/
+se faire avoir = farsi fregare [espr] /së fèr avuàr/
+croire n'importe quoi = bersi qualsiasi cosa [espr] /cruàr nẽport kuà/
+manipuler = manipolare [v] /manipülé/
+trompeur = ingannevole [agg; femminile trompeuse] /trõpör/
+sérieux = serio [agg; femminile sérieuse] /seriö/
+authentique = autentico [agg] /otãtìk/
+truquer = truccare, falsificare [v] /trüké/
+la vérification = la verifica [f] /la verifikasiõ/
+le bon sens = il buon senso [m] /lë bõ sãs/
+l'esprit critique = lo spirito critico [m] /lesprì kritìk/
+
+### Frasi
+Méfie-toi de cette vidéo, elle est truquée. = Diffida di quel video, è truccato.
+C'est une infox : aucun journal sérieux n'en parle. = È una bufala: nessun giornale serio ne parla.
+Avant de partager, vérifiez la source. = Prima di condividere, controllate la fonte.
+Ça me paraît louche. = Mi puzza di bruciato.
+Il croit n'importe quoi. = Si beve qualsiasi cosa.
+Je me suis fait avoir. = Ci sono cascato.
+Il faut garder son esprit critique. = Bisogna conservare lo spirito critico.
+
+### Esercizi
+? Je ___ de ce site. {me méfie | méfie | me confie} = Diffido di quel sito.
+? «bufala» è… {une infox | une info | une intime}
+? Cette photo est ___ : ce n'est pas vrai. {truquée | authentique | sérieuse} = La foto è falsificata.
+? Avant ___ partager, vérifie. {de | que | à} = Prima di condividere, controlla.
+? Il s'est fait ___. {avoir | être | eu à} = Si è fatto fregare.
+> Scrivi «diffidare di» → se méfier de = diffidare di
+~ Il ne faut pas croire tout ce qu'on lit. = Non bisogna credere a tutto ciò che si legge.
+@ Cette histoire de chien qui parle est évidemment fausse. → Giudizio? {è falsa | è verificata | è incerta} = Questa storia del cane che parla è ovviamente falsa.
+% Est-ce que c'est vérifié ? = È verificato?
+
+### Traduci
+Ne partage pas cette information avant de la vérifier. = Non condividere la notizia prima di verificarla.
+Beaucoup de gens se font avoir. = Molti ci cascano.
+La photo n'est pas authentique. = La foto non è autentica.
+Je ne fais pas confiance à ce site. = Non mi fido di quel sito.
+Cette nouvelle a été démentie. = Questa notizia è stata smentita.
+Il faut se méfier des titres trompeurs. = Bisogna diffidare dei titoli ingannevoli.
+
+### Vivo
+- Indagine (25 min): prendi una notizia curiosa e verificala con due fonti francesi.
+- Parlato (5 min): spiega se è vera o falsa e perché.
+
+## Giorno 182 | Ripasso della settimana
+obiettivo: Leggere un articolo di cronaca con passivi e condizionali.
+
+### Lettura | Un tableau disparaît au musée | Un quadro scompare dal museo
+Un tableau du dix-huitième siècle a disparu du musée de la ville dans la nuit de lundi à mardi. = Un quadro del Settecento è scomparso dal museo cittadino nella notte tra lunedì e martedì.
+La disparition a été découverte par le gardien à l'ouverture. = La scomparsa è stata scoperta dal custode all'apertura.
+Selon nos informations, les voleurs seraient entrés par le toit. = Secondo le nostre informazioni i ladri sarebbero entrati dal tetto.
+Le système d'alarme aurait été coupé quelques minutes avant. = Il sistema d'allarme sarebbe stato staccato pochi minuti prima.
+Deux suspects auraient été aperçus près de la porte de service. = Due sospettati sarebbero stati visti vicino alla porta di servizio.
+La police n'a pas confirmé ces détails et une enquête a été ouverte. = La polizia non ha confermato i dettagli ed è stata aperta un'indagine.
+Sur les réseaux, des infox circulent déjà : on parle d'un « fantôme ». = In rete girano già bufale: si parla di un «fantasma».
+La mairie a déclaré que le musée resterait fermé jusqu'à vendredi. = Il comune ha dichiarato che il museo resterà chiuso fino a venerdì.
+
+### Domande
+? Chi ha scoperto la scomparsa? {il custode | un visitatore | il sindaco}
+? Come sarebbero entrati i ladri? {dal tetto | dalla porta principale | da una finestra del seminterrato}
+? Che cosa circola in rete? {bufale su un fantasma | la foto dei ladri | il prezzo del quadro}
+? Fino a quando resta chiuso il museo? {venerdì | lunedì | un mese}
+
+### Traduci
+Un tableau a été volé au musée. = Un quadro è stato rubato dal museo.
+Les voleurs auraient disparu pendant la nuit. = I ladri sarebbero spariti durante la notte.
+La police a ouvert une enquête. = La polizia ha aperto un'indagine.
+On ne sait pas encore ce qui s'est passé. = Non si sa ancora che cosa sia successo.
+Le gardien a dit qu'il n'avait rien entendu. = Il custode ha detto che non aveva sentito niente.
+
+### Vivo
+- Scrittura (20 min): scrivi il seguito dell'articolo con due condizionali e due passivi.
+- Parlato (10 min): leggilo come al telegiornale.

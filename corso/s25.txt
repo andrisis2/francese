@@ -1,0 +1,447 @@
+# Settimana 25 | Il passato del passato
+
+## Giorno 169 | Il plus-que-parfait
+obiettivo: Dire che cosa era già successo prima.
+breve: avoir / être all'imparfait + participio: j'avais fini, elle était partie.
+
+### Lezione
+#### Avant le passé
+Le **plus-que-parfait** indique une action **antérieure** à une autre action passée. È il nostro trapassato prossimo.
+
+| Ausiliare all'imparfait | + participio |
+| **j'avais** | mangé |
+| **tu avais** | fini |
+| **il avait** | pris |
+| **j'étais** | parti(e) |
+| **elle s'était** | levée |
+
+- **Quand je suis arrivé, le train était déjà parti.**
+
+---
+#### Avec quels mots
+**déjà, pas encore, juste avant, la veille** :
+
+- **Il n'avait pas encore fini.**
+- **Elle m'a dit qu'elle avait tout oublié.**
+
+Serve anche per il rimpianto: **Si j'avais su !** (se l'avessi saputo!).
+
+### Parole
+j'avais déjà = avevo già [espr] /javè dejà/
+si j'avais su = se l'avessi saputo [espr] /si javè sü/
+auparavant = in precedenza [avv] /oparavã/
+précédent = precedente [agg; femminile précédente] /presedã/
+déjà parti = già partito [espr] /dejà partì/
+la surprise au retour = la sorpresa al ritorno [f] /la sürprìz o rëtùr/
+le retour à la maison = il ritorno a casa [m] /lë rëtùr a la mezõ/
+cambrioler = svaligiare [v] /kãbriolé/
+le cambriolage = il furto in casa [m] /lë kãbriolàj/
+le désordre = il disordine [m] /lë dezòrdr/
+s'apercevoir = accorgersi [v] /sapersëvuàr/
+oublier de fermer = dimenticare di chiudere [espr] /ublié dë fermé/
+la serrure = la serratura [f] /la serür/
+forcer = forzare [v] /forsé/
+
+### Frasi
+Quand nous sommes arrivés, le film avait déjà commencé. = Quando siamo arrivati, il film era già cominciato.
+Je n'avais jamais vu la neige avant ce jour. = Non avevo mai visto la neve prima di quel giorno.
+Elle s'est aperçue qu'elle avait perdu son portefeuille. = Si è accorta di aver perso il portafoglio.
+Il était parti sans dire au revoir. = Se n'era andato senza salutare.
+Quelqu'un avait forcé la serrure. = Qualcuno aveva forzato la serratura.
+Si j'avais su, je serais venu plus tôt. | Si j'avais su ! = Se l'avessi saputo!
+Ils avaient oublié de fermer la fenêtre. = Avevano dimenticato di chiudere la finestra.
+
+### Esercizi
+? Quand je suis arrivé, il ___ déjà parti. {était | avait | a} = Quando sono arrivato era già partito.
+? Elle a dit qu'elle ___ mangé. {avait | a été | était} = Ha detto che aveva mangiato.
+? Nous ___ jamais pris l'avion. {n'avions | ne avions | n'avons eu} = Non avevamo mai preso l'aereo.
+? Il est arrivé à midi, moi à une heure : à midi trente, il ___ déjà là. {était | avait | a été} = Era già lì.
+? Ils s'___ levés tôt. {étaient | avaient | sont été} = Si erano alzati presto.
+> je (finir, plus-que-parfait) → j'avais fini
+> elle (partir, plus-que-parfait) → elle était partie
+~ On m'avait volé ma valise à la gare. = In stazione mi avevano rubato la valigia.
+@ Quand la police est arrivée, les voleurs avaient disparu. → Che cosa trova la polizia? {i ladri sono già spariti | i ladri in casa | la porta chiusa} = Quando è arrivata la polizia, i ladri erano spariti.
+% Je l'avais déjà vu. = L'avevo già visto.
+
+### Traduci
+J'avais oublié mon passeport. = Avevo dimenticato il passaporto.
+Elle avait déjà fini quand il est arrivé. = Aveva già finito quando lui è arrivato.
+Nous n'avions pas encore dîné. | On n'avait pas encore dîné. = Non avevamo ancora cenato.
+Il était sorti avant la pluie. = Era uscito prima della pioggia.
+Je ne savais pas que tu avais déménagé. = Non sapevo che avessi traslocato.
+Quand je me suis réveillé, ils étaient partis. = Quando mi sono svegliato, se n'erano andati.
+
+### Vivo
+- Parlato (20 min): «Quando sono arrivato…»: dieci frasi su cose già successe.
+- Ripasso (10 min): «Coniugazione», plus-que-parfait.
+
+## Giorno 170 | L'accordo del participio con avoir
+obiettivo: Accordare il participio quando l'oggetto precede.
+breve: Les lettres que j'ai écrites. Con avoir si accorda col COD che viene prima.
+
+### Lezione
+#### La règle célèbre
+Con **avoir** il participio **non** concorda… salvo che il **complemento oggetto** stia **prima**:
+
+- **J'ai écrit une lettre.** (oggetto dopo: niente accordo)
+- **La lettre que j'ai écrite.** (oggetto prima: accordo)
+- **Tes clés ? Je les ai prises.**
+
+---
+#### Tre casi
+| | |
+| pronome **le, la, les** | **Je l'ai vue.** (lei) |
+| relativo **que** | **les photos que tu as prises** |
+| domanda con **quel / combien** | **Quelle robe as-tu choisie ?** |
+
+> Di solito non si sente; si sente con i participi in consonante: **la lettre qu'il a écrite** /ekrìt/, **la clé que j'ai prise** /prìz/.
+
+### Parole
+la tarte = la crostata, la torta [f] /la tart/
+la règle d'accord = la regola di accordo [f] /la règl dakòr/
+le complément d'objet = il complemento oggetto [m] /lë kõplemã dobjè/
+écrite = scritta [espr] /ekrìt/
+prise = presa [espr] /prìz/
+mise = messa [espr] /mìz/
+offerte = regalata [espr] /ofèrt/
+faite = fatta [espr] /fèt/
+l'orthographe = l'ortografia [f] /lortogràf/
+la faute = l'errore [f] /la fót/
+corriger = correggere [v] /korijé/
+relire = rileggere [v] /rëlìr/
+la copie = il compito (foglio) [f] /la kopì/
+attentivement = attentamente [avv] /atãtivëmã/
+la dictée = il dettato [f] /la diktè/
+
+### Frasi
+La lettre que j'ai écrite est sur la table. = La lettera che ho scritto è sul tavolo.
+Ces chaussures, je les ai achetées en soldes. = Queste scarpe le ho comprate in saldo.
+Quelle route avez-vous prise ? = Che strada avete preso?
+La robe qu'elle a mise est très belle. = Il vestito che ha messo è molto bello.
+Les fleurs que tu m'as offertes sont magnifiques. = I fiori che mi hai regalato sono magnifici.
+J'ai relu ma copie et j'ai corrigé les fautes. = Ho riletto il compito e corretto gli errori.
+Marie ? Je l'ai vue ce matin. = Marie? L'ho vista stamattina.
+
+### Esercizi
+? Les lettres que j'ai ___. {écrites | écrit | écrits} = Le lettere che ho scritto.
+? Elle a ___ une pomme. {mangé | mangée | mangés} = Ha mangiato una mela.
+? La pomme qu'elle a ___. {mangée | mangé | manger} = La mela che ha mangiato.
+? Tes amis ? Je les ai ___. {invités | invité | invitée} = I tuoi amici? Li ho invitati.
+? Quelle photo as-tu ___ ? {prise | pris | prises} = Che foto hai fatto?
+> Les clés ? (je, perdre, con pronome) → je les ai perdues
+> La tarte que (elle, faire) → la tarte qu'elle a faite
+~ La maison qu'ils ont vendue était très vieille. = La casa che hanno venduto era molto vecchia.
+% Je l'ai mise dans mon sac. = L'ho messa nella borsa.
+
+### Traduci
+La chanson que nous avons entendue est belle. | La chanson qu'on a entendue est belle. = La canzone che abbiamo sentito è bella.
+Mes lunettes ? Je les ai trouvées. = I miei occhiali? Li ho trovati.
+Cette femme, je l'ai déjà rencontrée. = Quella donna l'ho già incontrata.
+La tarte que tu as faite est délicieuse. = La torta che hai fatto è squisita.
+Quelle chambre avez-vous choisie ? = Che camera avete scelto?
+Nous avons pris des photos. | On a pris des photos. = Abbiamo fatto delle foto.
+
+### Vivo
+- Scrittura (20 min): dieci frasi con oggetto prima del verbo; controlla gli accordi.
+- Dettato (10 min): fai un dettato dalla sezione dei Dialoghi.
+
+## Giorno 171 | Il discorso indiretto al presente
+obiettivo: Riferire ciò che qualcuno dice.
+breve: Il dit que… / Elle demande si… / Il me dit de venir.
+
+### Lezione
+#### Rapporter des paroles
+| Discours direct | Discours indirect |
+| « Je suis fatigué. » | **Il dit qu'il est fatigué.** |
+| « Tu viens ? » | **Il demande si tu viens.** |
+| « Où habites-tu ? » | **Il demande où tu habites.** |
+| « Viens ! » | **Il me dit de venir.** |
+| « Qu'est-ce que tu fais ? » | **Il demande ce que tu fais.** |
+
+---
+#### À changer
+- pronomi e possessivi (**mon** → **son**)
+- **est-ce que** sparisce
+- l'ordine torna soggetto-verbo
+
+**Verbes utiles** : dire, demander, répondre, expliquer, annoncer, ajouter, préciser.
+
+### Parole
+rapporter = riferire [v] /raporté/
+annoncer = annunciare [v] /anõsé/
+ajouter = aggiungere [v] /ajuté/
+préciser = precisare [v] /presizé/
+répliquer = ribattere [v] /replikè/
+avouer = ammettere [v] /avué/
+prier = pregare [v] /prié/
+le discours = il discorso [m] /lë diskùr/
+indirect = indiretto [agg; femminile indirecte] /ẽdirèkt/
+les paroles = le parole (dette) [f] /le paròl/
+à propos = a proposito [espr] /a propó/
+d'après = secondo, stando a [espr] /daprè/
+soi-disant = sedicente, a suo dire [espr] /suadizã/
+le porte-parole = il portavoce [m] /lë port paròl/
+
+### Frasi
+Il dit qu'il a faim. = Dice che ha fame.
+Elle demande si nous venons ce soir. | Elle demande si tu viens ce soir. = Chiede se veniamo stasera.
+Ma mère me demande de rentrer tôt. = Mia madre mi chiede di rientrare presto.
+Il veut savoir où tu travailles. = Vuole sapere dove lavori.
+Le porte-parole annonce que la grève est finie. = Il portavoce annuncia che lo sciopero è finito.
+D'après lui, tout va bien. = Secondo lui va tutto bene.
+Elle avoue qu'elle a eu peur. = Ammette di aver avuto paura.
+
+### Esercizi
+? « Je pars. » → Il dit ___ part. {qu'il | que je | s'il} = Dice che parte.
+? « Tu as faim ? » → Il demande ___ tu as faim. {si | que | est-ce que} = Chiede se hai fame.
+? « Sors ! » → Il me dit ___ sortir. {de | que | à} = Mi dice di uscire.
+? « Que fais-tu ? » → Il demande ___ je fais. {ce que | que | qu'est-ce que} = Chiede che cosa faccio.
+? « Où vas-tu ? » → Elle demande ___. {où tu vas | où vas-tu | où est-ce que tu vas-t-il} = Chiede dove vai.
+> Scrivi «aggiungere» → ajouter = aggiungere
+~ Il ajoute qu'il ne sait rien d'autre. = Aggiunge che non sa altro.
+@ Le médecin dit de boire beaucoup d'eau. → Che cosa dice il medico? {bere molta acqua | stare a letto | mangiare frutta} = Il medico dice di bere molta acqua.
+% Dis-lui de m'appeler. = Digli di chiamarmi.
+
+### Traduci
+Elle dit qu'elle est contente. = Dice di essere contenta.
+Il demande si je peux l'aider. = Chiede se posso aiutarlo.
+Mon père me dit de travailler. = Mio padre mi dice di studiare.
+Demande-lui où il habite. = Chiedigli dove abita.
+Je ne sais pas ce qu'ils veulent. = Non so che cosa vogliano.
+Le professeur explique que c'est facile. = L'insegnante spiega che è facile.
+
+### Vivo
+- Parlato (20 min): ascolta un breve dialogo e riferiscilo: «Il dit que…, elle demande si…».
+- Gioco (10 min): il messaggero: riporta cinque messaggi immaginari.
+
+## Giorno 172 | Il discorso indiretto al passato
+obiettivo: Riferire ciò che è stato detto.
+breve: Il a dit qu'il était… / qu'il avait… / qu'il viendrait.
+
+### Lezione
+#### La concordance
+Se il verbo introduttivo è al **passato**, i tempi «scalano»:
+
+| Diretto | Indiretto |
+| **présent** → « Je suis là. » | **imparfait** → Il a dit qu'il **était** là. |
+| **passé composé** → « J'ai fini. » | **plus-que-parfait** → qu'il **avait fini**. |
+| **futur** → « Je viendrai. » | **conditionnel** → qu'il **viendrait**. |
+
+---
+#### Les mots de temps
+| Diretto | Indiretto |
+| **aujourd'hui** | **ce jour-là** |
+| **demain** | **le lendemain** |
+| **hier** | **la veille** |
+| **maintenant** | **à ce moment-là** |
+
+### Parole
+ce jour-là = quel giorno [espr] /së jur la/
+le jour suivant = il giorno seguente [m] /lë jur süìvã/
+suivant = seguente [agg; femminile suivante] /süìvã/
+cette semaine-là = quella settimana [espr] /set sëmèn la/
+il y avait quinze jours = quindici giorni prima [espr] /il i avè kẽz jur/
+la déclaration = la dichiarazione [f] /la deklarasiõ/
+déclarer = dichiarare [v] /deklaré/
+raconter que = raccontare che [espr] /rakõté kë/
+jurer que = giurare che [espr] /jüré kë/
+nier = negare [v] /nié/
+admettre = ammettere [v] /admètr/
+le malentendu = il malinteso [m] /lë malãtãdü/
+se justifier = giustificarsi [v] /së jüstifié/
+le mensonge = la bugia [m] /lë mãsõj/
+
+### Frasi
+Il a dit qu'il était malade. = Ha detto che era malato.
+Elle a répondu qu'elle avait déjà mangé. = Ha risposto che aveva già mangiato.
+Ils ont promis qu'ils viendraient le lendemain. = Hanno promesso che sarebbero venuti il giorno dopo.
+Je lui ai demandé s'il connaissait Paul. = Gli ho chiesto se conosceva Paul.
+Il a juré qu'il n'avait rien fait. = Ha giurato di non aver fatto niente.
+Elle m'a dit de ne pas m'inquiéter. = Mi ha detto di non preoccuparmi.
+C'était un mensonge. = Era una bugia.
+
+### Esercizi
+? « Je travaille. » → Il a dit qu'il ___. {travaillait | travaille | travaillera} = Ha detto che lavorava.
+? « J'ai perdu. » → Elle a dit qu'elle ___ perdu. {avait | a | aurait eu à} = Ha detto che aveva perso.
+? « Je viendrai. » → Il a promis qu'il ___. {viendrait | viendra | venait de} = Ha promesso che sarebbe venuto.
+? « Aujourd'hui » nel discorso indiretto al passato → {ce jour-là | aujourd'hui même | la veille}
+? Elle m'a demandé ___ j'étais libre. {si | que | est-ce que} = Mi ha chiesto se ero libero.
+> « demain » (discorso indiretto) → le lendemain
+> Scrivi «la bugia» → le mensonge = la bugia
+~ Il m'a demandé ce que je faisais le soir. = Mi ha chiesto che cosa facevo la sera.
+@ Elle a dit qu'elle arriverait avec une heure de retard. → Che cosa ha annunciato? {un ritardo di un'ora | che non verrà | che è già arrivata} = Ha detto che sarebbe arrivata con un'ora di ritardo.
+% Il a nié avoir pris l'argent. = Ha negato di aver preso i soldi.
+
+### Traduci
+Il a dit qu'il habitait à Paris. = Ha detto che abitava a Parigi.
+Elle a dit qu'elle avait vu le film. = Ha detto che aveva visto il film.
+Nous avons répondu que nous viendrions. | On a répondu qu'on viendrait. = Abbiamo risposto che saremmo venuti.
+Il m'a demandé d'attendre. = Mi ha chiesto di aspettare.
+Je croyais que tu étais parti. = Credevo che fossi partito.
+Ils ont expliqué que le magasin était fermé. = Hanno spiegato che il negozio era chiuso.
+
+### Vivo
+- Parlato (20 min): racconta una conversazione di ieri tutta al discorso indiretto.
+- Scrittura (10 min): trasforma un dialogo dell'app in racconto.
+
+## Giorno 173 | La concordanza dei tempi
+obiettivo: Mettere insieme i tempi del passato senza errori.
+breve: imparfait (contemporaneo), plus-que-parfait (prima), conditionnel (dopo).
+
+### Lezione
+#### Vu depuis le passé
+Partendo da **Je savais que…** :
+
+| Rapporto | Tempo | Esempio |
+| **prima** | plus-que-parfait | **…qu'il était parti.** |
+| **nello stesso tempo** | imparfait | **…qu'il partait.** |
+| **dopo** | conditionnel | **…qu'il partirait.** |
+
+---
+#### Au présent, rappel
+**Je sais qu'il est parti / qu'il part / qu'il partira.**
+
+> Lo stesso vale per **Je pensais, j'ai cru, elle m'a expliqué**.
+> Le verità generali possono restare al presente: **On m'a appris que la Terre tourne.**
+
+### Parole
+j'ignorais que = non sapevo che [espr] /jinhorè kë/
+je me doutais que = sospettavo che [espr] /jë më dutè kë/
+se douter = sospettare [v] /së duté/
+s'attendre à = aspettarsi [espr] /satãdr a/
+s'attendre = aspettarsi [v] /satãdr/
+se rendre compte = rendersi conto [espr] /së rãdr kõt/
+convaincu = convinto [agg; femminile convaincue] /kõvẽkü/
+persuadé = persuaso [agg; femminile persuadée] /persüadé/
+la suite des événements = il seguito degli eventi [f] /la süìt dez evenëmã/
+l'événement = l'evento [m] /levenëmã/
+la chronologie = la cronologia [f] /la kronolojì/
+antérieur = anteriore [agg; femminile antérieure] /ãteriör/
+ultérieur = successivo [agg; femminile ultérieure] /ülteriör/
+simultané = simultaneo [agg] /simültané/
+
+### Frasi
+Je pensais que tu viendrais. = Pensavo che saresti venuto.
+Elle savait qu'il avait menti. = Sapeva che aveva mentito.
+Nous ne nous doutions pas qu'il était si tard. | Je ne me doutais pas qu'il était si tard. = Non sospettavamo che fosse così tardi.
+Je ne m'attendais pas à ça. = Non me l'aspettavo.
+Il s'est rendu compte qu'il s'était trompé. = Si è reso conto di essersi sbagliato.
+J'étais persuadé que tu le savais. = Ero convinto che lo sapessi.
+La suite des événements m'a donné raison. | La suite a montré que j'avais raison. = Il seguito mi ha dato ragione.
+
+### Esercizi
+? Je savais qu'il ___ le lendemain. {partirait | partira | part} = Sapevo che sarebbe partito l'indomani.
+? Je savais qu'il ___ la veille. {était parti | partirait | partira} = Sapevo che era partito il giorno prima.
+? Je savais qu'il ___ à ce moment-là. {dormait | dormira | a dormi} = Sapevo che in quel momento dormiva.
+? Je sais qu'il ___ demain. {partira | partirait | était parti} = So che partirà domani.
+? Elle ne s'attendait pas ___ ça. {à | de | pour} = Non se l'aspettava.
+> Scrivi «rendersi conto» → se rendre compte = rendersi conto
+~ J'ignorais que vous étiez mariés. = Non sapevo che foste sposati.
+@ Je me doutais qu'il avait oublié mon anniversaire. → Che cosa sospettava? {che avesse dimenticato il compleanno | che gli facesse una sorpresa | che fosse malato} = Sospettavo che avesse dimenticato il mio compleanno.
+% Je croyais que c'était fini. = Credevo fosse finita.
+
+### Traduci
+Je savais qu'elle était là. = Sapevo che era lì.
+Il pensait qu'il ferait beau. = Pensava che avrebbe fatto bello.
+Nous avons compris qu'il avait perdu la clé. | On a compris qu'il avait perdu la clé. = Abbiamo capito che aveva perso la chiave.
+Je ne savais pas que vous parliez italien. = Non sapevo che parlaste italiano.
+Elle a cru qu'ils ne viendraient pas. = Ha creduto che non sarebbero venuti.
+On m'a dit que le film était très bon. = Mi hanno detto che il film era molto bello.
+
+### Vivo
+- Parlato (20 min): «Pensavo che…, invece…»: dieci sorprese.
+- Lettura (10 min): in un articolo, cerca i verbi al plus-que-parfait e al condizionale.
+
+## Giorno 174 | Raccontare un equivoco
+obiettivo: Narrare una situazione confusa con tutti i tempi.
+breve: En fait… / Je croyais que… / C'est là que j'ai compris.
+
+### Lezione
+#### Les étapes d'une anecdote
+1. **Figure-toi que…** (pensa che…)
+2. **Je croyais que…**, alors **j'ai…**
+3. **En réalité, il / elle…**
+4. **C'est là que j'ai compris.** (è stato allora che ho capito)
+5. **Tu imagines ma tête !** (immagina la mia faccia!)
+
+---
+#### Exemple
+**Hier, j'ai salué un homme dans la rue : je croyais que c'était mon cousin. Il m'a répondu très poliment. C'est seulement après cinq minutes que j'ai compris que je ne le connaissais pas du tout.**
+
+### Parole
+figure-toi que = pensa che [espr] /figür tuà kë/
+c'est là que = è allora che [espr] /se la kë/
+en réalité = in realtà [espr] /ã realité/
+la tête que j'ai faite = la faccia che ho fatto [espr] /la tèt kë je fèt/
+confondre = confondere, scambiare [v] /kõfõdr/
+prendre pour = scambiare per [espr] /prãdr pur/
+saluer = salutare [v] /salüé/
+gêné = imbarazzato [agg; femminile gênée] /jené/
+la confusion = la confusione [f] /la kõfüziõ/
+l'anecdote = l'aneddoto [f] /lanekdòt/
+drôlement = in modo buffo, molto [avv] /drolëmã/
+rougir = arrossire [v] /rujìr/
+pardon de vous avoir pris pour = scusi se l'ho scambiata per [espr] /pardõ dë vuz avuàr pri pur/
+éclaircir = chiarire [v] /eklersìr/
+
+### Frasi
+Figure-toi que je me suis trompé de maison ! = Pensa che ho sbagliato casa!
+Je l'ai pris pour le serveur. = L'ho scambiato per il cameriere.
+En réalité, c'était le directeur. | En réalité, c'était le patron. = In realtà era il direttore.
+J'étais tellement gêné que j'ai rougi. = Ero così imbarazzato che sono arrossito.
+C'est là que j'ai compris mon erreur. = È allora che ho capito il mio errore.
+Tout le monde a ri, moi le premier. = Tutti hanno riso, io per primo.
+On a éclairci le malentendu. = Abbiamo chiarito il malinteso.
+
+### Esercizi
+? Je l'ai pris ___ mon voisin. {pour | comme à | de} = L'ho scambiato per il mio vicino.
+? C'est là ___ j'ai compris. {que | qui | où que} = È allora che ho capito.
+? J'___ tellement gêné ! {étais | avais | ai été eu} = Ero così imbarazzato!
+? «pensa che…» è… {figure-toi que | pense-toi que | imagine-le que}
+? J'ai ___ de maison. {changé de | trompé | confondu à} = Ho cambiato casa.
+> Scrivi «arrossire» → rougir = arrossire
+~ Nous avons confondu les deux sœurs. = Abbiamo confuso le due sorelle.
+@ Je lui ai dit « bon anniversaire », mais c'était la fête de sa sœur. → Qual è l'errore? {ha fatto gli auguri alla persona sbagliata | è arrivato tardi | ha portato il regalo sbagliato} = Le ho detto «buon compleanno», ma era la festa di sua sorella.
+% Quelle confusion ! = Che confusione!
+
+### Traduci
+Je croyais qu'il était mon professeur. | Je croyais que c'était mon professeur. = Credevo che fosse il mio insegnante.
+Il m'a pris pour quelqu'un d'autre. = Mi ha scambiato per un altro.
+Nous avons beaucoup ri après. | On a beaucoup ri après. = Poi abbiamo riso molto.
+En réalité, elle ne me connaissait pas. = In realtà non mi conosceva.
+C'est une histoire incroyable. = È una storia incredibile.
+Il a dit qu'il était désolé. = Ha detto che era dispiaciuto.
+
+### Vivo
+- Parlato (25 min): racconta un equivoco vero o inventato in due minuti. Registrati.
+- Riascolto (5 min): conta i tempi passati diversi che hai usato.
+
+## Giorno 175 | Ripasso della settimana
+obiettivo: Seguire il racconto di un malinteso.
+
+### Lettura | Le mauvais rendez-vous | L'appuntamento sbagliato
+Clara avait rendez-vous avec un propriétaire pour visiter un appartement. = Clara aveva appuntamento con un proprietario per vedere un appartamento.
+Il lui avait écrit qu'il l'attendrait devant le numéro douze, à dix-huit heures. = Le aveva scritto che l'avrebbe aspettata davanti al numero dodici, alle diciotto.
+Quand elle est arrivée, un homme était déjà là, avec des clés à la main. = Quando è arrivata, un uomo era già lì, con delle chiavi in mano.
+Elle l'a salué et elle lui a demandé si les charges étaient comprises. = Lo ha salutato e gli ha chiesto se le spese erano comprese.
+L'homme a eu l'air très étonné, puis il a répondu qu'il n'en savait rien. = L'uomo è parso molto stupito, poi ha risposto che non ne sapeva niente.
+En réalité, c'était le voisin du deuxième, qui cherchait sa propre serrure. = In realtà era il vicino del secondo piano, che cercava la sua serratura.
+Pendant ce temps, le vrai propriétaire attendait au numéro vingt-deux. = Nel frattempo il vero proprietario aspettava al numero ventidue.
+Clara avait mal lu le message. Elle n'a pas eu l'appartement, mais elle a gagné un ami. = Clara aveva letto male il messaggio. Non ha avuto l'appartamento, ma ha trovato un amico.
+
+### Domande
+? Perché Clara aveva appuntamento? {per vedere un appartamento | per un colloquio | per una cena}
+? Chi era l'uomo con le chiavi? {un vicino | il proprietario | un agente di polizia}
+? Dove aspettava il vero proprietario? {al numero 22 | al numero 12 | al secondo piano}
+? Perché c'è stato l'equivoco? {Clara ha letto male il messaggio | il proprietario ha mentito | era buio}
+
+### Traduci
+Il avait écrit qu'il serait là à six heures. = Aveva scritto che sarebbe stato lì alle sei.
+Elle lui a demandé s'il était le propriétaire. = Gli ha chiesto se era il proprietario.
+Il a répondu qu'il ne savait rien. = Ha risposto che non sapeva niente.
+Je m'étais trompé d'adresse. | J'avais mal lu l'adresse. = Avevo sbagliato indirizzo.
+Ils sont devenus amis. = Sono diventati amici.
+
+### Vivo
+- Scrittura (20 min): la stessa storia raccontata dal vicino.
+- Parlato (10 min): leggila ad alta voce.
