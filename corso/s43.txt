@@ -1,0 +1,434 @@
+# Settimana 43 | Il tempo e la logica
+
+## Giorno 295 | Avant que, jusqu'à ce que
+obiettivo: Legare due azioni nel tempo con il congiuntivo.
+breve: avant que / jusqu'à ce que / en attendant que + congiuntivo.
+
+### Lezione
+#### Temps et subjonctif
+| Connettivo | Senso |
+| **avant que** | prima che |
+| **jusqu'à ce que** | finché (non) |
+| **en attendant que** | in attesa che |
+| **d'ici à ce que** | prima che (tempo) |
+
+---
+#### Exemples
+- **Reste avec moi jusqu'à ce que j'aie fini.**
+- **En attendant qu'il arrive, on prend un café.**
+- **Appelle-le avant qu'il (ne) parte.**
+
+> Se il soggetto è lo stesso, meglio l'infinito : **avant de partir**, **en attendant de partir**.
+
+### Parole
+jusqu'à ce que = finché [cong] /jüska së kë/
+en attendant que = in attesa che [cong] /ãn atãdã kë/
+en attendant de = in attesa di [espr] /ãn atãdã dë/
+d'ici à ce que = prima che (passi del tempo) [cong] /disì a së kë/
+l'attente = l'attesa [f] /latãt/
+la file d'attente = la coda [f] /la fil datãt/
+s'impatienter = spazientirsi [v] /sẽpasiãté/
+à la longue échéance = a lungo termine [espr] /a la lõg esheãs/
+l'échéance = la scadenza [f] /lesheãs/
+reporter = rimandare, riportare [v] /rëporté/
+respecter le délai = rispettare la scadenza [espr] /rèspekté lë delè/
+
+### Frasi
+Attends ici jusqu'à ce que je revienne. = Aspetta qui finché torno.
+En attendant qu'il vienne, on a joué aux cartes. = In attesa che venisse abbiamo giocato a carte.
+Je préfère partir avant qu'il ne pleuve. = Preferisco andare prima che piova.
+Patientez quelques instants. = Attendete qualche istante.
+La file d'attente est interminable. = La coda è interminabile.
+Il faut respecter le délai. = Bisogna rispettare la scadenza.
+On a reporté la réunion à lundi. = Abbiamo rimandato la riunione a lunedì.
+
+### Esercizi
+? Reste jusqu'à ce que j'___ fini. {aie | ai | aurai} = Resta finché ho finito.
+? Appelle-moi avant qu'il ___ tard. {soit | est | sera} = Chiamami prima che sia tardi.
+? En ___ qu'elle arrive, lisons. {attendant | attendre | attendu} = Nell'attesa leggiamo.
+? «la scadenza» → {l'échéance | l'échange | l'échappée}
+? «spazientirsi» → {s'impatienter | se patienter | s'impartir}
+> Scrivi «la coda» (fila) → la file d'attente = la coda
+~ D'ici à ce que le bus arrive, on aura gelé. = Prima che arrivi il bus saremo congelati.
+@ Je reste ici jusqu'à ce que tu te sentes mieux. → Che cosa promette? {di restare finché l'altro sta meglio | di andarsene subito | di chiamare domani} = Resto qui finché non ti senti meglio.
+% Vous pouvez patienter un moment ? = Può attendere un momento?
+? Il faut que nous ___ la réunion. {reportions | reportons | reporterons} = Bisogna rimandare la riunione.
+
+### Traduci
+Ne pars pas avant que je revienne. = Non partire prima che torni.
+Nous avons attendu jusqu'à ce qu'il arrive. | On a attendu jusqu'à ce qu'il arrive. = Abbiamo aspettato finché è arrivato.
+En attendant, tu peux t'asseoir. = Nel frattempo puoi sederti.
+La date limite est vendredi. = La scadenza è venerdì.
+La réunion a été reportée. = La riunione è stata rimandata.
+Avant de partir, vérifie que tout est fermé. = Prima di partire controlla che sia tutto chiuso.
+
+### Vivo
+- Scena (20 min): un'attesa in stazione: inventa il dialogo.
+- Palestra (10 min): la sezione dei connettivi.
+
+## Giorno 296 | Dès que, aussitôt que, après que
+obiettivo: Dire «appena» e «dopo che» con il tempo giusto.
+breve: dès que + futur antérieur; après que + indicatif!
+
+### Lezione
+#### Temps et indicatif
+| Connettivo | Modo |
+| **dès que / aussitôt que** | indicatif |
+| **une fois que** | indicatif |
+| **après que** | **indicatif** (attenzione: non congiuntivo!) |
+| **depuis que** | indicatif |
+| **pendant que** | indicatif |
+
+---
+#### Concordance
+Il primo azione è **già compiuta** : usa un tempo **anteriore**.
+
+- **Dès que j'aurai terminé, je t'appelle.**
+- **Une fois qu'il sera parti, on rangera.**
+- **Après qu'il a fini, il s'est reposé.**
+
+> Molti francesi sbagliano **après que + congiuntivo**: nell'uso corretto è **indicativo**.
+
+### Parole
+aussitôt que = non appena [cong] /ositó kë/
+après que = dopo che [cong] /aprè kë/
+une fois terminé = una volta finito [espr] /ün fuà terminé/
+à tout moment = in ogni momento [espr] /a tu momã/
+dorénavant = d'ora in poi [avv] /dorenavã/
+par la suite = in seguito [espr] /par la süìt/
+dès à présent = fin da ora [espr] /de za prezã/
+depuis lors = da allora [espr] /dëpüì lor/
+au fil du temps = col passare del tempo [espr] /o fil dü tã/
+
+### Frasi
+Aussitôt qu'il est entré, tout le monde s'est tu. = Appena è entrato tutti hanno taciuto.
+Une fois que tu auras compris, ça ira tout seul. = Una volta capito, andrà da sé.
+Après qu'ils sont partis, on a rangé. = Dopo che sono partiti abbiamo riordinato.
+Dorénavant, je ferai attention. = D'ora in poi starò attento.
+Par la suite, il est devenu célèbre. = In seguito è diventato famoso.
+Au fil du temps, les choses changent. = Col tempo le cose cambiano.
+Envoyez-le dès que possible. = Inviatelo appena possibile.
+
+### Esercizi
+? Après qu'il ___ parti, on a mangé. {est | soit | sera} = Dopo che è partito abbiamo mangiato.
+? Une fois que tu ___ fini, viens. {auras | aurais | aies} = Una volta finito vieni.
+? «d'ora in poi» → {dorénavant | autrefois | auparavant}
+? Aussitôt qu'il ___ arrivé, il a dormi. {est | soit | serait} = Appena arrivato ha dormito.
+? «col passare del tempo» → {au fil du temps | au filet du temps | à la file du temps}
+> Scrivi «da allora» → depuis lors = da allora
+~ Dès que je l'ai vu, je l'ai reconnu. = Appena l'ho visto l'ho riconosciuto.
+@ Après qu'elle a signé, on ne pouvait plus changer. → Quando non si poteva cambiare? {dopo la firma | prima della firma | durante la riunione} = Dopo la sua firma non si poteva più cambiare.
+% Je vous appelle aussitôt. = Vi chiamo subito.
+? ___ lors, tout a changé. {Depuis | Dès | Pendant} = Da allora tutto è cambiato.
+
+### Traduci
+Dès que j'arrive, je te téléphone. = Appena arrivo ti telefono.
+Une fois que les enfants dorment, on se détend. = Una volta che i bambini dormono ci rilassiamo.
+Après qu'il a plu, l'air est plus frais. = Dopo che ha piovuto l'aria è più fresca.
+Depuis que j'étudie, je comprends mieux. = Da quando studio capisco meglio.
+Pendant que tu cuisines, je mets la table. = Mentre cucini apparecchio.
+D'abord, je travaille ; ensuite, je me repose. = Prima lavoro, poi mi riposo.
+
+### Vivo
+- Parlato (25 min): la tua giornata con dès que, une fois que, pendant que.
+- Scrittura (5 min): tre risoluzioni «dorénavant».
+
+## Giorno 297 | Condizione: à condition que, à moins que
+obiettivo: Porre condizioni con precisione.
+breve: à condition que, pourvu que, à moins que + subj; au cas où + cond.
+
+### Lezione
+#### La condition
+| Connettivo | Modo | Senso |
+| **à condition que** | subj | a patto che |
+| **pourvu que** | subj | purché; (**Pourvu qu'il fasse beau !** speriamo!) |
+| **à moins que** | subj | a meno che |
+| **en supposant que** | subj | supponendo che |
+| **au cas où** | **conditionnel** | nel caso in cui |
+
+---
+#### Exemple
+**Tu peux sortir à condition que tu rentres avant minuit. Prends un parapluie au cas où il pleuvrait.**
+
+> **Au cas où** vuole il **condizionale** (non il congiuntivo): è un errore frequente.
+
+### Parole
+soumis = sottoposto [agg; femminile soumise] /sumì/
+pourvu que = purché, speriamo che [cong] /purvü kë/
+en supposant que = supponendo che [espr] /ã süpozã kë/
+dans le cas contraire = in caso contrario [espr] /dã lë ka kõtrèr/
+la clause = la clausola [f] /la klóz/
+sous réserve de = salvo [espr] /su rezèrv dë/
+imposer = imporre [v] /ẽpozé/
+accepter à contrecœur = accettare a malincuore [espr] /aksepté a kõtrëkör/
+à contrecœur = a malincuore [avv] /a kõtrëkör/
+pour peu que = per poco che [cong] /pur pö kë/
+
+### Frasi
+Je viendrai à condition que tu m'invites. = Verrò a patto che tu m'inviti.
+Pourvu qu'il fasse beau demain ! = Speriamo che domani faccia bello!
+Prends un pull au cas où il ferait froid. = Prendi un maglione nel caso faccia freddo.
+Il accepte, mais à contrecœur. = Accetta, ma a malincuore.
+Ils exigent une réponse rapide. = Esigono una risposta rapida.
+C'est une clause du contrat. = È una clausola del contratto.
+En supposant que ce soit vrai, que faire ? = Supponendo che sia vero, che fare?
+
+### Esercizi
+? Au cas où il ___, prends un parapluie. {pleuvrait | pleuve | pleut} = Nel caso piova.
+? Pourvu qu'il ___ beau ! {fasse | fait | fera} = Speriamo faccia bello!
+? Je viens à condition que tu ___ là. {sois | es | seras} = Vengo a patto che ci sia.
+? «a malincuore» → {à contrecœur | à tout cœur | par cœur}
+? «esigere» → {exiger | exagérer | exhiber}
+> Scrivi «la clausola» → la clause = la clausola
+~ Sous réserve de modifications, le concert aura lieu à vingt heures. = Salvo modifiche, il concerto sarà alle venti.
+@ Vous pouvez emporter le livre, à condition de le rendre lundi. → Condizione? {restituirlo lunedì | pagarlo | leggerlo lì} = Può portare via il libro, a patto di restituirlo lunedì.
+% Au cas où, voici mon numéro. = Nel caso, ecco il mio numero.
+? À ___ qu'il pleuve, on ira. {moins | plus | peu} = A meno che piova andremo.
+
+### Traduci
+Tu peux sortir à condition de rentrer tôt. = Puoi uscire a patto di rientrare presto.
+Appelle-moi au cas où tu aurais un problème. = Chiamami nel caso avessi un problema.
+Je t'aiderai, à moins que je sois malade. = Ti aiuterò, a meno che sia malato.
+Pourvu qu'il n'y ait pas de grève ! = Speriamo che non ci sia sciopero!
+Nous accepterons si le prix est bon. | On acceptera si le prix est bon. = Accetteremo se il prezzo è buono.
+Le contrat est soumis à des conditions. | Il y a des conditions dans le contrat. = Il contratto ha delle condizioni.
+
+### Vivo
+- Scena (25 min): negoziare un affitto con tre condizioni.
+- Scrittura (5 min): tre «pourvu que».
+
+## Giorno 298 | Paragone e proporzione
+obiettivo: Stabilire rapporti: più… più…
+breve: plus… plus…, d'autant plus que, autant que, comme si.
+
+### Lezione
+#### Proportion
+| Structure | Sens |
+| **Plus… plus…** | più… più… |
+| **Moins… moins…** | meno… meno… |
+| **Plus… moins…** | più… meno… |
+| **D'autant plus… que…** | tanto più… che… |
+| **Comme si** + imparfait | come se |
+
+---
+#### Exemples
+- **Plus je lis, plus j'apprends.**
+- **Il est d'autant plus fier qu'il a commencé à zéro.**
+- **Il parle comme s'il savait tout.**
+
+> Con **comme si** il verbo va all'**imparfait** o **plus-que-parfait**, mai al condizionale.
+
+### Parole
+d'autant plus que = tanto più che [espr] /dotã plü kë/
+autant que = quanto [cong] /otã kë/
+dans la mesure où = nella misura in cui [espr] /dã la mëzür u/
+proportionnel à = proporzionale a [espr] /proporsionèl a/
+au fur et à mesure que = man mano che [espr] /o für é a mëzür kë/
+la comparaison = il paragone [f] /la kõparezõ/
+comparer = paragonare [v] /kõparé/
+semblable = simile [agg] /sãblàbl/
+à l'image de = sul modello di [espr] /a limàj dë/
+de la même façon = allo stesso modo [espr] /dë la mèm fasõ/
+de même que = così come [cong] /dë mèm kë/
+tel que = come, tale che [espr] /tel kë/
+quasiment = praticamente [avv] /kazimã/
+pareillement = allo stesso modo [avv] /parèiëmã/
+
+### Frasi
+Plus on travaille, plus on progresse. = Più si lavora più si migliora.
+Moins je dors, plus je suis nerveux. = Meno dormo più sono nervoso.
+Il parle comme s'il connaissait tout. = Parla come se sapesse tutto.
+Elle est d'autant plus heureuse qu'elle a réussi seule. = È tanto più felice che ce l'ha fatta da sola.
+Comparons les deux solutions. = Paragoniamo le due soluzioni.
+Il est tel que je l'imaginais. = È come lo immaginavo.
+De même que le sport, la musique détend. = Come lo sport, la musica rilassa.
+
+### Esercizi
+? Plus je lis, ___ j'apprends. {plus | plus que | le plus} = Più leggo più imparo.
+? Il dépense comme s'il ___ riche. {était | serait | est} = Spende come se fosse ricco.
+? D'autant plus ___ il est tard. {qu' | que de | si} = Tanto più che è tardi.
+? «paragonare» → {comparer | comparaître | compatir}
+? «simile» → {semblable | sensible | sensé}
+> Scrivi «il paragone» → la comparaison = il paragone
+~ Moins on en parle, mieux c'est. = Meno se ne parla meglio è.
+@ Plus il fait chaud, moins je travaille bien. → Che cosa significa? {col caldo rende meno | col caldo rende di più | il caldo non conta} = Più fa caldo meno lavoro bene.
+% C'est comme si c'était hier. = È come se fosse ieri.
+? Au fur et à mesure ___ on avance, c'est plus facile. {qu' | de | si} = Man mano che si avanza è più facile.
+
+### Traduci
+Plus il pleut, moins il y a de gens dehors. = Più piove meno gente c'è fuori.
+Il fait comme si de rien n'était. = Fa finta di niente.
+Je travaille autant que toi. = Lavoro quanto te.
+Elle est plus calme qu'avant. = È più calma di prima.
+Ces deux mots sont semblables. = Queste due parole sono simili.
+Plus tu pratiques, mieux tu parles. = Più eserciti meglio parli.
+
+### Vivo
+- Parlato (20 min): dieci «plus… plus…» sulla tua vita.
+- Scrittura (10 min): paragona due città in venti righe.
+
+## Giorno 299 | Quoi que, qui que, où que
+obiettivo: Esprimere concessioni assolute.
+breve: quoi qu'il arrive, qui que ce soit, où que tu ailles, quel que soit.
+
+### Lezione
+#### Les indéfinis concessifs
+| Expression | Sens |
+| **quoi que** | qualunque cosa |
+| **qui que** | chiunque |
+| **où que** | dovunque |
+| **quel(le) que** + être | qualunque |
+| **si… que** | per quanto |
+
+Tutte con il **congiuntivo**.
+
+---
+#### Exemples
+- **Quoi qu'il arrive, je serai là.**
+- **Où que tu ailles, je te suivrai.**
+- **Quel que soit le résultat, bravo.**
+- **Si petit qu'il soit, il est courageux.**
+
+> **Quoique** (= bien que) ≠ **quoi que** (= qualunque cosa).
+
+### Parole
+quoi qu'il arrive = qualunque cosa succeda [espr] /kuà kil arìv/
+qui que ce soit = chiunque sia [espr] /ki kë së suà/
+où que = dovunque [cong] /u kë/
+quel que soit = qualunque sia [espr] /kel kë suà/
+si ... que = per quanto [espr] /si ... kë/
+quoi que ce soit = qualunque cosa [espr] /kuà kë së suà/
+importer = importare [v] /ẽporté/
+n'importe quand = in qualsiasi momento [espr] /nẽport kã/
+fidèlement = fedelmente [avv] /fidèlmã/
+à tout prix = a ogni costo [espr] /a tu pri/
+
+### Frasi
+Quoi qu'il arrive, je resterai avec toi. = Qualunque cosa succeda resterò con te.
+Où que tu ailles, je te suivrai. = Dovunque tu vada ti seguirò.
+Quel que soit le prix, je l'achète. = Qualunque sia il prezzo lo compro.
+N'importe qui peut apprendre une langue. = Chiunque può imparare una lingua.
+Si fatigué que je sois, je continue. = Per quanto stanco sia, continuo.
+Peu importe l'âge. = Poco importa l'età.
+Il veut réussir à tout prix. = Vuole riuscire a ogni costo.
+
+### Esercizi
+? Quoi qu'il ___, je ne changerai pas d'avis. {dise | dit | dira} = Qualunque cosa dica.
+? Où que tu ___, sois heureux. {sois | es | seras} = Ovunque tu sia, sii felice.
+? Quel que ___ le temps, on sortira. {soit | est | sera} = Con qualunque tempo usciremo.
+? «a ogni costo» → {à tout prix | à tout coup | à tout âge}
+? «chiunque» (indifferente) → {n'importe qui | qui que | personne}
+> Scrivi «seguire» → suivre = seguire
+~ Appelle-moi n'importe quand. = Chiamami quando vuoi.
+@ Qui que vous soyez, entrez. → A chi è rivolto? {a chiunque | a un amico preciso | al sindaco} = Chiunque siate, entrate.
+% Peu importe, ça ne fait rien. = Non importa, non fa niente.
+? Quoi que ce ___, dis-le-moi. {soit | est | sera} = Qualunque cosa sia, dimmela.
+
+### Traduci
+Quoi que tu fasses, fais-le bien. = Qualunque cosa fai, falla bene.
+Tu peux venir n'importe quand. = Puoi venire in qualsiasi momento.
+Où qu'il aille, il se fait des amis. = Dovunque vada si fa amici.
+Quelle que soit la réponse, merci. = Qualunque sia la risposta, grazie.
+N'importe qui aurait fait la même chose. = Chiunque avrebbe fatto lo stesso.
+Elle ne renonce jamais. = Non si arrende mai.
+
+### Vivo
+- Parlato (25 min): una promessa solenne con quoi que, où que, quel que.
+- Scrittura (5 min): un biglietto d'auguri.
+
+## Giorno 300 | Congiuntivo nelle relative
+obiettivo: Descrivere ciò che si cerca (e forse non esiste).
+breve: Je cherche quelqu'un qui sache… / C'est le meilleur film que j'aie vu.
+
+### Lezione
+#### Le subjonctif dans les relatives
+**1. Desiderio o ricerca** :
+- **Je cherche un appartement qui ait un balcon.** (non so se esiste)
+- **Il y a quelqu'un qui sache réparer ça ?**
+
+**2. Superlativo o unicità** :
+- **C'est la plus belle ville que j'aie visitée.**
+- **C'est le seul qui puisse nous aider.**
+
+---
+#### Indicatif ou subjonctif ?
+**J'ai un ami qui sait cuisiner** (esiste) ≠ **Je cherche un ami qui sache cuisiner** (auspicato).
+
+> Si sente **le premier, le dernier, l'unique** → congiuntivo.
+
+### Parole
+quelqu'un qui sache = qualcuno che sappia [espr] /kelkẽ ki sash/
+le seul qui puisse = l'unico che possa [espr] /lë söl ki püìs/
+le plus beau que = il più bello che [espr] /lë plü bó kë/
+il n'y a personne qui = non c'è nessuno che [espr] /il nia pèrsòn ki/
+il n'y a rien qui = non c'è niente che [espr] /il nia riẽ ki/
+la perle rare = la mosca bianca [f] /la pèrl rar/
+exceptionnel = eccezionale [agg; femminile exceptionnelle] /ekseptionèl/
+l'unique = l'unico [m] /lünìk/
+désirer = desiderare [v] /deziré/
+convoiter = bramare, ambire a [v] /kõvuaté/
+le profil idéal = il profilo ideale [m] /lë profìl ideàl/
+posséder = possedere [v] /posedé/
+
+### Frasi
+Je cherche quelqu'un qui sache parler japonais. = Cerco qualcuno che sappia parlare giapponese.
+C'est le seul qui puisse nous aider. = È l'unico che possa aiutarci.
+C'est le meilleur gâteau que j'aie mangé. = È la torta migliore che abbia mai mangiato.
+Il n'y a rien qui me plaise ici. = Qui non c'è niente che mi piaccia.
+Il n'y a personne qui le sache. = Non c'è nessuno che lo sappia.
+Nous voulons une maison qui ait un jardin. | On veut une maison qui ait un jardin. = Vogliamo una casa con giardino.
+Ce candidat est une perle rare. = Il candidato è una mosca bianca.
+
+### Esercizi
+? Je cherche un hôtel qui ___ calme. {soit | est | sera} = Cerco un albergo tranquillo.
+? C'est le plus beau film que j'___ vu. {aie | ai | avais} = Il film più bello che abbia visto.
+? Il n'y a personne qui ___ le faire. {puisse | peut | pourra} = Nessuno può farlo.
+? J'ai un ami qui ___ chanter. (esiste) {sait | sache | saura} = Ho un amico che sa cantare.
+? «l'eccezione» → {l'exception | l'acception | l'exclusion}
+> Scrivi «ideale» → idéal = ideale
+~ C'est la première fois que je me sens aussi libre. = È la prima volta che mi sento così libero.
+@ Je voudrais un travail qui me laisse du temps libre. → Che cosa cerca? {un lavoro che lasci tempo libero | più soldi | una promozione} = Vorrei un lavoro che mi lasci tempo libero.
+% C'est une qualité exceptionnelle. = È una qualità eccezionale.
+? Y a-t-il quelqu'un qui ___ la réponse ? {connaisse | connaît | connaîtra} = C'è qualcuno che conosce la risposta?
+
+### Traduci
+Je cherche un appartement qui ne soit pas trop cher. = Cerco un appartamento non troppo caro.
+C'est la seule solution que je voie. = È l'unica soluzione che vedo.
+Il n'y a rien qui puisse l'arrêter. = Niente può fermarlo.
+C'est le plus grand problème que nous ayons eu. | C'est le plus grand problème qu'on ait eu. = È il più grande problema che abbiamo avuto.
+J'ai une amie qui parle cinq langues. = Ho un'amica che parla cinque lingue.
+Elle veut un chien qui soit calme. = Vuole un cane tranquillo.
+
+### Vivo
+- Parlato (25 min): l'annuncio perfetto: «Cherche colocataire qui…»
+- Scrittura (5 min): cinque superlativi con il congiuntivo.
+
+## Giorno 301 | Ripasso della settimana
+obiettivo: Leggere un annuncio-racconto pieno di condizioni.
+
+### Lettura | Colocataire recherché | Cercasi coinquilino
+Nous cherchons une personne qui sache cuisiner, ou du moins qui accepte de faire la vaisselle. = Cerchiamo qualcuno che sappia cucinare, o almeno che accetti di lavare i piatti.
+La chambre est libre dès que vous le souhaitez. = La stanza è libera non appena vuole.
+Vous pourrez inviter des amis, à condition que ce ne soit pas tous les soirs. = Potrà invitare amici, a patto che non sia ogni sera.
+Le loyer est de quatre cents euros, sous réserve d'une augmentation des charges. = L'affitto è di quattrocento euro, salvo aumento delle spese.
+Au cas où vous auriez des questions, appelez avant vingt heures. = Nel caso avesse domande, chiami prima delle venti.
+Quoi qu'il arrive, nous détestons les retards de paiement. = Qualunque cosa succeda, detestiamo i ritardi nei pagamenti.
+Plus vous serez aimable, mieux on s'entendra. = Più sarà gentile, meglio andremo d'accordo.
+Et pourvu que vous aimiez les chats : le nôtre est très jaloux. = E speriamo che le piacciano i gatti: il nostro è gelosissimo.
+
+### Domande
+? Che cosa cercano? {un coinquilino | un cuoco professionista | un gatto}
+? A che condizione si possono invitare amici? {non ogni sera | solo di domenica | mai}
+? Quanto è l'affitto? {400 euro | 4000 euro | 40 euro}
+? Che cosa c'è in casa? {un gatto geloso | un cane | un pappagallo}
+
+### Traduci
+Ils cherchent quelqu'un qui sache cuisiner. = Cercano qualcuno che sappia cucinare.
+La chambre est libre. = La stanza è libera.
+Il ne faut pas faire de bruit la nuit. = Non si deve far rumore di notte.
+Si vous avez des questions, appelez. = Se ha domande, chiami.
+Le chat n'aime pas les inconnus. = Il gatto non ama gli sconosciuti.
+
+### Vivo
+- Scrittura (25 min): il tuo annuncio per un coinquilino.
+- Scena (5 min): rispondi al telefono a un candidato.
