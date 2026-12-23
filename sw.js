@@ -3,7 +3,7 @@
 // risponde in fretta, la copia in cache. Le immagini: prima la cache.
 // Il dominio andrisis2.github.io è condiviso con altre app: si toccano SOLO le
 // cache che iniziano con «francese-».
-const CACHE = "francese-v4";
+const CACHE = "francese-v5";
 const FILE = ["./", "./index.html", "./app.css", "./base.js", "./sessioni.js", "./spiega.js", "./pratica.js", "./teoria.js",
   "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icon.png", "./splash.jpg", "./chloe.jpg"];
 
