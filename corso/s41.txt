@@ -1,0 +1,443 @@
+# Settimana 41 | Stile
+
+## Giorno 281 | Il passivo e le sue alternative
+obiettivo: Scegliere tra passivo, «on», «se» e nominalizzazione.
+breve: Le musée a été rénové = On a rénové le musée = La rénovation du musée.
+
+### Lezione
+#### Une même idée, quatre tournures
+| Tournure | Exemple | Effet |
+| **passif** | **Le pont a été construit en 1900.** | mette in primo piano l'oggetto |
+| **on** | **On a construit le pont en 1900.** | agente generico, orale |
+| **se** | **Ça se mange froid.** | regola o abitudine |
+| **nom** | **La construction du pont…** | stile scritto, denso |
+
+---
+#### Le « se » passif
+- **Ce vin se boit frais.** (si beve)
+- **Ces livres se vendent bien.** (si vendono)
+- **Ça ne se fait pas.** (non si fa)
+
+> Con **faire / laisser** + infinito, un altro modo: **Il s'est laissé convaincre.** (si è lasciato convincere)
+
+### Parole
+la tournure = la costruzione, il giro di frase [f] /la turnür/
+se vendre = vendersi [v] /së vãdr/
+se boire = bersi [v] /së buàr/
+se manger = mangiarsi [v] /së mãjé/
+ça ne se fait pas = non si fa [espr] /sa në së fè pa/
+se laisser convaincre = lasciarsi convincere [espr] /së lesé kõvẽkr/
+l'agent = l'agente [m] /lajã/
+dense = denso [agg] /dãs/
+mettre en avant = mettere in primo piano [espr] /mètr ãn avã/
+la rénovation = la ristrutturazione [f] /la renovasiõ/
+l'inauguration = l'inaugurazione [f] /linoguràsiõ/
+l'ancienneté = l'anzianità [f] /lãsiènëté/
+sous-entendre = sottintendere [espr] /suzãtãdr/
+
+### Frasi
+Ce fromage se mange avec du pain. = Questo formaggio si mangia col pane.
+Ces baskets se vendent très bien. = Queste scarpe da ginnastica vanno a ruba.
+Ça ne se fait pas de parler la bouche pleine. = Non si parla a bocca piena.
+Il s'est laissé convaincre par son ami. = Si è lasciato convincere dall'amico.
+La rénovation de la gare a pris deux ans. = La ristrutturazione della stazione ha richiesto due anni.
+Cette tournure met l'objet en avant. = Questa costruzione mette in risalto l'oggetto.
+Cette phrase est très dense. = Questa frase è molto densa.
+
+### Esercizi
+? Ça ne ___ pas. {se fait | se fais | fait se} = Non si fa.
+? Les billets ___ sur internet. {se vendent | vendent se | se vend} = I biglietti si vendono in rete.
+? «La construction du musée» è… {una nominalizzazione | un passivo | un futuro}
+? Il s'est ___ convaincre. {laissé | laissée | laisser} = Si è lasciato convincere.
+? Ce vin ___ frais. {se boit | boit | se boive} = Questo vino si beve fresco.
+> (passivo) On a rénové la gare → la gare a été rénovée
+> (se) On lit ce livre facilement → ce livre se lit facilement
+~ Le palais a été inauguré l'an dernier. = Il palazzo è stato inaugurato l'anno scorso.
+@ Ici, on ne fume pas. → Che cosa dice? {qui non si fuma | qui si fuma | si vende tabacco} = Qui non si fuma.
+% Ça se comprend. = Si capisce.
+? «sottintendere» → {sous-entendre | sous-estimer | sous-titrer}
+
+### Traduci
+Ce mot s'écrit avec deux l. = Questa parola si scrive con due elle.
+Le français se parle sur plusieurs continents. = Il francese si parla su più continenti.
+La maison a été vendue hier. = La casa è stata venduta ieri.
+On m'a proposé un travail. = Mi hanno proposto un lavoro.
+La fermeture du pont est prévue lundi. = La chiusura del ponte è prevista lunedì.
+Il ne s'est pas laissé convaincre. = Non si è lasciato convincere.
+
+### Vivo
+- Trasformazione (25 min): dieci frasi nei quattro modi.
+- Lettura (5 min): individua le tournures in un articolo.
+
+## Giorno 282 | L'infinito passato
+obiettivo: Dire «dopo aver fatto».
+breve: Après avoir mangé, je suis sorti. Après être arrivée, elle a appelé.
+
+### Lezione
+#### Formation
+**avoir / être** all'infinito **+ participio passato** :
+
+| | |
+| **avoir fini** | aver finito |
+| **être parti(e)** | essere partito/a |
+| **s'être levé(e)** | essersi alzato/a |
+
+---
+#### Emplois
+1. **Après + infinitif passé** : **Après avoir dîné, on a joué aux cartes.**
+2. **Après des verbes** : **Je regrette d'avoir menti. Merci d'être venu.**
+3. **Condition** : il soggetto dei due verbi deve essere **lo stesso**.
+
+> **Avant de + infinito presente** (avant de partir), **après + infinito passato** (après être parti).
+
+### Parole
+après avoir = dopo aver [espr] /aprè avuàr/
+après être = dopo essere [espr] /aprè ètr/
+merci d'être venu = grazie di essere venuto [espr] /mersì dètr vënü/
+s'excuser de = scusarsi di [espr] /sekskuzé dë/
+se reprocher de = rimproverarsi di [espr] /së rëproshé dë/
+nier avoir = negare di aver [espr] /nié avuàr/
+se vanter de = vantarsi di [espr] /së vãté dë/
+se vanter = vantarsi [v] /së vãté/
+être accusé de = essere accusato di [espr] /ètr akuzé dë/
+s'en vouloir = avercela con se stessi [espr] /sã vuluàr/
+remercier de = ringraziare di [espr] /rëmersié dë/
+au préalable = preliminarmente [espr] /o prealàbl/
+préalable = preliminare [agg] /prealàbl/
+
+### Frasi
+Après avoir fini, nous sommes partis. | Après avoir fini, on est partis. = Dopo aver finito ce ne siamo andati.
+Après être rentrée, elle a pris une douche. = Dopo essere rientrata ha fatto la doccia.
+Merci d'être venu si vite. = Grazie di essere venuto così in fretta.
+Je regrette d'avoir dit ça. = Mi pento di aver detto quello.
+Il se vante d'avoir rencontré un acteur. = Si vanta di aver incontrato un attore.
+Il nie avoir pris l'argent. = Nega di aver preso i soldi.
+Je m'en veux d'avoir oublié. = Ce l'ho con me per aver dimenticato.
+
+### Esercizi
+? Après ___ mangé, on a fait la sieste. {avoir | être | ayant} = Dopo aver mangiato abbiamo fatto la siesta.
+? Après ___ sortie, elle a appelé. {être | avoir | étant} = Dopo essere uscita ha chiamato.
+? Merci de ___ aidé. {m'avoir | m'être | avoir me} = Grazie di avermi aiutato.
+? Il s'en ___ d'avoir crié. {veut | veux | voit} = Ce l'ha con se stesso.
+? «sostenere / pretendere» → {prétendre | prétexter | prétentieux}
+> (infinito passato) lire → avoir lu
+> (infinito passato) venir → être venu
+~ Avant de partir, ferme la porte. = Prima di partire chiudi la porta.
+@ Il est parti après avoir payé. → Che cosa ha fatto prima? {ha pagato | è partito senza pagare | ha mangiato} = Se n'è andato dopo aver pagato.
+% Merci de m'avoir écouté. = Grazie di avermi ascoltato.
+? Elle s'est excusée d'___ en retard. {être | avoir | été} = Si è scusata di essere in ritardo.
+
+### Traduci
+Après avoir lu le livre, j'ai vu le film. = Dopo aver letto il libro ho visto il film.
+Je suis content d'avoir pris cette décision. = Sono contento di aver preso questa decisione.
+Après être arrivés, nous avons dîné. | Après être arrivés, on a dîné. = Dopo essere arrivati abbiamo cenato.
+Il ne se souvient pas d'avoir dit ça. = Non ricorda di aver detto questo.
+Merci d'avoir appelé. = Grazie di aver chiamato.
+Elle est partie sans avoir mangé. = È partita senza aver mangiato.
+
+### Vivo
+- Parlato (25 min): la tua routine di ieri con «après avoir / après être».
+- Biglietto (5 min): ringraziamento con «merci d'avoir».
+
+## Giorno 283 | La nominalizzazione avanzata
+obiettivo: Scrivere con lo stile nominale dello scritto.
+breve: le maintien, l'essor, la baisse, le recul, la mise en place.
+
+### Lezione
+#### Les noms du changement
+| Verbe | Nom |
+| **maintenir** | **le maintien** |
+| **s'effondrer** | **l'effondrement** |
+| **s'accroître** | **l'accroissement** |
+| **mettre en place** | **la mise en place** |
+| **prendre en compte** | **la prise en compte** |
+| **progresser** | **le progrès, la progression** |
+
+---
+#### Dans un titre ou un rapport
+**La mise en place de la mesure a entraîné un recul du chômage.**
+
+> Le **nom + de** collega le idee in modo compatto : **la baisse du prix de l'énergie**.
+
+### Parole
+recruter = assumere, reclutare [v] /rëkrüté/
+observer = osservare [v] /obsèrvé/
+toucher = toccare, colpire [v] /tushé/
+le maintien = il mantenimento [m] /lë mẽtiẽ/
+maintenir = mantenere [v] /mẽtënìr/
+l'essor = lo slancio, il boom [m] /lesòr/
+l'effondrement = il crollo [m] /lefõdrëmã/
+s'effondrer = crollare [v] /sefõdré/
+la mise en place = l'attuazione [f] /la miz ã plas/
+la prise en compte = la presa in considerazione [f] /la priz ã kõt/
+l'accroissement = la crescita [m] /lakruasmã/
+le recul = l'arretramento [m] /lë rëkül/
+le rapport annuel = il rapporto annuale [m] /lë rapòr anüèl/
+le secteur = il settore [m] /lë sëktör/
+
+### Frasi
+La mise en place de la réforme a été lente. = L'attuazione della riforma è stata lenta.
+On observe un essor du commerce en ligne. = Si osserva un boom del commercio in rete.
+L'effondrement du marché a surpris tout le monde. = Il crollo del mercato ha sorpreso tutti.
+Le maintien de l'emploi est la priorité. = Il mantenimento del lavoro è la priorità.
+Cette décision entraîne une hausse des prix. = La decisione comporta un aumento dei prezzi.
+La prise en compte du climat est nécessaire. = È necessario tener conto del clima.
+Le secteur du tourisme se porte bien. = Il settore del turismo va bene.
+
+### Esercizi
+? Nome di «maintenir» → {le maintien | la maintenance seule | le maintenement}
+? Nome di «s'effondrer» → {l'effondrement | l'effondation | l'effondreur}
+? «la mise en place» viene da… {mettre en place | mettre en scène | mettre en doute}
+? Cette réforme ___ une baisse des impôts. {entraîne | entraine à | entraînant de} = La riforma comporta un calo delle tasse.
+? «il boom» → {l'essor | l'essai | l'essence}
+> (nome) prendre en compte → la prise en compte
+> (nome) progresser → le progrès
+~ La baisse du chômage est une bonne nouvelle. = Il calo della disoccupazione è una buona notizia.
+@ On note un net recul des ventes cette année. → Che cosa succede? {le vendite calano | le vendite salgono | si vende come prima} = Quest'anno si nota un netto calo delle vendite.
+% C'est un secteur en pleine croissance. = È un settore in forte crescita.
+? L'___ des prix inquiète. {accroissement | accroissage | accroît} = L'aumento dei prezzi preoccupa.
+
+### Traduci
+La hausse des prix touche tout le monde. = L'aumento dei prezzi colpisce tutti.
+On a observé une baisse des ventes. = Si è osservato un calo delle vendite.
+La fermeture du magasin entraîne des licenciements. = La chiusura del negozio comporta licenziamenti.
+Le gouvernement veut maintenir les aides. | Le gouvernement veut garder les aides. = Il governo vuole mantenere i sussidi.
+Le secteur de la santé recrute. | Le secteur de la santé embauche. = Il settore della sanità assume.
+C'est un progrès important pour tous. = È un progresso importante per tutti.
+
+### Vivo
+- Titoli (20 min): riscrivi dieci frasi verbali in titoli nominali.
+- Sintesi (10 min): riassumi un rapporto in tre frasi nominali.
+
+## Giorno 284 | Evitare le ripetizioni
+obiettivo: Usare pronomi, sinonimi e perifrasi.
+breve: ce dernier, celui-ci, la première… la seconde, cet écrivain (= Hugo).
+
+### Lezione
+#### Les moyens
+| Moyen | Exemple |
+| **pronom** | **Marie est partie. Elle…** |
+| **ce dernier** | **Il a vu Paul et Luc ; ce dernier…** |
+| **le premier / le second** | **le train et l'avion : le premier pollue moins** |
+| **synonyme** | **Paris… la capitale… la Ville Lumière** |
+| **reprise** | **Le réchauffement… ce phénomène** |
+
+---
+#### Exemple
+**Le maire a parlé. L'élu a promis des travaux. Ces derniers devraient commencer en mai.**
+
+> Il francese scritto non ama la ripetizione : i sinonimi sono un segno di stile.
+
+### Parole
+concerner = riguardare [v] /kõsèrné/
+proche = vicino [agg] /prosh/
+ce dernier = quest'ultimo [espr] /së dèrnié/
+ces derniers = questi ultimi [espr] /se dèrnié/
+le premier = il primo [pron] /lë prëmié/
+le second = il secondo [pron] /lë sëkõ/
+le phénomène = il fenomeno [m] /lë fenomèn/
+la Ville Lumière = Parigi (la Città delle Luci) [f] /la vil lümièr/
+la reprise = la ripresa (di un termine) [f] /la rëprìz/
+le synonyme = il sinonimo [m] /lë sinonìm/
+la périphrase = la perifrasi [f] /la perifràz/
+l'élu = l'eletto [m] /lelü/
+remplacer par = sostituire con [espr] /rãplasé par/
+en question = in questione [espr] /ã kèstiõ/
+susmentionné = summenzionato [agg; femminile susmentionnée] /süsmãsioné/
+le style soigné = lo stile curato [m] /lë stil suanhé/
+
+### Frasi
+J'ai vu Paul et Luc ; ce dernier partait. = Ho visto Paul e Luc; quest'ultimo partiva.
+Le train et l'avion : le premier pollue moins. = Treno e aereo: il primo inquina meno.
+Ce phénomène touche toute l'Europe. = Il fenomeno colpisce tutta l'Europa.
+La Ville Lumière attire des millions de visiteurs. = La Città delle Luci attira milioni di visitatori.
+Remplacez ce mot par un synonyme. = Sostituite la parola con un sinonimo.
+L'élu en question a refusé de répondre. = L'eletto in questione ha rifiutato di rispondere.
+Son style est très soigné. = Ha uno stile molto curato.
+
+### Esercizi
+? «quest'ultimo» → {ce dernier | ce premier | ce suivant}
+? «La Ville Lumière» è… {Parigi | Lione | Marsiglia}
+? «il fenomeno» → {le phénomène | le fantôme | le phonème seul}
+? Remplacez « Paris » ___ « la capitale ». {par | de | pour de} = Sostituite Parigi con la capitale.
+? Le train et le bus : ___ est plus rapide. {le premier | le premier de il | première le} = Il primo è più veloce.
+> Scrivi «il sinonimo» → le synonyme = il sinonimo
+~ Le maire a parlé, et ce dernier a promis des travaux. = Il sindaco ha parlato e questi ha promesso lavori.
+@ Zola et Hugo sont deux écrivains ; le second a vécu plus longtemps. → Chi è «il secondo»? {Hugo | Zola | entrambi} = Zola e Hugo sono due scrittori; il secondo visse più a lungo.
+% C'est la question en cause. | C'est le sujet en question. = È l'argomento in questione.
+? La reprise « ce phénomène » évite la ___. {répétition | réparation | réputation} = Evita la ripetizione.
+
+### Traduci
+Ces derniers sont arrivés en retard. = Questi ultimi sono arrivati in ritardo.
+Je préfère la mer à la montagne : la première est plus proche. = Preferisco il mare alla montagna: il primo è più vicino.
+Ce problème concerne beaucoup de gens. = Questo problema riguarda molta gente.
+Il faut éviter de répéter le même mot. = Bisogna evitare di ripetere la stessa parola.
+Le chercheur a expliqué sa découverte. = Il ricercatore ha spiegato la sua scoperta.
+L'écrivain dont on parle est mort jeune. = Lo scrittore di cui si parla morì giovane.
+
+### Vivo
+- Riscrittura (25 min): un paragrafo con molte ripetizioni, da rendere elegante.
+- Parlato (5 min): parla di Parigi senza mai dire «Paris».
+
+## Giorno 285 | Il ne espletivo
+obiettivo: Riconoscere il «ne» che non nega.
+breve: avant qu'il ne parte, de peur qu'il ne tombe, plus que je ne pensais.
+
+### Lezione
+#### Un « ne » sans négation
+Nello scritto formale compare un **ne** che **non nega** nulla :
+
+| Dopo | Esempio |
+| **avant que** | **Partons avant qu'il ne soit trop tard.** |
+| **à moins que** | **…à moins qu'il ne pleuve.** |
+| **de peur que / de crainte que** | **…de peur qu'il ne tombe.** |
+| **craindre que** | **Je crains qu'il ne soit fâché.** |
+| **plus / moins que** | **C'est plus cher que je ne pensais.** |
+
+---
+#### Attention
+- È **facoltativo** e **solo nello scritto / nel parlato curato**.
+- Traducilo **senza** negazione: «prima che sia troppo tardi».
+
+> La negazione vera richiede **ne… pas** : **Je crains qu'il ne soit pas venu** = temo che non sia venuto.
+
+### Parole
+de peur que = per paura che [cong] /dë pör kë/
+de crainte que = per timore che [cong] /dë krẽt kë/
+craindre = temere [v] /krẽdr/
+la crainte = il timore [f] /la krẽt/
+à moins que = a meno che [cong] /a muẽ kë/
+plus qu'on ne croit = più di quanto si creda [espr] /plü kõ në kruà/
+moins qu'il ne paraît = meno di quanto sembri [espr] /muẽ kil në parè/
+facultatif = facoltativo [agg; femminile facultative] /fakültatìf/
+soigné = curato [agg; femminile soignée] /suanhé/
+trop tard = troppo tardi [espr] /tro tar/
+l'angoisse = l'angoscia [f] /lãguàs/
+effrayé = spaventato [agg; femminile effrayée] /efreié/
+
+### Frasi
+Partons avant qu'il ne pleuve. = Andiamo prima che piova.
+Je crains qu'il ne soit trop tard. = Temo che sia troppo tardi.
+Il chuchote de peur qu'on ne l'entende. = Sussurra per paura che lo sentano.
+C'est plus difficile que je ne croyais. = È più difficile di quanto credessi.
+À moins qu'il ne change d'avis, on part demain. = A meno che non cambi idea, partiamo domani.
+La situation est moins grave qu'il n'y paraît. = La situazione è meno grave di quanto sembri.
+Ce « ne » est facultatif. = Questo «ne» è facoltativo.
+
+### Esercizi
+? Partons avant qu'il ne ___ trop tard. {soit | est | sera} = Andiamo prima che sia troppo tardi.
+? «prima che piova» → {avant qu'il ne pleuve | avant qu'il ne pleuvra | avant qu'il pleuvait}
+? Il «ne» espletivo… {non nega | nega sempre | è un errore}
+? Je crains qu'il ne ___ fâché. {soit | est | serait} = Temo che sia arrabbiato.
+? «a meno che» → {à moins que | à moindre que | au moins que}
+> Scrivi «temere» → craindre = temere
+~ C'est plus cher que je ne pensais. = È più caro di quanto pensassi.
+@ Je viendrai, à moins que la voiture ne tombe en panne. → Condizione? {se l'auto non si guasta | se l'auto si guasta | se piove} = Verrò, a meno che l'auto non si guasti.
+% J'ai peur qu'il ne soit malade. = Temo che sia malato.
+? La négation réelle est « ne… ___ ». {pas | que de | plus que} = La vera negazione è «ne… pas».
+
+### Traduci
+Rentre avant qu'il fasse nuit. | Rentrez avant qu'il ne fasse nuit. = Rientra prima che faccia buio.
+J'ai peur qu'elle parte sans moi. = Temo che parta senza di me.
+C'est plus beau que je ne pensais. = È più bello di quanto pensassi.
+Il est sorti de peur de s'ennuyer. = È uscito per paura di annoiarsi.
+Je viendrai à moins qu'il ne pleuve. = Verrò a meno che non piova.
+Il n'est pas venu. = Non è venuto.
+
+### Vivo
+- Lettura (20 min): in un testo formale, cerca il «ne» espletivo.
+- Scrittura (10 min): cinque frasi con avant que, de peur que, à moins que.
+
+## Giorno 286 | L'inversione
+obiettivo: Usare l'inversione nello scritto e nelle domande formali.
+breve: Peut-être viendra-t-il. Aussi a-t-il décidé de partir. Sans doute est-ce vrai.
+
+### Lezione
+#### Inversion après certains adverbes
+Quando **peut-être, sans doute, aussi** (= perciò), **à peine** aprono la frase, il verbo precede il soggetto :
+
+- **Peut-être viendra-t-il.** (= Il viendra peut-être.)
+- **Aussi a-t-il refusé.** (perciò ha rifiutato)
+- **À peine était-il parti que le téléphone sonna.**
+
+---
+#### Dans le récit
+Dopo il discorso diretto : **« Partons », dit-il. « Jamais ! » répondit-elle.**
+
+> Il **-t-** si aggiunge tra due vocali : **viendra-t-il, a-t-elle**.
+
+### Parole
+la pétition = la petizione [f] /la petisiõ/
+dit-il = disse lui [espr] /di til/
+répondit-elle = rispose lei [espr] /repõdì tel/
+peut-être viendra-t-il = forse verrà [espr] /pötètr viãdrà til/
+aussi (incipit) = perciò [cong] /osì/
+à peine ... que = appena ... che [espr] /a pèn kë/
+demander avec politesse = domandare con cortesia [espr] /dëmãdé avèk politès/
+l'inversion = l'inversione [f] /lẽversiõ/
+le sujet grammatical = il soggetto [m] /lë süjè gramatikàl/
+jadis = un tempo (letterario) [avv] /jadìs/
+s'exclamer = esclamare [v] /seksklamé/
+
+### Frasi
+Peut-être viendra-t-il demain. = Forse verrà domani.
+« Partons », dit-il. = «Andiamo», disse lui.
+À peine était-il arrivé qu'il repartait. = Era appena arrivato che già ripartiva.
+Aussi a-t-elle décidé de rester. = Perciò ha deciso di restare.
+Avez-vous bien dormi ? = Ha dormito bene?
+Autrefois, on écrivait des lettres. = Un tempo si scrivevano lettere.
+Le téléphone a sonné à minuit. = Il telefono è squillato a mezzanotte.
+
+### Esercizi
+? Peut-être ___-il demain. {viendra-t | viendra | viendra à t} = Forse verrà domani.
+? A-___-elle compris ? {t | d | s} = Ha capito lei?
+? « Non », répondit-___. {elle | la | lui-même de} = «No», rispose lei.
+? «un tempo» → {autrefois | autre fois-ci | une fois}
+? À peine était-il parti ___ il a plu. {qu' | quand à | si tôt} = Era appena partito che piovve.
+> (inversione) Tu as vu ? → as-tu vu
+> (inversione) Elle est là ? → est-elle là
+~ Sans doute est-ce la meilleure solution. = Probabilmente è la soluzione migliore.
+@ « Quelle surprise ! » s'exclama-t-il. → Che cosa fa? {esclama sorpreso | chiede l'ora | se ne va} = «Che sorpresa!» esclamò.
+% Où allez-vous ? = Dove va?
+? Aussi ___-il refusé l'offre. {a-t | a | est} = Perciò ha rifiutato.
+
+### Traduci
+Voulez-vous du café ? = Vuole del caffè?
+Avez-vous des enfants ? = Ha figli?
+Autrefois, il n'y avait pas de téléphone portable. = Un tempo non c'erano i cellulari.
+Il venait à peine de s'asseoir. | Il s'était à peine assis. = Si era appena seduto.
+Peut-être qu'elle a raison. = Forse ha ragione.
+Le réveil n'a pas sonné. = La sveglia non è suonata.
+
+### Vivo
+- Lettura (25 min): un racconto breve: segna le inversioni.
+- Scrittura (5 min): un dialogo narrativo con «dit-il, répondit-elle».
+
+## Giorno 287 | Ripasso della settimana
+obiettivo: Leggere una pagina in stile curato.
+
+### Lettura | La fermeture du vieux cinéma | La chiusura del vecchio cinema
+Après avoir résisté pendant cinquante ans, le vieux cinéma du centre fermera ses portes en juin. = Dopo aver resistito cinquant'anni, il vecchio cinema del centro chiuderà a giugno.
+Ce dernier avait été rénové à deux reprises, mais sa fréquentation n'a cessé de baisser. = Era stato ristrutturato due volte, ma la frequenza non ha smesso di calare.
+L'annonce a entraîné une vive émotion dans le quartier. = L'annuncio ha suscitato una forte emozione nel quartiere.
+De peur qu'il ne soit transformé en parking, des habitants ont lancé une pétition. = Per timore che diventi un parcheggio, alcuni abitanti hanno lanciato una petizione.
+Aussi la mairie envisage-t-elle d'en faire un lieu culturel. = Perciò il comune sta pensando di farne un luogo culturale.
+Sans doute est-ce la meilleure solution, à moins que les finances ne s'y opposent. = Probabilmente è la soluzione migliore, a meno che le finanze non lo impediscano.
+« On y est allés toute notre vie », s'exclame une spectatrice, « on ne le laissera pas disparaître. » = «Ci siamo andati tutta la vita», esclama una spettatrice, «non lo lasceremo sparire.»
+
+### Domande
+? Da quanto tempo funzionava il cinema? {cinquant'anni | dieci anni | cento anni}
+? Che cosa temono gli abitanti? {che diventi un parcheggio | che costi troppo | che resti aperto}
+? Che cosa sta pensando il comune? {di farne un luogo culturale | di venderlo | di demolirlo}
+? Chi protesta nel brano? {una spettatrice | il sindaco | il proprietario}
+
+### Traduci
+Le cinéma va fermer après cinquante ans. = Il cinema chiude dopo cinquant'anni.
+Il avait été rénové deux fois. = Era stato ristrutturato due volte.
+Les habitants ont signé une pétition. = Gli abitanti hanno firmato una petizione.
+La mairie réfléchit à une solution. = Il comune riflette su una soluzione.
+J'espère qu'il ne fermera pas. = Spero che non chiuda.
+
+### Vivo
+- Scrittura (25 min): la petizione, con un titolo nominale e una richiesta.
+- Parlato (5 min): leggila con enfasi.
