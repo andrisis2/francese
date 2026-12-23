@@ -1,0 +1,447 @@
+# Settimana 52 | Bilancio
+
+## Giorno 358 | I tempi verbali: quadro completo
+obiettivo: Vedere tutti i tempi in una sola mappa.
+breve: présent, passés, futurs, conditionnel, subjonctif, impératif.
+
+### Lezione
+#### L'indicatif
+| Temps | Exemple (parler) | Usage |
+| **présent** | je parle | ora, abitudine |
+| **passé composé** | j'ai parlé | azione conclusa |
+| **imparfait** | je parlais | sfondo, abitudine passata |
+| **plus-que-parfait** | j'avais parlé | prima di un altro passato |
+| **passé simple** | je parlai | racconto scritto |
+| **futur simple** | je parlerai | futuro |
+| **futur antérieur** | j'aurai parlé | prima di un altro futuro |
+
+---
+#### Les autres modes
+| Mode | Exemple | Usage |
+| **conditionnel présent** | je parlerais | ipotesi, cortesia |
+| **conditionnel passé** | j'aurais parlé | rimpianto, ipotesi passata |
+| **subjonctif présent** | que je parle | dubbio, volontà, emozione |
+| **subjonctif passé** | que j'aie parlé | azione compiuta |
+| **impératif** | parle ! | ordine, invito |
+
+> Il **futur proche** (**je vais parler**) e il **passé récent** (**je viens de parler**) completano il quadro.
+
+### Parole
+le passé composé = il passato prossimo [m] /lë pasé kõpozé/
+l'imparfait = l'imperfetto [m] /lẽparfè/
+le plus-que-parfait = il trapassato prossimo [m] /lë plü kë parfè/
+le futur simple = il futuro semplice [m] /lë fütür sẽpl/
+le futur antérieur = il futuro anteriore [m] /lë fütür ãteriör/
+le conditionnel = il condizionale [m] /lë kõdisionèl/
+l'impératif = l'imperativo [m] /lẽperatìf/
+le futur proche = il futuro prossimo [m] /lë fütür prosh/
+le passé récent = il passato recente [m] /lë pasé resã/
+le radical = la radice del verbo [m] /lë radikàl/
+irrégulier = irregolare [agg; femminile irrégulière] /iregülié/
+le temps composé = il tempo composto [m] /lë tã kõpozé/
+
+### Frasi
+Quand j'étais petit, je jouais dehors. = Da piccolo giocavo fuori.
+Hier, j'ai terminé mon travail. = Ieri ho finito il lavoro.
+Quand il est arrivé, elle avait déjà mangé. = Quando è arrivato, lei aveva già mangiato.
+Si j'avais su, je serais venu. = Se avessi saputo, sarei venuto.
+Il faut que nous partions. | Il faut qu'on parte. = Dobbiamo partire.
+Dès que tu auras fini, viens me voir. = Appena hai finito, vieni da me.
+Je viens de comprendre. = Ho appena capito.
+
+### Esercizi
+? Quand j'étais petit, je ___ souvent ici. {venais | suis venu | viendrai} = Da piccolo venivo spesso qui.
+? Il ___ parti avant que j'arrive. {était | a | serait} = Era partito prima che arrivassi.
+? Si j'avais de l'argent, je ___. {voyagerais | voyagerai | voyageais} = Se avessi soldi viaggerei.
+? Si tu viens, nous ___. {sortirons | sortirions | sortions} = Se vieni usciamo.
+? Il faut que tu ___ patient. {sois | es | seras} = Devi essere paziente.
+? Demain, à midi, j'___ fini. {aurai | avais | aurais} = Domani a mezzogiorno avrò finito.
+? ___ sages ! {Soyez | Êtes | Serez} = Fate i bravi!
+> (imperfetto) noi finiamo → nous finissions
+> (futuro) io andrò → j'irai
+~ Si j'avais pu, je l'aurais fait. = Se avessi potuto l'avrei fatto.
+@ Elle aura terminé avant six heures. → Quando finirà? {prima delle sei | dopo le sei | ha già finito} = Avrà finito prima delle sei.
+% Ils étaient partis quand nous sommes arrivés. = Erano partiti quando siamo arrivati.
+
+### Traduci
+Je viens d'arriver à la maison. = Sono appena arrivato a casa.
+Il allait souvent au cinéma avec son père. = Andava spesso al cinema con il padre.
+Nous verrons ce qui se passera. | On verra ce qui se passera. = Vedremo che cosa succederà.
+J'aurais voulu être avec vous. = Avrei voluto essere con voi.
+Il est important que vous compreniez. = È importante che capiate.
+Quand j'aurai de l'argent, j'achèterai une maison. = Quando avrò i soldi comprerò una casa.
+
+### Vivo
+- Mappa (25 min): la stessa frase in tutti i tempi, a voce.
+- Palestra (5 min): la coniugazione dei verbi irregolari.
+
+## Giorno 359 | I pronomi: quadro completo
+obiettivo: Scegliere il pronome giusto e metterlo al posto giusto.
+breve: me te le la lui leur y en ; qui que dont où lequel.
+
+### Lezione
+#### Les pronoms compléments
+| Objet direct | Objet indirect | Lieu / de |
+| **me, te, le, la, nous, vous, les** | **me, te, lui, nous, vous, leur** | **y, en** |
+
+**L'ordre** : **me/te/se/nous/vous → le/la/les → lui/leur → y → en** + verbe.
+
+#### Impératif affirmatif
+**Donne-le-moi. · Parle-lui. · Vas-y. · Prends-en.**
+
+---
+#### Les relatifs
+| Relatif | Fonction |
+| **qui** | sujet |
+| **que** | objet direct |
+| **dont** | complément avec de |
+| **où** | lieu, temps |
+| **lequel / auquel / duquel** | après une préposition |
+
+> **Ce qui, ce que, ce dont** = ciò che, di cui.
+
+### Parole
+le pronom complément = il pronome complemento [m] /lë pronõ kõplemã/
+le pronom relatif = il pronome relativo [m] /lë pronõ rëlatìf/
+l'antécédent = l'antecedente [m] /lãtesedã/
+placer avant le verbe = mettere prima del verbo [espr] /plasé avã lë vèrb/
+l'ordre des pronoms = l'ordine dei pronomi [m] /lordr de pronõ/
+le pronom réfléchi = il pronome riflessivo [m] /lë pronõ refleshì/
+le pronom tonique = il pronome tonico [m] /lë pronõ tonìk/
+le pronom démonstratif = il pronome dimostrativo [m] /lë pronõ demõstratìf/
+le pronom possessif = il pronome possessivo [m] /lë pronõ posesìf/
+le pronom indéfini = il pronome indefinito [m] /lë pronõ ẽdefinì/
+à laquelle = alla quale [pron] /a lakèl/
+
+### Frasi
+Je le lui ai donné. = Gliel'ho dato.
+Il y en a encore trois. = Ce ne sono ancora tre.
+Donne-le-moi tout de suite. = Dammelo subito.
+C'est la raison pour laquelle je suis là. = È la ragione per cui sono qui.
+Ce dont j'ai besoin, c'est de temps. = Ciò di cui ho bisogno è tempo.
+La femme à qui tu parles est ma tante. = La donna con cui parli è mia zia.
+Le projet auquel je pense est simple. = Il progetto a cui penso è semplice.
+
+### Esercizi
+? Je ___ ai parlé. {lui | le | la} = Gli ho parlato.
+? Tu ___ veux ? Des pommes ! {en | y | les de} = Ne vuoi?
+? Nous ___ allons souvent. {y | en | lui} = Ci andiamo spesso.
+? Le livre ___ je parle. {dont | que | où} = Il libro di cui parlo.
+? La ville ___ je suis né. {où | que | qui} = La città dove sono nato.
+? Donne-___ ! {le-moi | moi-le | me-le} = Dammelo!
+? C'est le projet ___ je tiens. {auquel | duquel | lequel de} = Il progetto a cui tengo.
+> (pronome) J'écris à Marie → je lui écris
+> (pronome) Je mange des pommes → j'en mange
+~ Ne me le dites pas. = Non ditemelo.
+@ Je ne les ai jamais vus. → Di chi parla? {di persone o cose al plurale | di una donna | di un luogo} = Non li ho mai visti.
+% C'est ce que je voulais dire. = È quello che volevo dire.
+
+### Traduci
+Je te l'enverrai demain. = Te lo manderò domani.
+Il ne m'en a pas parlé. = Non me ne ha parlato.
+La personne avec qui je travaille est gentille. = La persona con cui lavoro è gentile.
+C'est une chose à laquelle je pense souvent. = È una cosa a cui penso spesso.
+Tout ce qui brille n'est pas or. = Non è tutto oro quel che luccica.
+Vas-y, ne les fais pas attendre. = Vai, non farli aspettare.
+
+### Vivo
+- Parlato (25 min): venti frasi con due pronomi insieme.
+- Ripasso (5 min): le schede di grammatica sui pronomi.
+
+## Giorno 360 | I connettivi: quadro completo
+obiettivo: Avere sotto mano tutti i legami logici.
+breve: cause, conséquence, but, opposition, concession, temps, condition.
+
+### Lezione
+#### Le grand tableau
+| Relation | Avec l'indicatif | Avec le subjonctif / l'infinitif |
+| **cause** | parce que, puisque, comme | **pour** + inf. passé |
+| **conséquence** | donc, si bien que, alors | **pour que** (résultat souhaité) |
+| **but** | — | **pour que, afin que** ; **pour, afin de** |
+| **opposition** | tandis que, alors que | **au lieu de** |
+| **concession** | même si, pourtant | **bien que, quoique** |
+| **temps** | quand, dès que, après que | **avant que, jusqu'à ce que** |
+| **condition** | si | **à condition que, à moins que** |
+
+---
+#### Attention
+**Malgré** + nom ; **grâce à** (effetto positivo) ; **à cause de** (negativo).
+
+> Mettili in una frase vera: il connettivo si ricorda nel contesto.
+
+### Parole
+le résultat souhaité = il risultato voluto [m] /lë rezültà sueté/
+marquer l'opposition = segnare il contrasto [espr] /marké lopozisiõ/
+exprimer le but = esprimere lo scopo [espr] /eksprimé lë büt/
+exprimer la cause = esprimere la causa [espr] /eksprimé la kóz/
+la relation logique = il rapporto logico [f] /la rëlasiõ lojìk/
+le but recherché = lo scopo [m] /lë büt rëshèrshé/
+l'opposition = l'opposizione [f] /lopozisiõ/
+la concession = la concessione [f] /la kõsesiõ/
+au lieu de = invece di [espr] /o liö dë/
+
+### Frasi
+Grâce à toi, j'ai réussi. = Grazie a te ci sono riuscito.
+À cause de la pluie, on reste ici. = Per la pioggia restiamo qui.
+Il parle fort pour qu'on l'entende. = Parla forte perché lo sentano.
+Au lieu de râler, aide-nous. = Invece di brontolare, aiutaci.
+Quoique fatiguée, elle continue. = Benché stanca, continua.
+Il dort alors que nous travaillons. = Dorme mentre noi lavoriamo.
+Même si c'est dur, j'essaie. = Anche se è dura, ci provo.
+
+### Esercizi
+? ___ toi, j'ai compris. {Grâce à | À cause de | Malgré} = Grazie a te ho capito.
+? Il est venu pour que nous ___. {soyons | sommes | serons} = È venuto perché fossimo…
+? Bien qu'il ___ tard, il est resté. {soit | est | sera} = Benché fosse tardi è rimasto.
+? ___ la neige, la route est fermée. {À cause de | Grâce à | Au lieu de} = Per la neve la strada è chiusa.
+? Elle chante ___ travailler. {au lieu de | à lieu de | au lieu que} = Canta invece di lavorare.
+? «mentre» (contrasto) → {alors que | pendant | lorsque de}
+? Malgré ___ pluie, nous sortons. {la | de la | à la} = Nonostante la pioggia usciamo.
+> (causa) Perché non ci sei → parce que tu n'es pas là
+~ Il travaille tandis que ses amis dorment. = Lavora mentre i suoi amici dormono.
+@ Je n'irai pas, même si on m'invite. → Che farà? {non ci andrà comunque | ci andrà se invitato | ci è già andato} = Non andrò, anche se mi invitano.
+% Il a réussi grâce à son travail. = Ci è riuscito grazie al suo lavoro.
+
+### Traduci
+Je reste ici parce que je suis fatigué. = Resto qui perché sono stanco.
+Il est sorti bien qu'il pleuve. = È uscito benché piova.
+Je l'explique pour que tu comprennes. = Lo spiego perché tu capisca.
+Elle a fini tandis que je commençais. = Ha finito mentre io cominciavo.
+Au lieu de parler, écoute. = Invece di parlare, ascolta.
+Malgré tout, je suis content. = Nonostante tutto, sono contento.
+
+### Vivo
+- Mappa (25 min): un testo di venti righe con dieci relazioni diverse.
+- Parlato (5 min): leggilo.
+
+## Giorno 361 | Il mio anno in francese
+obiettivo: Raccontare il proprio percorso in francese.
+breve: Au début… / Peu à peu… / Aujourd'hui… / Ce qui m'a le plus aidé…
+
+### Lezione
+#### Les moments du récit
+| Moment | Formules |
+| **le début** | **Il y a un an, je ne savais pas dire bonjour.** |
+| **les progrès** | **Peu à peu, j'ai commencé à comprendre.** |
+| **les difficultés** | **Le plus dur, c'était…** |
+| **le présent** | **Aujourd'hui, je suis capable de…** |
+| **la suite** | **Désormais, j'aimerais…** |
+
+---
+#### Une idée
+Riascolta una delle tue prime registrazioni e confrontala con oggi.
+
+### Parole
+ceux qui = quelli che [espr] /sö ki/
+peu à peu = a poco a poco [espr] /pö a pö/
+le plus dur = la parte più difficile [espr] /lë plü dür/
+être capable de = essere capace di [espr] /ètr kapàbl dë/
+le chemin parcouru = la strada fatta [m] /lë shëmẽ parkurü/
+la persévérance = la perseveranza [f] /la pèrseverãs/
+persévérer = perseverare [v] /pèrseveré/
+s'accrocher = tener duro, non mollare [v] /sakroshé/
+le déclic = la scintilla, lo scatto [m] /lë deklìk/
+au tout début = proprio all'inizio [espr] /o tu debü/
+
+### Frasi
+Au tout début, je ne comprenais rien. = All'inizio non capivo niente.
+À force d'écouter, j'ai eu un déclic. = A forza di ascoltare ho avuto lo scatto.
+Le plus dur, c'était la prononciation. = La parte più difficile era la pronuncia.
+Je m'en sors plutôt bien maintenant. = Ora me la cavo abbastanza bene.
+J'ai appris à m'accrocher. = Ho imparato a non mollare.
+Quel chemin parcouru ! = Quanta strada fatta!
+Je suis fier de ce que j'ai fait. = Sono fiero di quello che ho fatto.
+
+### Esercizi
+? «a forza di» → {à force de | à forcer de | en force de}
+? ___ à peu, j'ai compris. {Peu | Petit de | Point} = A poco a poco ho capito.
+? Il faut ___, même quand c'est dur. {persévérer | persévérant | persévérance} = Perseverare.
+? «cavarsela» → {s'en sortir | s'en aller | s'en servir}
+? Au tout ___, je ne savais rien. {début | debout | défaut} = All'inizio.
+? Je suis capable ___ lire un roman. {de | à | pour} = Sono in grado di leggere un romanzo.
+> Scrivi «il percorso» → le parcours = il percorso
+~ J'ai beaucoup appris cette année. = Ho imparato molto quest'anno.
+@ Il y a un an, je ne savais pas dire un mot de français. → Che cosa dice? {un anno fa non sapeva nulla | ora non parla | parla da sempre} = Un anno fa non sapevo una parola di francese.
+% C'est une belle aventure. = È una bella avventura.
+? Je suis fier ___ moi. {de | à | pour} = Sono fiero di me.
+
+### Traduci
+Il y a un an, je commençais. = Un anno fa cominciavo.
+Maintenant, je peux lire un journal. = Ora posso leggere un giornale.
+La grammaire m'a semblé difficile au début. = La grammatica all'inizio mi è sembrata difficile.
+Je n'ai jamais abandonné. = Non ho mai mollato.
+Merci à tous ceux qui m'ont aidé. = Grazie a tutti quelli che mi hanno aiutato.
+Je vais continuer à apprendre. = Continuerò a imparare.
+
+### Vivo
+- Racconto (30 min): il tuo anno in cinque minuti, registrato.
+
+## Giorno 362 | Come continuare
+obiettivo: Costruire un'abitudine dopo il corso.
+breve: Un peu chaque jour : lire, écouter, parler, écrire.
+
+### Lezione
+#### Des idées pour la suite
+| Activité | Exemple |
+| **lire** | un roman, un magazine |
+| **écouter** | radios comme **France Inter** ou **RFI** (avec « Journal en français facile ») |
+| **regarder** | films en VO, chaîne **TV5Monde** |
+| **parler** | un échange linguistique, un club |
+| **écrire** | un journal, des messages |
+
+---
+#### La régularité
+Vingt minutes par jour valent mieux que trois heures le dimanche.
+
+> Ripeti anche nell'app: le schede che scadono sono il tuo allenamento.
+
+### Parole
+la régularité = la regolarità [f] /la regülarité/
+l'échange linguistique = lo scambio linguistico [m] /leshãj lẽguistìk/
+la VO = la versione originale [f] /la ve ó/
+en version originale = in lingua originale [espr] /ã vèrsiõ orijinàl/
+la chaîne de télé = il canale televisivo [f] /la shèn dë telé/
+tenir un journal = tenere un diario [espr] /tënìr ẽ jurnàl/
+le correspondant = il corrispondente, l'amico di penna [m] /lë korèspõdã/
+entretenir = mantenere, tenere vivo [v] /ãtrëtënìr/
+l'abonnement = l'abbonamento [m] /labonëmã/
+le magazine = la rivista [m] /lë magazìn/
+la station de radio = l'emittente radio [f] /la stasiõ dë radió/
+au quotidien = nel quotidiano [espr] /o kotidiẽ/
+ne pas lâcher = non mollare [espr] /në pa lashé/
+
+### Frasi
+Je regarde des films en version originale. = Guardo i film in lingua originale.
+Il faut entretenir son français. = Bisogna tenere vivo il francese.
+Je me suis abonné à un magazine. = Mi sono abbonato a una rivista.
+J'ai trouvé un correspondant à Lyon. = Ho trovato un amico di penna a Lione.
+Elle tient un journal en français. = Tiene un diario in francese.
+Vingt minutes par jour suffisent. = Venti minuti al giorno bastano.
+Ne lâchez pas ! = Non mollate!
+
+### Esercizi
+? «tenere vivo» (una lingua) → {entretenir | entreprendre | entraîner}
+? «la rivista» → {le magazine | le magasin | la magie}
+? Je me suis ___ à un journal. {abonné | abonner | abonnement} = Mi sono abbonato.
+? Elle regarde la télé en version ___. {originale | originelle de tout | original} = In versione originale.
+? «la regolarità» → {la régularité | la régulation | la règle droite}
+? Il vaut mieux étudier un peu chaque ___. {jour | journée de chaque | joue} = Meglio un po' ogni giorno.
+> Scrivi «abbonarsi» → s'abonner = abbonarsi
+~ J'ai envie de lire des romans français. = Ho voglia di leggere romanzi francesi.
+@ Vingt minutes chaque jour valent mieux que trois heures le dimanche. → Consiglio? {regolarità | studiare solo la domenica | studiare tre ore ogni giorno} = Venti minuti al giorno valgono più di tre ore la domenica.
+% Je cherche un échange linguistique. = Cerco uno scambio linguistico.
+? Il ne faut pas ___. {lâcher | lécher | lasser} = Non bisogna mollare.
+
+### Traduci
+J'écouterai la radio le matin. = La mattina ascolterò la radio.
+Je voudrais lire un roman cet été. = Vorrei leggere un romanzo quest'estate.
+On peut parler avec des gens en ligne. = Si può parlare con persone in rete.
+Je vais écrire quelques lignes chaque soir. = Scriverò qualche riga ogni sera.
+C'est une habitude facile à garder. = È un'abitudine facile da mantenere.
+Si tu veux, on pratique ensemble. = Se vuoi ci esercitiamo insieme.
+
+### Vivo
+- Piano (25 min): la tua settimana tipo dopo il corso, con orari precisi.
+- Scoperta (5 min): prova una radio francese.
+
+## Giorno 363 | Gran ripasso
+obiettivo: Un giro completo prima dell'esame finale.
+breve: Salutations, temps, pronoms, connecteurs : tout y est.
+
+### Lezione
+#### Les essentiels en une page
+| Domaine | Rappel |
+| **saluer** | Bonjour, comment allez-vous ? |
+| **se présenter** | Je m'appelle…, j'habite à… |
+| **raconter** | passé composé + imparfait |
+| **projeter** | futur, **je vais** + infinitif |
+| **supposer** | **si** + imparfait → conditionnel |
+| **douter** | **il faut que / je doute que** + subjonctif |
+| **argumenter** | certes… mais ; en revanche ; donc |
+
+---
+#### Avant l'examen
+Dormir, manger léger, relire ses fiches. **Ne rien apprendre de nouveau la veille.**
+
+### Parole
+manger léger = mangiare leggero [espr] /mãjé lejé/
+relire ses fiches = rileggere le schede [espr] /rëlìr se fish/
+la fiche = la scheda [f] /la fish/
+les essentiels = le cose essenziali [m] /lez esãsièl/
+la révision = il ripasso [f] /la reviziõ/
+le grand jour = il gran giorno [m] /lë grã jur/
+à tête reposée = a mente fresca [espr] /a tèt rëpozé/
+le rappel = il promemoria [m] /lë rapèl/
+une dernière fois = un'ultima volta [espr] /ün dèrnièr fuà/
+dormir sur ses deux oreilles = dormire tra due guanciali [espr] /dormìr sür se döz orèi/
+
+### Frasi
+Je révise une dernière fois. = Ripasso un'ultima volta.
+La veille, je me couche tôt. = La vigilia vado a letto presto.
+Relisez vos fiches à tête reposée. = Rileggete le schede a mente fresca.
+Demain, c'est le grand jour. = Domani è il gran giorno.
+Bon courage, vous allez réussir. = Forza, ce la farete.
+Détendez-vous avant d'entrer. = Rilassatevi prima di entrare.
+Je peux dormir sur mes deux oreilles. = Posso dormire tra due guanciali.
+
+### Esercizi
+? Comment ___-vous ? {allez | allons | va} = Come sta?
+? J'___ à Paris depuis deux ans. {habite | habitais à | ai habité de} = Abito a Parigi da due anni.
+? Hier, il ___ beau quand je suis sorti. {faisait | a fait | ferait} = Ieri c'era bel tempo quando sono uscito.
+? Si je pouvais, je ___ avec toi. {viendrais | viendrai | venais} = Se potessi verrei con te.
+? Je doute qu'il ___ prêt. {soit | est | sera} = Dubito che sia pronto.
+? «la vigilia» → {la veille | la vigne | le veau}
+? Il est temps de ___. {se détendre | se détente | se détendu} = È ora di rilassarsi.
+> Scrivi «la scheda» → la fiche = la scheda
+~ Je ne vais rien apprendre de nouveau ce soir. = Stasera non imparerò niente di nuovo.
+@ Bonne nuit, et à demain pour le grand jour. → Quando è il gran giorno? {domani | ieri | tra un mese} = Buonanotte, a domani per il gran giorno.
+% Je suis prêt. = Sono pronto.
+
+### Traduci
+Je vais relire mes notes. = Rileggerò i miei appunti.
+Je suis sûr que tout ira bien. = Sono sicuro che andrà tutto bene.
+Il ne faut pas s'inquiéter. = Non bisogna preoccuparsi.
+J'ai travaillé toute l'année pour ça. = Ho lavorato tutto l'anno per questo.
+Je me sens beaucoup plus sûr qu'avant. = Mi sento molto più sicuro di prima.
+À demain, dors bien. = A domani, dormi bene.
+
+### Vivo
+- Serata (30 min): un film leggero in francese, senza prendere appunti.
+
+## Giorno 364 | Ripasso e test del modulo 13
+obiettivo: L'ultima lettura prima dell'esame.
+
+### Lettura | Lettre à moi-même | Lettera a me stesso
+Cher moi d'il y a un an, tu ne savais pas encore dire « je voudrais un café » sans trembler. = Caro me di un anno fa, non sapevi ancora dire «vorrei un caffè» senza tremare.
+Tu as appris les sons, puis les articles, puis les temps du passé, et tu as cru ne jamais y arriver. = Hai imparato i suoni, poi gli articoli, poi i tempi del passato, e hai creduto di non farcela mai.
+Il y a eu des soirs où tu aurais préféré ne rien faire du tout. = Ci sono state sere in cui avresti preferito non fare niente.
+Pourtant, tu as continué, une petite heure à la fois. = Eppure hai continuato, un'oretta alla volta.
+Aujourd'hui, tu lis des articles, tu défends une opinion, tu comprends des blagues. = Oggi leggi articoli, difendi un'opinione, capisci le battute.
+Tu fais encore des fautes, et c'est très bien : elles montrent que tu oses. = Fai ancora errori, e va benissimo: mostrano che osi.
+Bien que l'examen te fasse un peu peur, n'oublie pas le chemin parcouru. = Benché l'esame ti faccia un po' paura, non dimenticare la strada fatta.
+Quoi qu'il arrive demain, tu parles français. Bravo. = Qualunque cosa succeda domani, parli francese. Bravo.
+
+### Domande
+? A chi è scritta la lettera? {a sé stessi un anno fa | a un insegnante | a un amico francese}
+? Che cosa ha imparato dopo i suoni? {gli articoli | il passato remoto | il congiuntivo}
+? Che cosa dice degli errori? {mostrano che si osa | sono vergognosi | non ce ne sono più}
+? Che cosa raccomanda? {non dimenticare la strada fatta | rimandare l'esame | studiare tutta la notte}
+
+### Traduci
+Tu as fait tout ce chemin. = Hai fatto tutta questa strada.
+Au début, tout semblait difficile. = All'inizio tutto sembrava difficile.
+Maintenant, tu comprends presque tout. = Ora capisci quasi tutto.
+Il ne faut pas avoir peur des fautes. = Non bisogna aver paura degli errori.
+Demain, tu vas réussir. = Domani ce la farai.
+
+### Vivo
+- Lettera (25 min): scrivi la tua lettera a chi eri un anno fa.
+- Riposo (5 min): festeggia.
+
+## Giorno 365 | Esame finale B2
+obiettivo: Sessanta domande su tutto l'anno: con almeno il 60% arriva il diploma.
+breve: Félicitations : un an de français, mille petites victoires.
+
+### Vivo
+- Prima dell'esame (10 min): respira, un bicchiere d'acqua, telefono in silenzioso.
+- Dopo l'esame (20 min): racconta a voce, in francese, com'è andata.
