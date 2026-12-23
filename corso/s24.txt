@@ -1,0 +1,442 @@
+# Settimana 24 | Il lavoro
+
+## Giorno 162 | I mestieri e l'ufficio
+obiettivo: Descrivere il tuo lavoro.
+breve: Je travaille comme… / Je suis chargé de… / Je m'occupe de…
+
+### Lezione
+#### Décrire son travail
+- **Je travaille comme comptable.**
+- **Je suis dans la restauration.** (nel settore)
+- **Je m'occupe des clients.**
+- **Je suis à mon compte.** (in proprio)
+
+---
+#### Les métiers au féminin
+| Masculin | Féminin |
+| **un avocat** | **une avocate** |
+| **un infirmier** | **une infirmière** |
+| **un directeur** | **une directrice** |
+| **un vendeur** | **une vendeuse** |
+| **un auteur** | **une autrice** |
+
+#### L'entreprise
+**le siège, le service, le patron, le salarié, le salaire, les horaires**.
+
+### Parole
+le métier = il mestiere [m] /lë metié/
+le comptable = il contabile [m] /lë kõtàbl/
+l'infirmier = l'infermiere [m] /lẽfirmié/
+l'avocat = l'avvocato [m] /lavokà/
+l'artisan = l'artigiano [m] /lartizã/
+l'ouvrier = l'operaio [m] /luvrié/
+le patron = il capo, il titolare [m] /lë patrõ/
+le salarié = il dipendente [m] /lë salarié/
+le salaire = lo stipendio [m] /lë salèr/
+l'entreprise = l'azienda [f] /lãtrëprìz/
+le service (reparto) = il reparto [m] /lë servìs/
+être à son compte = lavorare in proprio [espr] /ètr a sõ kõt/
+être chargé de = essere incaricato di [espr] /ètr sharjé dë/
+le client = il cliente [m] /lë cliã/
+
+### Frasi
+Je travaille comme infirmier dans un hôpital. = Lavoro come infermiere in un ospedale.
+Elle est chargée des ventes. = È responsabile delle vendite.
+Mon père est artisan, il est à son compte. = Mio padre è artigiano, lavora in proprio.
+Le salaire est versé à la fin du mois. = Lo stipendio è pagato a fine mese.
+Notre entreprise compte trente salariés. = La nostra azienda ha trenta dipendenti.
+Le patron est en réunion. = Il capo è in riunione.
+Qu'est-ce que vous faites dans la vie ? = Di che cosa si occupa?
+
+### Esercizi
+? Je travaille ___ serveur. {comme | pour un | en tant de} = Lavoro come cameriere.
+? Il femminile di «infirmier» è… {infirmière | infirmiere | infirmeuse}
+? Il femminile di «directeur» è… {directrice | directeure | directeuse}
+? Chi riceve uno stipendio è un ___. {salarié | patron | client} = Chi riceve uno stipendio è un dipendente.
+? Je suis à mon ___. {compte | conte | comptoir} = Lavoro in proprio.
+> Scrivi «l'azienda» → l'entreprise = l'azienda
+~ Il s'occupe des clients toute la journée. = Si occupa dei clienti tutto il giorno.
+@ Ma sœur est avocate, mais elle voudrait devenir boulangère. → Che lavoro fa oggi? {l'avvocata | la panettiera | la contabile} = Mia sorella fa l'avvocata, ma vorrebbe fare la panettiera.
+% Quel est votre métier ? = Che mestiere fa?
+
+### Traduci
+Je travaille dans une petite entreprise. = Lavoro in una piccola azienda.
+Mon mari est comptable. = Mio marito è contabile.
+Elle s'occupe des enfants. = Si occupa dei bambini.
+Notre patronne est très exigeante. | Notre directrice est très exigeante. = La nostra capa è molto esigente.
+Le salaire n'est pas très bon. = Lo stipendio non è molto buono.
+J'aimerais être à mon compte. = Mi piacerebbe lavorare in proprio.
+
+### Vivo
+- Parlato (20 min): presenta il tuo lavoro in due minuti: compiti, orari, pro e contro.
+- Ascolto (10 min): ascolta un francese che parla del proprio mestiere.
+
+## Giorno 163 | Il curriculum
+obiettivo: Scrivere un CV alla francese.
+breve: Formation, expériences professionnelles, compétences, centres d'intérêt.
+
+### Lezione
+#### Les rubriques
+| Rubrique | Contenu |
+| **État civil** | nom, adresse, contact |
+| **Formation** | studi e diplomi |
+| **Expériences professionnelles** | dal più recente |
+| **Compétences** | lingue, informatica |
+| **Centres d'intérêt** | hobby |
+
+---
+#### Le style
+Nel CV si usano **nomi**, non frasi:
+
+- **Gestion d'une équipe de cinq personnes.**
+- **Accueil des clients.**
+- **Organisation d'événements.**
+
+> Per le lingue: **Italien : langue maternelle. Français : niveau B2. Anglais : courant.**
+
+### Parole
+le CV = il curriculum [m] /lë sevé/
+la formation = la formazione [f] /la formasiõ/
+l'expérience = l'esperienza [f] /lekspériãs/
+la compétence = la competenza [f] /la kõpetãs/
+les centres d'intérêt = gli interessi [m] /le sãtr dẽterè/
+l'accueil = l'accoglienza [m] /laköi/
+la gestion d'équipe = la gestione di un gruppo [f] /la jestiõ dekìp/
+l'informatique = l'informatica [f] /lẽformatìk/
+le logiciel = il programma (software) [m] /lë lojisièl/
+maîtriser = padroneggiare [v] /mètrizé/
+accueillir = accogliere [v] /aköiìr/
+gérer = gestire [v] /jeré/
+rigoureux = rigoroso [agg; femminile rigoureuse] /riguro/
+autonome = autonomo [agg] /otonòm/
+
+### Frasi
+Voici mon CV. = Ecco il mio curriculum.
+J'ai trois ans d'expérience dans la vente. = Ho tre anni di esperienza nella vendita.
+Je maîtrise plusieurs logiciels. = Conosco bene diversi programmi.
+J'étais chargé de l'accueil des clients. = Mi occupavo dell'accoglienza clienti.
+Je suis rigoureux et autonome. = Sono preciso e autonomo.
+Elle a géré une équipe de dix personnes. = Ha diretto un gruppo di dieci persone.
+Mes centres d'intérêt sont la photo et la randonnée. = I miei interessi sono fotografia ed escursioni.
+
+### Esercizi
+? «la formazione» nel CV è… {la formation | la forme | la formule}
+? Dans un CV, on commence par l'expérience la plus ___. {récente | ancienne | longue} = Si comincia dalla più recente.
+? Je ___ l'anglais. {maîtrise | maître | maîtrisant} = Padroneggio l'inglese.
+? J'ai deux ans ___ expérience. {d' | en | de l'} = Ho due anni di esperienza.
+> Scrivi «l'informatica» → l'informatique = l'informatica
+~ Nous accueillons des visiteurs du monde entier. = Accogliamo visitatori da tutto il mondo.
+@ Je cherche quelqu'un d'autonome qui parle italien. → Che cosa serve? {autonomia e italiano | esperienza di vendita | la patente} = Cerco qualcuno di autonomo che parli italiano.
+% J'ai une bonne formation. = Ho una buona formazione.
+? C'est une personne très ___ : elle ne fait jamais d'erreur. {rigoureuse | rigoureux | paresseuse} = È molto precisa.
+
+### Traduci
+J'ai cinq ans d'expérience. = Ho cinque anni di esperienza.
+Je parle italien et français. = Parlo italiano e francese.
+Il a travaillé comme serveur pendant deux étés. = Ha fatto il cameriere per due estati.
+Pouvez-vous m'envoyer votre CV ? = Può mandarmi il suo curriculum?
+Elle gère le service clients. | Elle gère l'accueil. = Gestisce il servizio clienti.
+Je n'ai pas encore d'expérience. = Non ho ancora esperienza.
+
+### Vivo
+- Scrittura (30 min): scrivi il tuo CV in francese, una pagina.
+
+## Giorno 164 | Il colloquio
+obiettivo: Sostenere un colloquio di lavoro.
+breve: Parlez-moi de vous. Pourquoi ce poste ? Vos qualités, vos défauts.
+
+### Lezione
+#### Les questions classiques
+1. **Parlez-moi de vous.**
+2. **Pourquoi voulez-vous travailler chez nous ?**
+3. **Quelles sont vos qualités ? Et vos défauts ?**
+4. **Où vous voyez-vous dans cinq ans ?**
+5. **Avez-vous des questions ?**
+
+---
+#### Des réponses utiles
+- **J'ai suivi une formation en…**
+- **Ce poste m'intéresse parce que…**
+- **Je suis quelqu'un d'organisé.**
+- **J'ai tendance à être trop perfectionniste.**
+
+> In Francia il colloquio è formale: **vous** sempre, stretta di mano, puntualità.
+
+### Parole
+l'entretien = il colloquio [m] /lãtrëtiẽ/
+l'embauche = l'assunzione [f] /lãbósh/
+embaucher = assumere [v] /ãboshé/
+le poste = il posto, la mansione [m] /lë post/
+la candidature = la candidatura [f] /la kãdidatür/
+le candidat = il candidato [m] /lë kãdidà/
+la qualité (pregio) = il pregio [f] /la kalité/
+le défaut = il difetto [m] /lë defó/
+avoir tendance à = avere la tendenza a [espr] /avuàr tãdãs a/
+organisé = organizzato [agg] /organizé/
+motivé = motivato [agg] /motivé/
+ponctuel = puntuale [agg; femminile ponctuelle] /põktüèl/
+perfectionniste = perfezionista [agg] /perfeksionìst/
+la période d'essai = il periodo di prova [f] /la periòd desè/
+
+### Frasi
+Parlez-moi un peu de vous. = Mi parli un po' di lei.
+Ce poste m'intéresse beaucoup. = Questo posto mi interessa molto.
+Ma principale qualité, c'est la patience. = Il mio pregio principale è la pazienza.
+J'ai tendance à vouloir tout contrôler. | J'ai tendance à vouloir tout faire. = Tendo a voler fare tutto.
+La période d'essai dure deux mois. = Il periodo di prova dura due mesi.
+Quand est-ce que je pourrais commencer ? = Quando potrei cominciare?
+Nous avons décidé de vous embaucher. = Abbiamo deciso di assumerla.
+
+### Esercizi
+? «il colloquio» è… {l'entretien | l'entrée | l'entreprise}
+? Il contrario di «une qualité» è… {un défaut | un échec | un poste}
+? J'ai tendance ___ être en retard. {à | de | pour} = Tendo a essere in ritardo.
+? Pourquoi voulez-vous travailler ___ nous ? {chez | à | dans} = Perché vuole lavorare da noi?
+? Elle est très ___ : elle arrive toujours à l'heure. {ponctuelle | ponctuel | organisé} = È molto puntuale.
+> Scrivi «assumere» → embaucher = assumere
+~ J'ai envoyé ma candidature la semaine dernière. = Ho mandato la candidatura la settimana scorsa.
+@ Nous vous rappellerons dans les prochains jours. → Che cosa succederà? {lo richiameranno | è assunto | deve richiamare lui} = La richiameremo nei prossimi giorni.
+% Je suis très motivé. = Sono molto motivato.
+
+### Traduci
+J'ai un entretien demain matin. = Ho un colloquio domattina.
+Pourquoi ce travail vous intéresse-t-il ? | Pourquoi est-ce que ce travail vous intéresse ? = Perché questo lavoro le interessa?
+Je suis une personne organisée et ponctuelle. = Sono una persona organizzata e puntuale.
+Si vous m'embauchez, je ferai de mon mieux. = Se mi assumete, farò del mio meglio.
+J'aimerais savoir quels sont les horaires. = Vorrei sapere quali sono gli orari.
+Ils ne m'ont pas encore appelé. = Non mi hanno ancora chiamato.
+
+### Vivo
+- Simulazione (30 min): rispondi alle cinque domande registrandoti, poi rifallo meglio. Puoi provare il colloquio anche con Chloé.
+
+## Giorno 165 | La lettera di candidatura
+obiettivo: Scrivere una lettera di motivazione.
+breve: Madame, Monsieur — Actuellement… — Je me permets… — salutations distinguées.
+
+### Lezione
+#### La structure « vous – moi – nous »
+1. **Vous** : **Votre entreprise est reconnue pour…**
+2. **Moi** : **Actuellement étudiant en…, j'ai acquis…**
+3. **Nous** : **Je souhaiterais mettre mes compétences à votre service.**
+
+---
+#### Formules
+- **Suite à votre annonce parue sur…**
+- **Je me tiens à votre disposition pour un entretien.**
+- **Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.**
+
+> **Actuellement** vuol dire «attualmente»; «davvero, in realtà» è **en fait**.
+
+### Parole
+la lettre de motivation = la lettera di presentazione [f] /la lètr dë motivasiõ/
+actuellement = attualmente [avv] /aktüèlëmã/
+en fait = in realtà [espr] /ã fèt/
+suite à = a seguito di [espr] /süìt a/
+acquérir = acquisire [v] /akerìr/
+reconnu = riconosciuto, rinomato [agg; femminile reconnue] /rëkonü/
+se tenir à disposition = restare a disposizione [espr] /së tënìr a dispozisiõ/
+la disposition = la disposizione [f] /la dispozisiõ/
+mettre au service de = mettere al servizio di [espr] /mètr o servìs dë/
+agréer = gradire (formale) [v] /agreé/
+distingué = distinto [agg; femminile distinguée] /distẽgé/
+paraître = apparire, uscire (pubblicazione) [v] /parètr/
+le domaine = l'ambito, il settore [m] /lë domèn/
+le stagiaire = il tirocinante [m] /lë stajièr/
+
+### Frasi
+Suite à votre annonce, je me permets de vous écrire. = A seguito del vostro annuncio, mi permetto di scrivervi.
+Actuellement, je suis étudiant en gestion. = Attualmente sono studente di economia aziendale.
+J'ai acquis une bonne expérience dans ce domaine. = Ho acquisito una buona esperienza in questo settore.
+Votre entreprise est reconnue dans le monde entier. = La vostra azienda è nota in tutto il mondo.
+Je me tiens à votre disposition pour un entretien. = Resto a disposizione per un colloquio.
+En fait, je cherche un stage de six mois. = In realtà cerco uno stage di sei mesi.
+Veuillez agréer mes salutations distinguées. = Vogliate gradire distinti saluti.
+
+### Esercizi
+? «Attualmente» è… {actuellement | en fait | effectivement}
+? Suite ___ votre annonce. {à | de | sur} = A seguito del vostro annuncio.
+? Je me tiens à votre ___. {disposition | dispose | disposé} = Resto a disposizione.
+? J'ai ___ une bonne expérience. {acquis | acquéré | acquérir} = Ho acquisito una buona esperienza.
+> Scrivi «l'ambito» → le domaine = l'ambito
+~ Je souhaiterais rejoindre votre équipe. | Je souhaiterais travailler dans votre équipe. = Vorrei entrare nella vostra squadra.
+@ Nous cherchons un stagiaire pour l'été. → Chi cercano? {un tirocinante | un responsabile | un contabile} = Cerchiamo un tirocinante per l'estate.
+% C'est un domaine qui me passionne. = È un settore che mi appassiona.
+? En ___, je ne suis pas sûr. {fait | effet de | vrai de} = In realtà non sono sicuro.
+
+### Traduci
+Je vous écris suite à votre annonce. = Vi scrivo a seguito del vostro annuncio.
+Actuellement, je travaille dans un hôtel. = Attualmente lavoro in un albergo.
+Je voudrais travailler dans ce domaine. = Vorrei lavorare in questo settore.
+Pourriez-vous me recevoir la semaine prochaine ? = Potrebbe ricevermi la settimana prossima?
+En fait, c'est ma première expérience. = In realtà è la mia prima esperienza.
+J'espère que ma candidature vous intéressera. = Spero che la mia candidatura vi interessi.
+
+### Vivo
+- Scrittura (30 min): la tua lettera di motivazione, quindici righe.
+
+## Giorno 166 | Il telelavoro
+obiettivo: Parlare dei nuovi modi di lavorare.
+breve: travailler à distance, une visio, les horaires flexibles.
+
+### Lezione
+#### Le télétravail
+**Depuis quelques années, beaucoup de salariés travaillent de chez eux, au moins quelques jours par semaine.**
+
+| Avantages | Inconvénients |
+| **moins de transports** | **l'isolement** |
+| **des horaires flexibles** | **des journées sans fin** |
+| **plus de calme** | **moins de contacts** |
+
+---
+#### En visio
+- **Vous m'entendez ?**
+- **Ton micro est coupé !**
+- **Je partage mon écran.**
+- **La connexion est mauvaise.**
+
+### Parole
+pratique = pratico, comodo [agg] /pratìk/
+le télétravail = il lavoro da remoto [m] /lë teletravài/
+à distance = a distanza [espr] /a distãs/
+la visio = la videochiamata [f] /la vizió/
+l'écran = lo schermo [m] /lekrã/
+le micro = il microfono [m] /lë mikró/
+la connexion = la connessione [f] /la koneksiõ/
+l'isolement = l'isolamento [m] /lizolëmã/
+flexible = flessibile [agg] /fleksìbl/
+partager l'écran = condividere lo schermo [espr] /partajé lekrã/
+déconnecter = staccare [v] /dekoneké/
+les heures supplémentaires = gli straordinari [f] /lez ör süplemãtèr/
+la réunion à distance = la riunione in remoto [f] /la reüniõ a distãs/
+le trajet = il tragitto [m] /lë trajè/
+concilier = conciliare [v] /kõsilié/
+
+### Frasi
+Je travaille à distance deux jours par semaine. = Lavoro da casa due giorni a settimana.
+On se voit en visio à dix heures. = Ci vediamo in video alle dieci.
+Vous m'entendez ? Mon micro marche ? = Mi sentite? Funziona il microfono?
+Le télétravail permet de gagner du temps. = Il lavoro da remoto fa risparmiare tempo.
+Le soir, j'ai du mal à déconnecter. = La sera faccio fatica a staccare.
+Je fais trop d'heures supplémentaires. = Faccio troppi straordinari.
+Il faut concilier travail et famille. = Bisogna conciliare lavoro e famiglia.
+
+### Esercizi
+? Ton micro est ___. {coupé | cuit | fermé à clé} = Il tuo microfono è spento.
+? «lo schermo» è… {l'écran | l'écrit | l'écrin}
+? J'ai du mal ___ déconnecter. {à | de | pour} = Faccio fatica a staccare.
+? «il tragitto» è… {le trajet | le projet | le traité}
+> Scrivi «la videochiamata» → la visio = la videochiamata
+~ Les horaires sont plus flexibles qu'avant. = Gli orari sono più flessibili di prima.
+@ La connexion est très mauvaise, je vous rappelle. → Che cosa farà? {richiama | condivide lo schermo | manda una mail} = La connessione è pessima, vi richiamo.
+% Je partage mon écran. = Condivido lo schermo.
+? En télétravail, on perd moins de temps dans les ___. {transports | écrans | réunions à vide} = Si perde meno tempo negli spostamenti.
+
+### Traduci
+Je préfère travailler à la maison. = Preferisco lavorare a casa.
+La réunion commence dans cinq minutes. = La riunione comincia fra cinque minuti.
+Je ne vous entends plus. = Non vi sento più.
+Il y a des avantages et des inconvénients. = Ci sono vantaggi e svantaggi.
+Si je pouvais, je travaillerais à distance. = Se potessi, lavorerei da remoto.
+Bien que ce soit pratique, je me sens seul. = Sebbene sia comodo, mi sento solo.
+
+### Vivo
+- Dibattito (20 min): telelavoro sì o no: un minuto per parte.
+- Frasi (10 min): le dieci frasi che useresti in una videochiamata.
+
+## Giorno 167 | Diritti e scioperi
+obiettivo: Capire le notizie sul mondo del lavoro.
+breve: la grève, le syndicat, la manifestation, les congés, la retraite.
+
+### Lezione
+#### Le monde du travail en France
+- **la durée légale** : **35 heures** par semaine
+- **les congés payés** : **5 semaines** par an
+- **le SMIC** : il salario minimo
+- **un CDI** (contratto a tempo indeterminato) · **un CDD** (a tempo determinato)
+
+---
+#### La grève
+**Les syndicats appellent à la grève. Les salariés manifestent. Le trafic est perturbé. Une négociation est ouverte.**
+
+> La Francia sciopera e manifesta spesso: saper dire **Le trafic est perturbé** è utile anche da turista.
+
+### Parole
+le gouvernement = il governo [m] /lë guvèrnëmã/
+le congé = il congedo, la ferie [m] /lë kõjé/
+l'employé = l'impiegato [m] /lãpluaié/
+le syndicat = il sindacato [m] /lë sẽdikà/
+la manifestation = la manifestazione [f] /la manifestasiõ/
+manifester = manifestare [v] /manifesté/
+les congés = le ferie [m] /le kõjé/
+les congés payés = le ferie pagate [m] /le kõjé peié/
+le SMIC = il salario minimo [m] /lë smik/
+le CDI = il contratto a tempo indeterminato [m] /lë se de i/
+le CDD = il contratto a termine [m] /lë se de de/
+le droit (diritto) = il diritto [m] /lë druà/
+la négociation = la trattativa [f] /la negosiasiõ/
+négocier = trattare [v] /negosié/
+perturbé = disturbato, con disagi [agg; femminile perturbée] /pertürbé/
+le chômage = la disoccupazione [m] /lë shomàj/
+le chômeur = il disoccupato [m] /lë shomör/
+
+### Frasi
+Les syndicats appellent à la grève jeudi. = I sindacati indicono sciopero giovedì.
+Le trafic sera très perturbé. = Ci saranno forti disagi nei trasporti.
+En France, on a cinq semaines de congés payés. = In Francia ci sono cinque settimane di ferie pagate.
+Il a signé un CDI. = Ha firmato un contratto a tempo indeterminato.
+Le chômage a baissé cette année. = Quest'anno la disoccupazione è calata.
+Les salariés manifestent pour leurs droits. = I dipendenti manifestano per i loro diritti.
+La négociation a duré toute la nuit. = La trattativa è durata tutta la notte.
+
+### Esercizi
+? Les salariés font ___. {grève | graves | la grave} = I dipendenti fanno sciopero.
+? Un CDI est un contrat ___. {à durée indéterminée | à durée déterminée | de stage} = Il CDI è a tempo indeterminato.
+? «la disoccupazione» è… {le chômage | le congé | le syndicat}
+? La durée légale du travail est de ___ heures. {35 | 40 | 48} = L'orario legale è di 35 ore.
+? Ils sont descendus dans la rue pour ___. {manifester | négocier chez eux | embaucher} = Sono scesi in strada a manifestare.
+> Scrivi «le ferie» → les congés = le ferie
+~ Je suis au chômage depuis trois mois. = Sono disoccupato da tre mesi.
+@ À cause d'une grève, un train sur deux circule aujourd'hui. → Quanti treni circolano? {la metà | nessuno | tutti} = A causa di uno sciopero oggi circola un treno su due.
+% Nous avons le droit de savoir. = Abbiamo il diritto di sapere.
+
+### Traduci
+Il y a une grève des trains demain. = Domani c'è sciopero dei treni.
+Je suis en congé cette semaine. = Questa settimana sono in ferie.
+Elle cherche un travail depuis longtemps. = Cerca lavoro da molto.
+Les employés veulent négocier. | Les salariés veulent négocier. = I dipendenti vogliono trattare.
+C'est un droit important. = È un diritto importante.
+Il faut que le gouvernement trouve une solution. | Il faut qu'on trouve une solution. = Il governo deve trovare una soluzione.
+
+### Vivo
+- Notizie (20 min): leggi o ascolta una notizia francese su uno sciopero e riassumila.
+- Parlato (10 min): confronta ferie e orari in Italia e in Francia.
+
+## Giorno 168 | Ripasso e test del modulo 6
+obiettivo: Leggere la storia di un cambio di lavoro.
+
+### Lettura | Changer de vie à quarante ans | Cambiare vita a quarant'anni
+Karim travaillait dans une banque depuis quinze ans. = Karim lavorava in banca da quindici anni.
+Il gagnait bien sa vie, pourtant il s'ennuyait. = Guadagnava bene, eppure si annoiava.
+« Je voulais faire quelque chose de mes mains », explique-t-il. = «Volevo fare qualcosa con le mani», spiega.
+En suivant des cours le soir, il a appris le métier de boulanger. = Seguendo corsi serali ha imparato il mestiere di fornaio.
+Sa femme avait peur qu'il perde de l'argent, et elle n'avait pas tout à fait tort. = Sua moglie temeva che perdesse soldi, e non aveva del tutto torto.
+La première année a été difficile : il se levait à trois heures et travaillait six jours par semaine. = Il primo anno è stato duro: si alzava alle tre e lavorava sei giorni a settimana.
+Aujourd'hui, bien que son salaire soit plus bas, il dit qu'il est heureux. = Oggi, sebbene lo stipendio sia più basso, dice di essere felice.
+« Il faut que les gens sachent qu'on peut recommencer. » = «La gente deve sapere che si può ricominciare.»
+
+### Domande
+? Dove lavorava Karim? {in banca | in ospedale | in una scuola}
+? Perché ha cambiato? {si annoiava | l'hanno licenziato | per guadagnare di più}
+? Come ha imparato il nuovo mestiere? {con corsi serali | da suo padre | su internet}
+? Com'è la sua situazione oggi? {guadagna meno ma è felice | è tornato in banca | ha chiuso il forno}
+
+### Traduci
+Il travaillait dans un bureau depuis dix ans. = Lavorava in un ufficio da dieci anni.
+Bien qu'il gagne peu, il est content. = Sebbene guadagni poco, è contento.
+En travaillant beaucoup, elle a réussi. = Lavorando molto ce l'ha fatta.
+Je voudrais que tu comprennes mon choix. = Vorrei che capissi la mia scelta.
+Il ne pense pas que ce soit facile. = Non pensa che sia facile.
+
+### Vivo
+- Scrittura (25 min): «Se potessi cambiare mestiere…», quindici righe con ipotesi e congiuntivi.
+- Parlato (5 min): riassumi la storia di Karim senza rileggere.

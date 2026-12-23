@@ -1,0 +1,449 @@
+# Settimana 23 | La scuola e gli studi
+
+## Giorno 155 | Il sistema scolastico francese
+obiettivo: Capire le tappe della scuola in Francia.
+breve: maternelle, école primaire, collège, lycée, baccalauréat.
+
+### Lezione
+#### Les étapes
+| Âge | École | Classes |
+| 3-6 | **la maternelle** | petite, moyenne, grande section |
+| 6-11 | **l'école primaire** | CP, CE1, CE2, CM1, CM2 |
+| 11-15 | **le collège** | 6e, 5e, 4e, 3e |
+| 15-18 | **le lycée** | 2de, 1re, terminale |
+
+Alla fine si sostiene **le baccalauréat** (**le bac**).
+
+---
+#### Attention
+- Le classi si contano **al contrario**: si entra al collège in **sixième** (prima media) e si finisce in **terminale**.
+- I voti sono **su 20**: **10** è la sufficienza, **16** è «très bien».
+- **La rentrée** è il ritorno a scuola di settembre: un evento nazionale.
+
+### Parole
+le bac = la maturità (fam.) [m] /lë bak/
+la maternelle = la scuola materna [f] /la maternèl/
+le collège = la scuola media [m] /lë kolèj/
+le lycée = il liceo [m] /lë lisé/
+le baccalauréat = la maturità [m] /lë bakaloreà/
+la rentrée = il rientro a scuola [f] /la rãtré/
+la note = il voto [f] /la nòt/
+la matière = la materia [f] /la matièr/
+les maths = la matematica [f] /le mat/
+l'histoire-géo = storia e geografia [f] /listuàr jeó/
+la cantine = la mensa [f] /la kãtìn/
+l'emploi du temps = l'orario delle lezioni [m] /lãpluà dü tã/
+redoubler = ripetere l'anno [v] /rëdublé/
+public = pubblico [agg; femminile publique] /püblìk/
+privé = privato [agg] /privé/
+
+### Frasi
+Mon fils entre au collège cette année. = Mio figlio quest'anno comincia le medie.
+La rentrée a lieu début septembre. = Il rientro è a inizio settembre.
+J'ai eu quinze sur vingt en maths. = Ho preso 15 su 20 in matematica.
+Quelle est ta matière préférée ? = Qual è la tua materia preferita?
+Les élèves déjeunent à la cantine. = Gli alunni pranzano in mensa.
+En France, l'école publique est gratuite. = In Francia la scuola pubblica è gratuita.
+Elle passe le bac en juin. = Fa la maturità a giugno.
+
+### Esercizi
+? Après l'école primaire, on va au ___. {collège | lycée | maternelle} = Dopo le elementari si va alle medie.
+? La note maximale est ___. {vingt | dix | cent} = Il voto massimo è venti.
+? «la mensa» è… {la cantine | la cave | la cour}
+? Per la maturità si dice… {passer le bac | prendre le bac à | faire la rentrée}
+? La dernière classe du lycée est la ___. {terminale | sixième | première année} = L'ultima classe è la terminale.
+> Scrivi «la materia» → la matière = la materia
+~ Il a redoublé une année au lycée. = Ha ripetuto un anno al liceo.
+@ Demain, c'est la rentrée : les enfants sont un peu inquiets. → Che giorno è domani? {il primo di scuola | la maturità | l'ultimo di scuola} = Domani si torna a scuola: i bambini sono un po' preoccupati.
+% Mon emploi du temps est chargé. | Mon emploi du temps est difficile. = Il mio orario è pieno.
+
+### Traduci
+Ma fille va au lycée. = Mia figlia va al liceo.
+Je n'aimais pas les maths. = La matematica non mi piaceva.
+Il a eu une bonne note. = Ha preso un buon voto.
+La rentrée est lundi. = Il rientro è lunedì.
+Comment est l'école en Italie ? | C'est comment, l'école en Italie ? = Com'è la scuola in Italia?
+Si tu travailles, tu auras ton bac. = Se studi, prenderai la maturità.
+
+### Vivo
+- Parlato (20 min): confronta la scuola francese e quella italiana.
+- Ricordo (10 min): la tua materia preferita e il perché.
+
+## Giorno 156 | L'università
+obiettivo: Parlare di studi superiori.
+breve: la fac, une licence, un master, une grande école, un stage.
+
+### Lezione
+#### Les diplômes
+| Diplôme | Durée |
+| **la licence** | 3 ans après le bac |
+| **le master** | 5 ans après le bac |
+| **le doctorat** | 8 ans après le bac |
+
+Ci sono **les universités** (**la fac**) e **les grandes écoles**, selettive: ci si entra con un **concours**.
+
+---
+#### Vocabulaire étudiant
+- **s'inscrire à la fac** · **un amphi** (aula magna) · **un cours magistral** · **les partiels** (esami parziali)
+- **une bourse** (borsa di studio) · **la résidence universitaire** · **un job étudiant**
+
+> **Une licence** in francese è la laurea triennale, non la «licenza» italiana.
+
+### Parole
+la fac = l'università, la facoltà [f] /la fak/
+l'université = l'università [f] /lüniversité/
+la licence = la laurea triennale [f] /la lisãs/
+le master = la laurea magistrale [m] /lë mastèr/
+le concours = il concorso [m] /lë kõkùr/
+l'amphi = l'aula magna [m] /lãfì/
+les partiels = gli esami intermedi [m] /le parsièl/
+la bourse = la borsa di studio [f] /la burs/
+la résidence universitaire = lo studentato [f] /la rezidãs üniversitèr/
+le droit = il diritto, giurisprudenza [m] /lë druà/
+la médecine = la medicina (studi) [f] /la medsìn/
+les lettres = le lettere (studi) [f] /le lètr/
+la gestion = la gestione, economia aziendale [f] /la jestiõ/
+se spécialiser = specializzarsi [v] /së spesializé/
+
+### Frasi
+Je fais des études de droit à la fac de Lyon. = Studio giurisprudenza all'università di Lione.
+Elle prépare un concours très difficile. = Prepara un concorso molto difficile.
+Il a obtenu une bourse. = Ha ottenuto una borsa di studio.
+Les partiels commencent en janvier. = Gli esami intermedi cominciano a gennaio.
+J'habite dans une résidence universitaire. = Abito in uno studentato.
+Après la licence, je voudrais faire un master. = Dopo la triennale vorrei fare la magistrale.
+Pour payer mes études, je travaille le soir. = Per pagarmi gli studi lavoro la sera.
+
+### Esercizi
+? La licence dure ___ ans. {trois | cinq | un} = La triennale dura tre anni.
+? «la borsa di studio» è… {la bourse | le sac | le concours}
+? On entre dans une grande école sur ___. {concours | partiels | amphi} = Si entra con un concorso.
+? Elle fait des études ___ médecine. {de | à | en la} = Studia medicina.
+> Scrivi «l'università» (parola familiare) → la fac = l'università
+~ Il veut se spécialiser en informatique. | Il veut se spécialiser en droit. = Vuole specializzarsi in diritto.
+@ J'ai arrêté la médecine pour étudier les lettres. → Che cosa studia ora? {lettere | medicina | diritto} = Ho lasciato medicina per studiare lettere.
+% Le cours a lieu dans l'amphi. = La lezione è in aula magna.
+? Mon frère est ___ fac depuis septembre. {à la | au | en} = Mio fratello è all'università da settembre.
+
+### Traduci
+Qu'est-ce que tu étudies ? | Tu étudies quoi ? = Che cosa studi?
+Je voudrais étudier le droit. = Vorrei studiare giurisprudenza.
+Elle a fini sa licence l'an dernier. = Ha finito la triennale l'anno scorso.
+Les examens sont difficiles. = Gli esami sono difficili.
+Il travaille pour payer son loyer. = Lavora per pagare l'affitto.
+Si j'avais une bourse, je partirais en France. = Se avessi una borsa di studio andrei in Francia.
+
+### Vivo
+- Parlato (20 min): presenta il tuo percorso di studi (vero o sognato).
+- Sito (10 min): guarda il sito di un'università francese e cerca un corso.
+
+## Giorno 157 | Il gerundio: en + -ant
+obiettivo: Dire «facendo», «mentre facevo».
+breve: en + radice di nous + -ant: en parlant, en finissant, en faisant.
+
+### Lezione
+#### Le gérondif
+Radice del «noi» presente + **-ant**:
+
+| | |
+| **nous parlons** | **en parlant** |
+| **nous finissons** | **en finissant** |
+| **nous faisons** | **en faisant** |
+
+Irregolari: **étant** (être), **ayant** (avoir), **sachant** (savoir).
+
+---
+#### Trois emplois
+- **Simultanéité** : **Il chante en se douchant.**
+- **Manière** : **On apprend en répétant.**
+- **Condition** : **En partant tôt, tu éviteras les bouchons.**
+
+> Il soggetto del gerundio deve essere lo stesso del verbo principale. **Tout en** sottolinea il contrasto: **tout en souriant**.
+
+### Parole
+le foot = il calcio (fam.) [m] /lë fut/
+en parlant = parlando [espr] /ã parlã/
+en faisant = facendo [espr] /ã fëzã/
+tout en = pur (facendo) [espr] /tu tã/
+sachant = sapendo [espr] /sashã/
+répéter à voix haute = ripetere ad alta voce [espr] /repeté a vuà ót/
+à voix haute = ad alta voce [espr] /a vuà ót/
+la méthode = il metodo [f] /la metòd/
+l'astuce = il trucco [f] /lastüs/
+retenir = ricordare, memorizzare [v] /rëtënìr/
+s'entraîner à = esercitarsi a [espr] /sãtrèné a/
+progresser = progredire [v] /progresé/
+les progrès = i progressi [m] /le progrè/
+efficace = efficace [agg] /efikàs/
+à la fois = allo stesso tempo [espr] /a la fuà/
+
+### Frasi
+J'apprends le français en regardant des films. = Imparo il francese guardando film.
+Elle est tombée en descendant l'escalier. = È caduta scendendo le scale.
+En travaillant un peu chaque jour, on progresse. = Lavorando un po' ogni giorno si progredisce.
+Il conduit en écoutant la radio. = Guida ascoltando la radio.
+Tout en souriant, elle a refusé. = Pur sorridendo, ha rifiutato.
+C'est une astuce efficace. = È un trucco efficace.
+Sachant cela, que feriez-vous ? | Sachant ça, que ferais-tu ? = Sapendo questo, che cosa fareste?
+
+### Esercizi
+? Il chante en ___. {travaillant | travaillé | travailler} = Canta lavorando.
+? nous finissons → en ___ {finissant | finant | finisant}
+? Gérondif de «faire» → {en faisant | en faissant | en fant}
+? Gérondif de «être» → {étant | êtant | soyant}
+? ___ partant tôt, tu arriveras à l'heure. {En | À | De} = Partendo presto arriverai in orario.
+> (gerundio) mentre mangio → en mangeant
+> (gerundio) bevendo → en buvant
+~ Je retiens les mots en les répétant. = Memorizzo le parole ripetendole.
+% Elle est partie en courant. = È scappata di corsa.
+
+### Traduci
+Je mange en regardant la télé. = Mangio guardando la tivù.
+Il s'est blessé en jouant au foot. = Si è ferito giocando a calcio.
+On apprend en faisant des erreurs. = Si impara sbagliando.
+En rentrant, j'ai acheté du pain. = Rientrando ho comprato il pane.
+Elle travaille tout en étudiant. = Lavora pur studiando.
+En sortant, ferme la porte. = Uscendo chiudi la porta.
+
+### Vivo
+- Parlato (20 min): come impari meglio? Rispondi con cinque gerundi.
+- Azione (10 min): fai una cosa e commentala: «En marchant, je…».
+
+## Giorno 158 | Imparare una lingua
+obiettivo: Parlare del tuo apprendimento.
+breve: la langue maternelle, l'accent, couramment, se débrouiller.
+
+### Lezione
+#### Les niveaux
+| Niveau | Ce qu'on sait faire |
+| **A1-A2** | se débrouiller dans les situations simples |
+| **B1** | raconter, donner son avis |
+| **B2** | débattre et comprendre presque tout |
+| **C1-C2** | s'exprimer couramment et avec nuances |
+
+---
+#### Pour parler de soi
+- **Je me débrouille en français.** Me la cavo.
+- **Je comprends mieux que je ne parle.**
+- **J'ai un petit accent.**
+- **Comment on prononce ce mot ?**
+- **J'ai un mot sur le bout de la langue.**
+
+> Il **B2** è l'obiettivo di questo corso: sei a buon punto.
+
+### Parole
+la langue maternelle = la lingua madre [f] /la lãg maternèl/
+couramment = correntemente [avv] /kuramã/
+se débrouiller = cavarsela [v] /së debrujé/
+l'accent = l'accento [m] /laksã/
+le niveau = il livello [m] /lë nivó/
+la prononciation = la pronuncia [f] /la pronõsiasiõ/
+prononcer = pronunciare [v] /pronõsé/
+le vocabulaire = il lessico [m] /lë vokabülèr/
+la grammaire = la grammatica [f] /la gramèr/
+traduire = tradurre [v] /tradüìr/
+la traduction = la traduzione [f] /la tradüksiõ/
+l'interlocuteur = l'interlocutore [m] /lẽterlokütör/
+natif = madrelingua [agg; femminile native] /natìf/
+le bout de la langue = la punta della lingua [m] /lë bu dë la lãg/
+
+### Frasi
+Je me débrouille assez bien. = Me la cavo abbastanza bene.
+Sa langue maternelle est l'arabe. = La sua lingua madre è l'arabo.
+Elle parle couramment trois langues. = Parla correntemente tre lingue.
+Comment prononce-t-on ce mot ? = Come si pronuncia questa parola?
+J'ai encore un accent italien. = Ho ancora un accento italiano.
+Il vaut mieux ne pas tout traduire. = È meglio non tradurre tutto.
+Parler avec un natif, c'est le plus efficace. = Parlare con un madrelingua è la cosa più efficace.
+
+### Esercizi
+? «cavarsela» è… {se débrouiller | se dépêcher | se débarrasser}
+? Elle parle anglais ___. {couramment | courant | couramente} = Parla inglese correntemente.
+? J'ai le mot sur le ___ de la langue. {bout | fond | début} = Ho la parola sulla punta della lingua.
+? «la pronuncia» è… {la prononciation | la pronostication | le prononcé}
+> Scrivi «tradurre» → traduire = tradurre
+~ Mon niveau est meilleur qu'avant. = Il mio livello è migliore di prima.
+@ Je comprends presque tout, mais je parle encore lentement. → Che cosa gli riesce meglio? {capire | parlare | scrivere} = Capisco quasi tutto, ma parlo ancora lentamente.
+% La grammaire française est difficile. = La grammatica francese è difficile.
+? Il apprend le vocabulaire ___ lisant. {en | à | de} = Impara le parole leggendo.
+
+### Traduci
+Je me débrouille en français. = Me la cavo in francese.
+Ma langue maternelle est l'italien. = La mia lingua madre è l'italiano.
+Pouvez-vous répéter ? Je ne comprends pas votre accent. = Può ripetere? Non capisco il suo accento.
+J'ai fait beaucoup de progrès. = Ho fatto molti progressi.
+Il faut que je travaille la prononciation. = Devo lavorare sulla pronuncia.
+Elle voudrait parler couramment. = Vorrebbe parlare correntemente.
+
+### Vivo
+- Riflessione (15 min): scrivi in francese che cosa ti riesce, che cosa no, che cosa farai.
+- Voce (15 min): registrati e confronta con la prima registrazione del corso.
+
+## Giorno 159 | Scopo: pour que, afin de
+obiettivo: Dire a che scopo si fa una cosa.
+breve: pour / afin de + infinito (stesso soggetto); pour que / afin que + subjonctif.
+
+### Lezione
+#### Même sujet → infinitif
+- **Je travaille pour gagner ma vie.**
+- **Elle se lève tôt afin de courir.**
+- **Il chuchote de peur de réveiller le bébé.**
+
+#### Sujets différents → subjonctif
+- **Je travaille pour que mes enfants soient heureux.**
+- **Parle plus fort, afin que tout le monde entende.**
+
+---
+#### Autres tournures
+| | |
+| **dans le but de** | allo scopo di |
+| **de façon à** | in modo da |
+| **histoire de** (fam.) | tanto per |
+| **pour ne pas** | per non |
+
+### Parole
+afin de = al fine di [espr] /afẽ dë/
+afin que = affinché [cong] /afẽ kë/
+dans le but de = allo scopo di [espr] /dã lë büt dë/
+de façon à = in modo da [espr] /dë fasõ a/
+de peur de = per paura di [espr] /dë pör dë/
+histoire de = tanto per (fam.) [espr] /istuàr dë/
+la façon = il modo [f] /la fasõ/
+gagner sa vie = guadagnarsi da vivere [espr] /ganhé sa vì/
+chuchoter = sussurrare [v] /shüshoté/
+réveiller = svegliare [v] /reveié/
+l'effort = lo sforzo [m] /lefòr/
+faire un effort = fare uno sforzo [espr] /fèr ẽ nefòr/
+la motivation = la motivazione [f] /la motivasiõ/
+poursuivre = perseguire, continuare [v] /pursüìvr/
+
+### Frasi
+J'étudie afin de trouver un meilleur travail. = Studio per trovare un lavoro migliore.
+Je parle lentement pour que tout le monde comprenne. = Parlo piano perché tutti capiscano.
+Il chuchote pour ne pas réveiller le bébé. = Sussurra per non svegliare il bambino.
+Sortons, histoire de prendre l'air. = Usciamo, tanto per prendere aria.
+Fais un effort ! = Fa' uno sforzo!
+Elle note tout de façon à ne rien oublier. = Annota tutto in modo da non dimenticare niente.
+Quelle est ta motivation ? = Qual è la tua motivazione?
+
+### Esercizi
+? Je lis pour ___ mon vocabulaire. {améliorer | améliore | améliorant} = Leggo per migliorare il lessico.
+? Je répète pour que tu ___. {retiennes | retiens | retenir} = Ripeto perché tu lo ricordi.
+? Il se dépêche ___ de rater le train. {de peur | afin | pour que} = Si sbriga per paura di perdere il treno.
+? Afin ___ tout soit prêt. {que | de | à} = Affinché tutto sia pronto.
+? Pour ___ oublier, j'écris. {ne pas | pas ne | non} = Per non dimenticare, scrivo.
+> Scrivi «lo sforzo» → l'effort = lo sforzo
+~ Il travaille beaucoup afin de gagner sa vie. = Lavora molto per guadagnarsi da vivere.
+% Je fais ça pour toi. = Lo faccio per te.
+? Parle plus fort pour que je ___ entendre. {puisse | peux | pourrai} = Parla più forte perché io possa sentire.
+
+### Traduci
+Je me lève tôt pour courir. = Mi alzo presto per correre.
+Il économise afin d'acheter une maison. = Risparmia per comprare una casa.
+J'écris pour que tu saches la vérité. = Scrivo perché tu sappia la verità.
+Elle parle bas pour ne pas déranger. = Parla sottovoce per non disturbare.
+Nous faisons un effort pour comprendre. | On fait un effort pour comprendre. = Facciamo uno sforzo per capire.
+Ils partent tôt afin qu'on puisse dîner ensemble. | Ils partent tôt pour qu'on puisse dîner ensemble. = Partono presto perché si possa cenare insieme.
+
+### Vivo
+- Parlato (20 min): «J'apprends le français pour… et pour que…»: la tua motivazione.
+- Scrittura (10 min): cinque obiettivi e i mezzi per raggiungerli.
+
+## Giorno 160 | Esami e risultati
+obiettivo: Parlare di esami, riuscite e fallimenti.
+breve: réviser, passer, réussir, rater. Passer ≠ superare.
+
+### Lezione
+#### Les verbes de l'examen
+| | |
+| **réviser** | ripassare |
+| **passer** un examen | **sostenere** un esame |
+| **réussir / avoir** | superare |
+| **rater / échouer à** | fallire |
+| **être reçu(e)** | essere promosso |
+| **recalé(e)** (fam.) | bocciato |
+
+> Il grande falso amico: **J'ai passé l'examen** vuol dire che l'hai **dato**, non che l'hai superato!
+
+---
+#### Le DELF
+Il diploma ufficiale di francese: **DELF B1, B2**. Quattro prove: **compréhension orale, compréhension écrite, production écrite, production orale**.
+
+### Parole
+oser = osare [v] /ozé/
+réviser = ripassare [v] /revizé/
+les révisions = il ripasso [f] /le revizìõ/
+échouer = fallire [v] /eshué/
+l'échec = il fallimento [m] /leshèk/
+la réussite = la riuscita, il successo [f] /la reüsìt/
+reçu = promosso [agg; femminile reçue] /rësü/
+recalé = bocciato (fam.) [agg; femminile recalée] /rëkalé/
+l'épreuve = la prova d'esame [f] /leprëv/
+la compréhension orale = la comprensione orale [f] /la kõpreãsiõ oràl/
+la production écrite = la produzione scritta [f] /la prodüksiõ ekrìt/
+le jury = la commissione [m] /lë jürì/
+stressé = stressato [agg] /stresé/
+paniquer = farsi prendere dal panico [v] /paniké/
+se concentrer = concentrarsi [v] /së kõsãtré/
+
+### Frasi
+Je passe le DELF en juin. = Do l'esame DELF a giugno.
+J'ai réussi mon examen ! = Ho superato l'esame!
+Il a échoué à l'épreuve écrite. = Non ha superato lo scritto.
+Il faut que je révise ce soir. = Stasera devo ripassare.
+Ne panique pas, concentre-toi. = Non farti prendere dal panico, concentrati.
+Elle est reçue avec mention. | Elle est reçue avec une bonne note. = È promossa con un bel voto.
+Un échec n'est pas la fin du monde. = Un fallimento non è la fine del mondo.
+
+### Esercizi
+? «J'ai passé un examen» significa… {ho dato un esame | ho superato un esame | ho saltato un esame}
+? «superare un esame» è… {réussir un examen | passer un examen | échouer à un examen}
+? Il contrario di «la réussite» è… {l'échec | l'épreuve | le jury}
+? Il faut que tu te ___. {concentres | concentre à | concentrer} = Devi concentrarti.
+> Scrivi «ripassare» → réviser = ripassare
+~ Les révisions commencent la semaine prochaine. = Il ripasso comincia la settimana prossima.
+@ Je n'ai pas eu mon permis : j'ai été recalé. → Com'è andata? {è stato bocciato | ha superato l'esame | non si è presentato} = Non ho preso la patente: mi hanno bocciato.
+% Je suis très stressé. = Sono molto stressato.
+? L'épreuve de compréhension ___ dure trente minutes. {orale | oral | orales} = La prova di comprensione orale dura trenta minuti.
+
+### Traduci
+J'ai un examen demain. = Domani ho un esame.
+Il a raté son examen. = Ha fallito l'esame.
+Nous avons révisé ensemble. | On a révisé ensemble. = Abbiamo ripassato insieme.
+Si tu révises, tu réussiras. = Se ripassi, ce la farai.
+Elle était tellement stressée qu'elle n'a pas dormi. = Era così stressata che non ha dormito.
+Je voudrais passer l'examen en juin. = Vorrei sostenere l'esame a giugno.
+
+### Vivo
+- Simulazione (25 min): cerca un esempio di prova DELF B1 in rete e fai la comprensione.
+- Parlato (5 min): racconta un esame andato bene o male.
+
+## Giorno 161 | Ripasso della settimana
+obiettivo: Seguire l'intervista a una studentessa.
+
+### Lettura | Lucia, étudiante à Montpellier | Lucia, studentessa a Montpellier
+Lucia est arrivée en France il y a un an pour faire un master. = Lucia è arrivata in Francia un anno fa per fare una magistrale.
+« Au début, je ne comprenais presque rien, raconte-t-elle. » = «All'inizio non capivo quasi niente, racconta.»
+« Les professeurs parlaient trop vite et j'avais peur qu'on me pose une question. » = «I professori parlavano troppo in fretta e avevo paura che mi facessero una domanda.»
+Alors elle s'est inscrite à un club de théâtre, histoire de parler. = Allora si è iscritta a un corso di teatro, tanto per parlare.
+C'est en jouant qu'elle a fait le plus de progrès. = È recitando che ha fatto più progressi.
+Elle a aussi trouvé un job dans une boulangerie afin de payer son loyer. = Ha anche trovato un lavoretto in una panetteria per pagare l'affitto.
+En juin, elle a réussi tous ses examens. = A giugno ha superato tutti gli esami.
+« Mon conseil ? N'attendez pas de parler parfaitement pour parler. » = «Il mio consiglio? Non aspettate di parlare alla perfezione per parlare.»
+
+### Domande
+? Perché è andata in Francia? {per una magistrale | per lavorare | per sposarsi}
+? Di che cosa aveva paura? {che le facessero domande | di perdersi | di non avere soldi}
+? Come ha fatto più progressi? {facendo teatro | studiando grammatica | guardando la tivù}
+? Qual è il suo consiglio? {parlare senza aspettare di essere perfetti | studiare di notte | leggere molto}
+
+### Traduci
+Au début, c'était difficile. = All'inizio era difficile.
+J'ai appris en parlant avec les gens. = Ho imparato parlando con la gente.
+Elle travaille pour que ses parents ne paient pas tout. | Elle travaille pour que ses parents ne payent pas tout. = Lavora perché i genitori non paghino tutto.
+Il faut oser parler. | Il faut parler. = Bisogna osare parlare.
+Nous avons réussi ! | On a réussi ! = Ce l'abbiamo fatta!
+
+### Vivo
+- Intervista (20 min): rispondi alle stesse domande come se fossi Lucia, poi come te stesso.
+- Scrittura (10 min): il tuo consiglio a chi comincia il francese.
