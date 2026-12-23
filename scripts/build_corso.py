@@ -224,7 +224,9 @@ FLESSIONI = {"belle": "beau", "belles": "beau", "bel": "beau", "bonne": "bon", "
 ELISIONI = {"l", "d", "j", "m", "t", "s", "c", "n", "qu"}
 NOMI_OK = {"marc", "julie", "paul", "marie", "luca", "marco", "anna", "léa", "hugo", "sophie",
            "claire", "louis", "filou", "rome", "milan", "paris", "lyon", "nantes", "naples",
-           "turin", "bologne", "genève", "bruxelles"}
+           "turin", "bologne", "genève", "bruxelles", "nice", "loire", "bretagne", "provence", "colmar",
+           "alsace", "anvers", "québec", "québécois", "montréal", "sénégal", "louvre", "seine", "eiffel",
+           "jura", "canada"}
 
 def gettoni(testo):
     testo = testo.lower().replace("’", "'")
