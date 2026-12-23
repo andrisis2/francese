@@ -1,0 +1,429 @@
+# Settimana 45 | Leggere la stampa
+
+## Giorno 309 | L'editoriale
+obiettivo: Riconoscere la tesi di un editoriale.
+breve: Un éditorial défend une opinion. Cherche la thèse, les arguments, le ton.
+
+### Lezione
+#### L'éditorial
+C'est un article qui **exprime la position d'un journal** ou de son directeur sur un sujet d'actualité.
+
+| Il faut repérer | Indices |
+| **la thèse** | souvent au début ou à la fin |
+| **les arguments** | **d'abord, de plus, en effet** |
+| **le ton** | indigné, ironique, inquiet, mesuré |
+| **la conclusion** | souvent un appel à agir |
+
+---
+#### Les marques d'opinion
+**Il est temps de…, On ne peut que regretter…, Force est d'admettre…, Comment accepter que… ?**
+
+> La **question rhétorique** (**Comment accepter que… ?**) est une arme fréquente : la réponse est évidente.
+
+### Parole
+complexe = complesso [agg] /kõpleks/
+l'éditorial = l'editoriale [m] /leditorial/
+l'éditorialiste = l'editorialista [m] /leditorialìst/
+indigné = indignato [agg; femminile indignée] /ẽdinhé/
+mesuré = misurato [agg; femminile mesurée] /mëzüré/
+le ton = il tono [m] /lë tõ/
+la prise de position = la presa di posizione [f] /la priz dë pozisiõ/
+rhétorique = retorico [agg] /retorìk/
+lancer un appel = lanciare un appello [espr] /lãsé ẽn apèl/
+il est temps de = è ora di [espr] /il è tã dë/
+on ne peut que = non si può che [espr] /õ në pö kë/
+s'indigner = indignarsi [v] /sẽdinhé/
+dénoncer = denunciare [v] /denõsé/
+la polémique = la polemica [f] /la polemìk/
+
+### Frasi
+L'éditorial dénonce l'inaction des autorités. = L'editoriale denuncia l'inerzia delle autorità.
+Il est temps d'agir. = È ora di agire.
+On ne peut que regretter cette décision. = Non si può che rimpiangere questa decisione.
+Le ton est à la fois ironique et inquiet. = Il tono è insieme ironico e preoccupato.
+Comment accepter une telle injustice ? = Come accettare una tale ingiustizia?
+La polémique dure depuis des semaines. = La polemica dura da settimane.
+L'auteur lance un appel aux élus. = L'autore lancia un appello agli eletti.
+
+### Esercizi
+? Un éditorial ___ une opinion. {défend | défendre | défendu} = Un editoriale difende un'opinione.
+? «è ora di» → {il est temps de | il est temps que de | c'est l'heure à}
+? Comment accepter ___ telle injustice ? {une | un | des} = Come accettare una simile ingiustizia?
+? «denunciare» → {dénoncer | renoncer | annoncer}
+? Il faut repérer ___ avant les détails. {la thèse | la tasse | la taille} = La tesi prima dei dettagli.
+> Scrivi «la polemica» → la polémique = la polemica
+~ Le journal prend clairement position. = Il giornale prende chiaramente posizione.
+@ « Comment fermer les yeux plus longtemps ? » → Che figura è? {una domanda retorica | una domanda vera | un ordine} = Come continuare a chiudere gli occhi?
+% On ne peut pas rester indifférent. = Non si può restare indifferenti.
+? Le ton de l'article est ___. {mesuré | mesurée | mesure} = Il tono è misurato.
+
+### Traduci
+Cet article critique le gouvernement. = Questo articolo critica il governo.
+L'auteur est très inquiet. = L'autore è molto preoccupato.
+Il faut lire entre les lignes. = Bisogna leggere tra le righe.
+Je ne suis pas d'accord avec sa conclusion. = Non sono d'accordo con la sua conclusione.
+Il me semble qu'il exagère un peu. = Mi sembra che esageri un po'.
+La question est plus complexe. | La question est plus difficile que ça. = La questione è più complessa.
+
+### Vivo
+- Stampa (25 min): leggi un editoriale francese: tesi in una frase, due argomenti, tono.
+- Parlato (5 min): presentalo.
+
+## Giorno 310 | Il reportage
+obiettivo: Seguire un reportage sul campo.
+breve: sur place, un témoin, décrire, rapporter, le terrain.
+
+### Lezione
+#### Sur le terrain
+Le **reportage** **raconte et décrit** ce que le journaliste a vu et entendu. Il mêle **description, témoignages** et **chiffres**.
+
+| | |
+| **sur place** | sul posto |
+| **un envoyé spécial** | inviato speciale |
+| **des témoignages** | testimonianze |
+| **la citation** | citazione fra « guillemets » |
+
+---
+#### Temps du récit
+Présent de narration (**Il arrive, il ouvre la porte…**) pour rendre la scène vivante ; passé composé et imparfait pour le contexte.
+
+### Parole
+sur place = sul posto [espr] /sür plas/
+l'envoyé spécial = l'inviato speciale [m] /lãvuaié spesiàl/
+sur le terrain = sul campo [espr] /sür lë terẽ/
+le terrain = il terreno, il campo [m] /lë terẽ/
+la citation = la citazione [f] /la sitasiõ/
+les guillemets = le virgolette [m] /le ghijmè/
+raconter de l'intérieur = raccontare dall'interno [espr] /rakõté dë lẽteriör/
+l'ambiance = l'atmosfera [f] /lãbiãs/
+assister à = assistere a [espr] /asisté a/
+rapporter des faits = riportare fatti [espr] /raporté de fè/
+l'envie de partir = la voglia di andarsene [f] /lãvì dë partìr/
+le quartier général = il quartier generale [m] /lë kartié jeneràl/
+
+### Frasi
+Notre envoyé spécial est sur place. = Il nostro inviato è sul posto.
+Sur le terrain, la situation est calme. = Sul campo la situazione è calma.
+Il y a une ambiance particulière dans le village. = In paese c'è un'atmosfera particolare.
+Les habitants rapportent des faits précis. = Gli abitanti riferiscono fatti precisi.
+J'ai assisté à toute la scène. = Ho assistito a tutta la scena.
+La citation est entre guillemets. = La citazione è tra virgolette.
+Il circule beaucoup de rumeurs. = Girano molte voci.
+
+### Esercizi
+? Le reporter travaille sur le ___. {terrain | terrasse | terme} = Sul campo.
+? «le virgolette» → {les guillemets | les virgules | les guêtres}
+? Il a ___ à la réunion. {assisté | assistée | assister} = Ha assistito alla riunione.
+? «inviato speciale» → {envoyé spécial | envoi spécial | employé spécial}
+? Une ___ n'est pas toujours vraie. {rumeur | rumeurs | rumination} = Una voce non è sempre vera.
+> Scrivi «l'atmosfera» → l'ambiance = l'atmosfera
+~ Le journaliste décrit la scène au présent. = Il giornalista descrive la scena al presente.
+@ Nous sommes à quelques mètres de la scène, et l'émotion est forte. → Dove si trova il giornalista? {sul posto | in redazione | a casa} = Siamo a pochi metri, l'emozione è forte.
+% Nous avons interrogé plusieurs témoins. = Abbiamo interrogato diversi testimoni.
+? Elle raconte ___ qu'elle a vu. {ce | ça | ceci est} = Racconta ciò che ha visto.
+
+### Traduci
+Le journaliste est arrivé à midi. = Il giornalista è arrivato a mezzogiorno.
+Les gens ne veulent pas parler. = La gente non vuole parlare.
+Il y avait beaucoup de bruit dans la rue. = C'era molto rumore in strada.
+Une femme a tout vu depuis sa fenêtre. = Una donna ha visto tutto dalla finestra.
+Personne ne sait ce qui s'est passé. = Nessuno sa che cosa è successo.
+On a attendu pendant des heures. = Abbiamo aspettato per ore.
+
+### Vivo
+- Reportage (25 min): descrivi il tuo mercato o la tua piazza al presente, con due testimonianze.
+- Ascolto (5 min): un reportage radio breve.
+
+## Giorno 311 | Il punto di vista dell'autore
+obiettivo: Capire che cosa pensa davvero chi scrive.
+breve: les indices d'opinion, l'adjectif, le conditionnel, les guillemets ironiques.
+
+### Lezione
+#### Repérer la subjectivité
+| Indice | Exemple |
+| **adjectif / adverbe** | **une décision catastrophique** |
+| **guillemets** | **leur « réforme »** (ironie) |
+| **conditionnel** | **il aurait menti** (doute) |
+| **verbe** | **il prétend** (≠ **il explique**) |
+| **comparaison** | **comme un château de cartes** |
+
+---
+#### Le verbe fait tout
+**dire** (neutre), **affirmer, prétendre** (on en doute), **reconnaître** (l'autre admet), **marteler** (répéter avec force).
+
+> Un même fait peut sembler positif ou négatif selon les mots choisis.
+
+### Parole
+la situation = la situazione [f] /la sitüasiõ/
+la subjectivité = la soggettività [f] /la sübjektivité/
+objectif = oggettivo [agg; femminile objective] /objektìf/
+subjectif = soggettivo [agg; femminile subjective] /sübjektìf/
+marteler = martellare, ripetere con forza [v] /martëlé/
+catastrophique = catastrofico [agg] /katastrofìk/
+défavorable = sfavorevole [agg] /defavoràbl/
+le parti pris = il partito preso, il pregiudizio [m] /lë partì pri/
+à charge = a carico [espr] /a sharj/
+à décharge = a discarico [espr] /a desharj/
+nuancé = sfumato [agg; femminile nuancée] /nüãsé/
+neutre = neutro [agg] /nötr/
+l'implicite = l'implicito [m] /lẽplisìt/
+
+### Frasi
+L'auteur affirme que tout va bien. = L'autore afferma che va tutto bene.
+Il prétend avoir tout prévu. = Sostiene di aver previsto tutto.
+La formule est volontairement ironique. = La formula è volutamente ironica.
+Son jugement est très nuancé. = Il suo giudizio è molto sfumato.
+L'article semble neutre, mais il ne l'est pas. = L'articolo pare neutro ma non lo è.
+Ce mot a une connotation défavorable. | Ce mot a un sens négatif. = La parola ha un senso negativo.
+Il y a un parti pris évident. = C'è un evidente partito preso.
+
+### Esercizi
+? «il prétend» → {sostiene (con dubbio) | afferma con certezza | tace}
+? Des guillemets peuvent marquer ___. {l'ironie | la géographie | la ponctuation finale} = L'ironia.
+? Il est resté très ___ dans sa réponse. {neutre | neutraliser | neutralité} = Neutrale.
+? Contraire de «objectif» → {subjectif | objectionnel | sujet}
+? «affermare» → {affirmer | affiner | affamer}
+> Scrivi «il pregiudizio» (partito preso) → le parti pris = il partito preso
+~ Le choix des verbes révèle l'opinion. = La scelta dei verbi rivela l'opinione.
+@ La « nouvelle » réforme n'apporte absolument rien de nouveau. → Tono? {ironico e critico | entusiasta | neutro} = La «nuova» riforma non porta nulla di nuovo.
+% Il faut lire avec un esprit critique. = Bisogna leggere con spirito critico.
+? Il ___ sans cesse le même message. {martèle | martele | martelle} = Martella con lo stesso messaggio.
+
+### Traduci
+Cette phrase est très ironique. = Questa frase è molto ironica.
+Je crois que l'auteur est contre. = Credo che l'autore sia contrario.
+Il ne le dit pas directement. = Non lo dice direttamente.
+Les mots choisis sont importants. = Le parole scelte sono importanti.
+Selon lui, la situation est grave. | D'après lui, la situation est grave. = Secondo lui la situazione è grave.
+Qu'est-ce que l'auteur veut dire ? = Che cosa vuole dire l'autore?
+
+### Vivo
+- Analisi (25 min): due articoli sullo stesso fatto: quali parole cambiano?
+- Parlato (5 min): il punto di vista di ciascuno.
+
+## Giorno 312 | Lessico astratto
+obiettivo: Padroneggiare i nomi delle idee.
+breve: l'enjeu, l'essor, le bien-fondé, la portée, l'ampleur.
+
+### Lezione
+#### Les mots des idées
+| Mot | Sens |
+| **l'enjeu** | la posta in gioco |
+| **la portée** | la portata |
+| **l'ampleur** | l'ampiezza |
+| **le bien-fondé** | la fondatezza |
+| **l'atout** | il punto di forza |
+| **la faille** | la falla |
+| **le levier** | la leva |
+
+---
+#### Collocations
+**Mesurer l'ampleur, relever les enjeux, contester le bien-fondé, actionner un levier.**
+
+> I nomi astratti vanno imparati in coppia con il verbo giusto.
+
+### Parole
+l'enjeu = la posta in gioco [m] /lãjö/
+la portée = la portata [f] /la porté/
+l'ampleur = l'ampiezza [f] /lãplör/
+le bien-fondé = la fondatezza [m] /lë biẽ fõdé/
+l'atout = il punto di forza [m] /latù/
+le levier = la leva [m] /lë lëvié/
+mesurer = misurare [v] /mëzüré/
+contester = contestare [v] /kõtèsté/
+relever = sollevare, raccogliere [v] /rëlëvé/
+actionner = azionare [v] /aksioné/
+la prise de conscience = la presa di coscienza [f] /la priz dë kõsiãs/
+le clivage = la divisione, la spaccatura [m] /lë klivàj/
+le consensus = il consenso (accordo generale) [m] /lë kõsãsüs/
+la mutation = il mutamento [f] /la mütasiõ/
+
+### Frasi
+L'enjeu est considérable. = La posta in gioco è alta.
+On mesure mal l'ampleur du problème. = Si misura male l'ampiezza del problema.
+La portée de cette décision est grande. = La portata della decisione è grande.
+La formation est un levier important. = La formazione è una leva importante.
+Il y a un clivage entre les générations. = C'è una spaccatura tra le generazioni.
+On observe une prise de conscience. = Si nota una presa di coscienza.
+La société est en pleine mutation. = La società è in pieno mutamento.
+
+### Esercizi
+? «la posta in gioco» → {l'enjeu | l'enjambement | l'enjouement}
+? Il faut ___ l'ampleur du phénomène. {mesurer | mesuré | mesure de} = Misurare l'ampiezza.
+? «fondatezza» → {le bien-fondé | le bien-être | le fond des biens}
+? «il punto di forza» → {l'atout | l'attaque | l'attente}
+? La société est en pleine ___. {mutation | mutilation | mutisme} = In piena trasformazione.
+> Scrivi «il consenso» (accordo) → le consensus = il consenso
+~ Plusieurs spécialistes contestent le bien-fondé de la mesure. | Des experts contestent cette mesure. = Diversi esperti contestano la fondatezza della misura.
+@ Il n'y a aucun consensus sur la question. → Che cosa significa? {non c'è accordo | tutti sono d'accordo | nessuno ne parla} = Sulla questione non c'è consenso.
+% C'est un atout pour l'entreprise. = È un punto di forza per l'impresa.
+? Cette réforme a une grande ___. {portée | portière | porche} = Ha una grande portata.
+
+### Traduci
+C'est une question très importante. = È una questione importantissima.
+Les conséquences sont difficiles à prévoir. = Le conseguenze sono difficili da prevedere.
+Les gens prennent conscience du problème. = La gente prende coscienza del problema.
+Il y a des opinions très différentes. = Ci sono opinioni molto diverse.
+C'est un point fort de la région. = È un punto di forza della regione.
+On peut agir de plusieurs façons. = Si può agire in diversi modi.
+
+### Vivo
+- Lessico (20 min): dieci frasi con verbo + nome astratto.
+- Lettura (10 min): un testo di opinione: segna i nomi astratti.
+
+## Giorno 313 | La sintesi
+obiettivo: Fondere più documenti in un solo testo neutro.
+breve: Deux documents, une seule idée par paragraphe, sans donner son avis.
+
+### Lezione
+#### La méthode
+1. **Lire tous les documents** et noter les **idées communes** et les **divergences**.
+2. Construire un **plan** (pas document par document !).
+3. Écrire une **introduction** (thème, problème), un **développement** regroupant les idées, une **conclusion** brève.
+4. **Ne pas** donner son avis.
+
+---
+#### Formules
+**Les deux documents s'accordent sur…, En revanche, ils divergent sur…, Le premier souligne…, tandis que le second…**
+
+### Parole
+la page = la pagina [f] /la paj/
+le corpus = l'insieme di testi [m] /lë korpüs/
+converger = convergere [v] /kõvèrjé/
+diverger = divergere [v] /divèrjé/
+s'accorder sur = concordare su [espr] /sakordé sür/
+la divergence = la divergenza [f] /la divèrjãs/
+la convergence = la convergenza [f] /la kõvèrjãs/
+regrouper = raggruppare [v] /rëgrupé/
+citer = citare [v] /sité/
+synthétiser = sintetizzare [v] /sẽtetizé/
+articuler les idées = collegare le idee [espr] /artikülé lez idé/
+neutre et objectif = neutro e oggettivo [espr] /nötr é objektìf/
+au fil du texte = lungo il testo [espr] /o fil dü tekst/
+la problématique commune = il tema comune [f] /la problematìk komün/
+l'axe = l'asse, la direttrice [m] /lax/
+
+### Frasi
+Les deux documents s'accordent sur un point. = I due documenti concordano su un punto.
+En revanche, ils divergent sur la solution. = Invece divergono sulla soluzione.
+Il faut regrouper les idées par thème. = Bisogna raggruppare le idee per tema.
+Ne citez pas trop longuement. = Non citate troppo a lungo.
+La synthèse doit rester neutre. = La sintesi deve restare neutra.
+Trois axes se dégagent de ce corpus. = Da questo insieme emergono tre direttrici.
+Le plan doit être clair. = Il piano deve essere chiaro.
+
+### Esercizi
+? Nella sintesi si dà il proprio parere? {no | sì, all'inizio | sì, sempre}
+? Les deux textes ___ sur un point. {s'accordent | s'accorde | accordent se} = I due testi concordano.
+? «la divergenza» → {la divergence | la diversion | la diligence}
+? Il faut ___ les idées par thème. {regrouper | regroupé | regroupement} = Raggruppare le idee.
+? «sintetizzare» → {synthétiser | synthèse faire | synchroniser}
+> Scrivi «l'asse (tematico)» → l'axe = l'asse
+~ Le premier souligne le coût, tandis que le second parle des bienfaits. = Il primo sottolinea il costo, il secondo i benefici.
+@ On ne recopie pas les phrases du texte, on les reformule. → Regola? {riformulare, non copiare | copiare | tradurre alla lettera} = Non si ricopiano le frasi, si riformulano.
+% Comparez les deux points de vue. = Confrontate i due punti di vista.
+? La conclusion doit être ___. {brève | bref | brèves} = La conclusione dev'essere breve.
+
+### Traduci
+Les deux textes parlent du même sujet. = I due testi parlano dello stesso argomento.
+Ils ne sont pas d'accord sur la solution. = Non sono d'accordo sulla soluzione.
+Le premier est plus optimiste que le second. = Il primo è più ottimista del secondo.
+Je dois écrire un résumé de deux pages. = Devo scrivere un riassunto di due pagine.
+Il ne faut pas donner son avis. = Non bisogna dare il proprio parere.
+Voici les trois idées principales. = Ecco le tre idee principali.
+
+### Vivo
+- Sintesi (30 min): due brevi testi sullo stesso tema: scrivi 150 parole neutre.
+
+## Giorno 314 | L'intervista radiofonica
+obiettivo: Seguire un dibattito alla radio con più voci.
+breve: un invité, un animateur, prendre la parole, intervenir en direct.
+
+### Lezione
+#### Écouter à plusieurs voix
+Dans un débat radio : un **animateur**, plusieurs **invités**, parfois un **auditeur** au téléphone.
+
+| On écoute | Pour |
+| **le début** | le sujet et les intervenants |
+| **les relances** de l'animateur | les changements de thème |
+| **les mots comme « mais », « pourtant »** | les désaccords |
+
+---
+#### Signaux oraux
+**Alors justement…, Pour revenir à…, Je voudrais ajouter…, Permettez…**
+
+### Parole
+l'auditeur = l'ascoltatore [m] /loditör/
+à l'antenne = in onda [espr] /a lãtèn/
+la relance = il rilancio (domanda di ripresa) [f] /la rëlãs/
+relancer = rilanciare [v] /rëlãsé/
+pour revenir à = per tornare a [espr] /pur rëvënìr a/
+s'exprimer librement = esprimersi liberamente [espr] /seksprimé librëmã/
+le micro-trottoir = le interviste per strada [m] /lë micró trotuàr/
+en désaccord = in disaccordo [espr] /ã dezakòr/
+d'un autre côté = d'altra parte [espr] /dẽ notr koté/
+l'intervention = l'intervento [f] /lẽtervãsiõ/
+se chevaucher = sovrapporsi (voci) [v] /së shëvoshé/
+
+### Frasi
+Notre invité est chercheur en sociologie. | Notre invité est chercheur. = Il nostro ospite è un ricercatore.
+Les auditeurs peuvent appeler. = Gli ascoltatori possono chiamare.
+Nous sommes à l'antenne dans une minute. | On est à l'antenne dans une minute. = Siamo in onda tra un minuto.
+Pour revenir à votre question, oui. = Per tornare alla sua domanda, sì.
+Justement, c'est là que je ne suis pas d'accord. = Appunto, è qui che non sono d'accordo.
+Les voix se chevauchent. = Le voci si sovrappongono.
+Je vous ai entendu tout à l'heure. = L'ho sentito poco fa.
+
+### Esercizi
+? «in onda» → {à l'antenne | en onde seule | à la vague}
+? L'animateur ___ la discussion. {relance | relance à | relancer} = Il conduttore rilancia.
+? Pour ___ à votre question… {revenir | revenu | reviens} = Per tornare alla sua domanda…
+? «l'ascoltatore» → {l'auditeur | l'écouteur | l'audition}
+? Nous sommes en ___ avec lui. {désaccord | désordre | désir} = Siamo in disaccordo.
+> Scrivi «l'ospite» (invitato) → l'invité = l'ospite
+~ Laissez notre invité terminer. = Lasciate finire il nostro ospite.
+@ Merci à tous nos auditeurs, et à demain même heure. → Quando si dice? {alla fine della trasmissione | all'inizio | a metà} = Grazie ai nostri ascoltatori, a domani alla stessa ora.
+% Nous avons une question d'un auditeur. = Abbiamo una domanda di un ascoltatore.
+? Il faut écouter les ___ du présentateur. {relances | relâches | relais de course} = I rilanci.
+
+### Traduci
+Je voudrais poser une question à votre invité. = Vorrei fare una domanda al vostro ospite.
+Pouvez-vous répéter, s'il vous plaît ? = Può ripetere, per favore?
+Nous écoutons cette émission chaque matin. | On écoute cette émission chaque matin. = Ascoltiamo la trasmissione ogni mattina.
+Ils parlent tous en même temps. = Parlano tutti insieme.
+Vous avez dit tout à l'heure le contraire. = Poco fa ha detto il contrario.
+C'est un débat très animé. | C'est un débat très vif. = È un dibattito molto vivace.
+
+### Vivo
+- Radio (25 min): ascolta un dibattito francese: chi è d'accordo con chi?
+- Parlato (5 min): interpreta l'animatore.
+
+## Giorno 315 | Ripasso della settimana
+obiettivo: Leggere un editoriale e riconoscere tono e tesi.
+
+### Lettura | Pourquoi nous ne lisons plus lentement | Perché non leggiamo più lentamente
+Force est de constater que nous lisons vite, trop vite. = Bisogna riconoscere che leggiamo in fretta, troppo in fretta.
+Les titres nous suffisent, les résumés nous rassurent, et le reste attend. = I titoli ci bastano, i riassunti ci rassicurano, e il resto aspetta.
+Certes, l'information n'a jamais été aussi accessible ; mais à quel prix ? = Certo, l'informazione non è mai stata così accessibile; ma a che prezzo?
+Une lecture rapide peut donner l'illusion de tout savoir. = Una lettura veloce può dare l'illusione di sapere tutto.
+Or comprendre demande du temps, du silence et parfois du doute. = Ora capire richiede tempo, silenzio e a volte dubbio.
+Il est temps de redonner sa place à la lecture lente. = È ora di ridare il suo posto alla lettura lenta.
+Comment peut-on juger ce qu'on a à peine parcouru ? = Come si può giudicare ciò che si è appena scorso?
+Un article par jour, lu jusqu'à la fin, serait déjà une belle résistance. = Un articolo al giorno, letto fino in fondo, sarebbe già una bella resistenza.
+
+### Domande
+? Qual è la tesi? {bisogna tornare a leggere lentamente | leggere velocemente è meglio | l'informazione è inutile}
+? Che cosa richiede il capire? {tempo, silenzio e dubbio | velocità | molti titoli}
+? Che cosa propone? {un articolo al giorno letto per intero | smettere di leggere | leggere solo riassunti}
+? «Comment peut-on juger…?» è… {una domanda retorica | un ordine | una citazione}
+
+### Traduci
+Nous lisons trop vite. | On lit trop vite. = Leggiamo troppo in fretta.
+L'information est partout. = L'informazione è ovunque.
+Il faut du temps pour comprendre. = Ci vuole tempo per capire.
+Je voudrais lire un article par jour. = Vorrei leggere un articolo al giorno.
+Ce n'est pas si difficile. = Non è così difficile.
+
+### Vivo
+- Scrittura (25 min): rispondi all'autore con un breve editoriale.
+- Parlato (5 min): leggilo come un oratore.

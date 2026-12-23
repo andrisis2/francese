@@ -1,0 +1,437 @@
+# Settimana 48 | Errori da italiani
+
+## Giorno 330 | Falsi amici avanzati
+obiettivo: Sistemare le trappole di livello alto.
+breve: achever ≠ acchiappare, réaliser = accorgersi o realizzare, sensible ≠ sensato.
+
+### Lezione
+#### Les pièges de haut niveau
+| Français | Significa | Non |
+| **achever** | terminare, finire | acciuffare |
+| **sensible** | sensibile | sensato (**sensé**) |
+| **actuel** | attuale | effettivo (**réel**) |
+| **éventuel** | possibile | finale |
+| **la déception** | delusione | inganno (**tromperie**) |
+| **confus** | confuso, imbarazzato | |
+| **le sentiment** | sentimento o impressione | |
+
+---
+#### Et encore
+**Réaliser** = sia realizzare sia rendersi conto ; **décevoir** = deludere ; **prétendre** = sostenere ; **ignorer** = non sapere o ignorare.
+
+> Ritorna alla sezione «Falsi amici» dell'app per il catalogo completo.
+
+### Parole
+sensé = sensato [agg; femminile sensée] /sãsé/
+décevoir = deludere [v] /desëvuàr/
+réel = reale, effettivo [agg; femminile réelle] /reèl/
+éventuel = eventuale [agg; femminile éventuelle] /evãtüèl/
+confus (imbarazzato) = imbarazzato, confuso [agg; femminile confuse] /kõfü/
+réaliser = rendersi conto, realizzare [v] /realizé/
+la trompe = la proboscide [f] /la trõp/
+altérer = alterare [v] /alteré/
+le préjudice = il danno [m] /lë prejüdìs/
+s'attarder = trattenersi, indugiare [v] /satardé/
+
+### Frasi
+Je suis très déçu de ce résultat. = Sono molto deluso dal risultato.
+C'est une idée sensée. = È un'idea sensata.
+Il y a un danger réel. = C'è un pericolo effettivo.
+Elle ignore tout de cette affaire. = Non sa nulla della faccenda.
+J'ai le sentiment qu'il ment. = Ho l'impressione che menta.
+Je viens de réaliser mon erreur. = Mi sono appena reso conto dell'errore.
+Il a causé un préjudice important. = Ha causato un danno notevole.
+
+### Esercizi
+? «sensato» → {sensé | sensible | sensationnel}
+? «delusione» → {déception | tromperie | décevant de soi}
+? Il ___ complètement la vérité. {ignore | ignorer | ignorant} = Ignora la verità.
+? «danno» (giuridico) → {préjudice | préjugé | présage}
+? J'ai le ___ qu'elle est fâchée. {sentiment | sensation de rien | sentier} = Ho l'impressione che sia arrabbiata.
+> Scrivi «deludere» → décevoir = deludere
+~ Ne me décevez pas. = Non deludetemi.
+@ Je suis confus, je vous ai pris pour quelqu'un d'autre. → Come si sente? {imbarazzato | contento | arrabbiato} = Sono mortificato, l'ho scambiata per un altro.
+% La situation réelle est différente. = La situazione effettiva è diversa.
+? Il faut rester ___ dans ses choix. {sensé | sensible à | sensationnellement} = Bisogna restare sensati.
+
+### Traduci
+Ce film m'a beaucoup déçu. = Questo film mi ha molto deluso.
+Elle est très sensible aux critiques. = È molto sensibile alle critiche.
+C'est une réponse intelligente. | C'est une réponse sensée. = È una risposta sensata.
+Je n'avais pas réalisé. = Non mi ero reso conto.
+Nous ignorons la raison. | On ignore la raison. = Non conosciamo la ragione.
+C'est un problème actuel. = È un problema attuale.
+
+### Vivo
+- Falsi amici (25 min): venti coppie nell'app, poi una frase per ognuna.
+- Racconto (5 min): un equivoco causato da un falso amico.
+
+## Giorno 331 | Ausiliari: dove italiano e francese divergono
+obiettivo: Scegliere «avoir» o «être» come un francese.
+breve: j'ai couru, j'ai voyagé, je suis né; il a changé / il est changé.
+
+### Lezione
+#### Les cas piégeux
+| Italiano | Francese |
+| sono corso | **j'ai couru** |
+| sono stato | **j'ai été** |
+| è piovuto | **il a plu** |
+| sono cresciuto | **j'ai grandi** |
+| sono servito | **j'ai servi** |
+| è successo | **c'est arrivé** |
+| mi sono lavato | **je me suis lavé** |
+
+---
+#### Deux valeurs
+- **Il a changé** (ha cambiato) / **il est changé** (è cambiato, ora è diverso)
+- **J'ai monté la valise** / **Je suis monté**
+
+> Regola : **être** solo con pronominali e con il piccolo gruppo dei verbi di movimento e di stato ; il resto **avoir**.
+
+### Parole
+il a plu = è piovuto [espr] /il a plü/
+j'ai grandi = sono cresciuto [espr] /je grãdì/
+j'ai couru = sono corso [espr] /je kurü/
+il a fallu = è stato necessario [espr] /il a falü/
+ça a coûté = è costato [espr] /sa a kuté/
+il a disparu = è sparito [espr] /il a disparü/
+il a apparu = è apparso (atto) [espr] /il a aparü/
+descendre la valise = portare giù la valigia [espr] /desãdr la valìz/
+monter la valise = portare su la valigia [espr] /mõté la valìz/
+sortir le chien = portare fuori il cane [espr] /sortìr lë shiẽ/
+rentrer la voiture = mettere dentro la macchina [espr] /rãtré la vuatür/
+l'auxiliaire = l'ausiliare [m] /loksiliér/
+transitif = transitivo [agg; femminile transitive] /trãzitìf/
+intransitif = intransitivo [agg; femminile intransitive] /ẽtrãzitìf/
+
+### Frasi
+Hier, il a plu toute la journée. = Ieri è piovuto tutto il giorno.
+J'ai couru pour attraper le bus. = Sono corso per prendere l'autobus.
+J'ai grandi dans un village. = Sono cresciuto in un paese.
+Il a disparu sans prévenir. = È sparito senza avvisare.
+J'ai sorti le chien. = Ho portato fuori il cane.
+Elle est sortie avec ses amis. = È uscita con gli amici.
+Ce voyage a coûté très cher. = Questo viaggio è costato carissimo.
+
+### Esercizi
+? J'___ couru jusqu'à la gare. {ai | suis | es} = Sono corso fino alla stazione.
+? Il ___ plu toute la nuit. {a | est | ont} = È piovuto tutta la notte.
+? Elle ___ sortie hier soir. {est | a | ont} = È uscita ieri sera.
+? J'___ sorti la poubelle. {ai | suis | es} = Ho portato fuori la spazzatura.
+? Nous ___ grandi à la campagne. | {avons | sommes | ont} = Siamo cresciuti in campagna.
+> (passé composé) Sono stato a Lione → j'ai été à Lyon
+> (passé composé) È successo → c'est arrivé
+~ Tu as monté les courses ? = Hai portato su la spesa?
+@ Il a changé de travail. / Il est changé. → La prima frase? {ha cambiato lavoro | è diverso ora | è partito} = Ha cambiato lavoro.
+% Ça a coûté combien ? = Quanto è costato?
+? Il ___ fallu attendre. {a | est | avait à} = È stato necessario aspettare.
+
+### Traduci
+Je suis né à Milan. = Sono nato a Milano.
+Nous avons voyagé pendant une semaine. | On a voyagé pendant une semaine. = Abbiamo viaggiato per una settimana.
+Elle est montée au troisième étage. = È salita al terzo piano.
+J'ai monté les bagages. = Ho portato su i bagagli.
+Qu'est-ce qui s'est passé ? = Che cosa è successo?
+Il a beaucoup changé depuis. = Da allora è cambiato molto.
+
+### Vivo
+- Parlato (25 min): venti frasi su ieri con il giusto ausiliare.
+- Palestra (5 min): esercizi sull'ausiliare.
+
+## Giorno 332 | Preposizioni traditrici
+obiettivo: Evitare il calco dall'italiano.
+breve: penser à, s'intéresser à, dépendre de, remercier de, rêver de, se marier avec.
+
+### Lezione
+#### Les différences avec l'italien
+| Italiano | Francese |
+| dipendere da | **dépendre de** |
+| sposarsi con | **se marier avec** |
+| partecipare a | **participer à** |
+| ringraziare per | **remercier de / pour** |
+| essere soddisfatto di | **être satisfait de** |
+| interessato a | **intéressé par** |
+| in estate | **en été** |
+| al mare | **à la mer** |
+
+---
+#### Lieux
+**chez** (da una persona), **à** (luogo), **en** (paese femminile), **au** (maschile), **aux** (plurale).
+
+### Parole
+dépendre de = dipendere da [espr] /depãdr dë/
+participer à = partecipare a [espr] /partisipé a/
+être intéressé par = essere interessato a [espr] /ètr ẽterèsé par/
+être satisfait de = essere soddisfatto di [espr] /ètr satisfè dë/
+satisfait = soddisfatto [agg; femminile satisfaite] /satisfè/
+fier de = orgoglioso di [espr] /fièr dë/
+content de = contento di [espr] /kõtã dë/
+capable de = capace di [espr] /kapàbl dë/
+prêt à = pronto a [espr] /prè a/
+différent de = diverso da [espr] /diferã dë/
+habitué à = abituato a [espr] /abitüé a/
+doué pour = portato per [espr] /dué pur/
+accro à = dipendente da [espr] /akró a/
+
+### Frasi
+Ça dépend de toi. = Dipende da te.
+Elle participe à un concours. = Partecipa a un concorso.
+Je suis intéressé par l'histoire. = Mi interessa la storia.
+Il est fier de ses enfants. = È orgoglioso dei figli.
+Je ne suis pas habitué à la chaleur. = Non sono abituato al caldo.
+Elle est douée pour les langues. = È portata per le lingue.
+Il est différent de son frère. = È diverso dal fratello.
+
+### Esercizi
+? Ça dépend ___ temps. {du | au | par} = Dipende dal tempo.
+? Il participe ___ un projet. {à | de | par} = Partecipa a un progetto.
+? Je suis satisfait ___ mon travail. {de | à | par} = Sono soddisfatto del mio lavoro.
+? Elle est douée ___ la musique. {pour | à | de} = È portata per la musica.
+? «dipendente da» → {accro à | accroché de | acte à}
+? Je vais ___ mes parents. {chez | à | en} = Vado dai miei.
+> Scrivi «orgoglioso di» → fier de = orgoglioso di
+~ Je suis prêt à partir. = Sono pronto a partire.
+@ Il est intéressé par ce poste. → Che cosa gli interessa? {un posto di lavoro | un piatto | un film} = È interessato a quel posto.
+% C'est différent de ce que je pensais. = È diverso da come pensavo.
+? J'habite ___ Italie. {en | au | à} = Vivo in Italia.
+
+### Traduci
+Je pense souvent à mes vacances. = Penso spesso alle vacanze.
+Elle s'intéresse à l'art. = Si interessa d'arte.
+Il est capable de tout. = È capace di tutto.
+Nous sommes contents de vous voir. | On est contents de vous voir. = Siamo contenti di vedervi.
+Je vais au Portugal cet été. | Je vais au Portugal en été. = Quest'estate vado in Portogallo.
+Ça dépend du prix. = Dipende dal prezzo.
+
+### Vivo
+- Parlato (25 min): quindici frasi con le preposizioni della lezione.
+- Ripasso (5 min): la tabella dei verbi e delle preposizioni.
+
+## Giorno 333 | Il congiuntivo dove l'italiano vuole altro
+obiettivo: Non calcare i modi dall'italiano.
+breve: Je pense qu'il est… (indicatif !); J'espère qu'il viendra (indicatif).
+
+### Lezione
+#### Attention
+| Italiano | Francese |
+| credo che **sia** | **je crois qu'il est** (indicativo!) |
+| spero che **venga** | **j'espère qu'il viendra** |
+| non credo che **sia** | **je ne crois pas qu'il soit** |
+| è chiaro che **è** | **il est clair qu'il est** |
+| è possibile che **sia** | **il est possible qu'il soit** |
+| dopo che **è** venuto | **après qu'il est venu** |
+
+---
+#### La règle
+**Certezza / opinione affermativa** → indicativo. **Dubbio, desiderio, emozione, negazione** → congiuntivo.
+
+### Parole
+je crois qu'il est = credo che sia [espr] /jë kruà kil è/
+j'espère qu'il viendra = spero che venga [espr] /jespèr kil viãdrà/
+je ne crois pas qu'il soit = non credo che sia [espr] /jë në kruà pa kil suà/
+il est clair que = è chiaro che [espr] /il è klèr kë/
+affirmatif = affermativo [agg; femminile affirmative] /afirmatìf/
+le mode = il modo (grammaticale) [m] /lë mod/
+l'indicatif = l'indicativo [m] /lẽdikatìf/
+douter de = dubitare di [espr] /duté dë/
+il semble que = sembra che (congiuntivo) [espr] /il sãbl kë/
+pourvu que ce soit = speriamo che sia [espr] /purvü kë së suà/
+
+### Frasi
+Je crois qu'il est parti. = Credo che sia partito.
+J'espère que tu vas bien. = Spero che tu stia bene.
+Je ne pense pas qu'il soit là. = Non penso che ci sia.
+Il me semble qu'elle a raison. = Mi sembra che abbia ragione.
+Il semble que ce soit vrai. = Sembra che sia vero.
+Il est évident qu'il ment. = È evidente che mente.
+Je doute de sa sincérité. = Dubito della sua sincerità.
+
+### Esercizi
+? Je crois qu'il ___ parti. {est | soit | ait} = Credo che sia partito.
+? J'espère qu'il ___ demain. {viendra | vienne | venait de} = Spero che venga domani.
+? Je ne crois pas qu'il ___ là. {soit | est | sera} = Non credo che ci sia.
+? Il me semble qu'elle ___ raison. {a | ait | aie} = Mi sembra che abbia ragione.
+? Il semble qu'il ___ malade. {soit | est | sera} = Sembra che sia malato.
+> (indicativo) Penso che sia bello → je pense que c'est beau
+> (congiuntivo) Non penso che sia bello → je ne pense pas que ce soit beau
+~ Il est certain que nous avons réussi. = È certo che ce l'abbiamo fatta.
+@ Je doute qu'il comprenne. → Che cosa esprime? {un dubbio | una certezza | un ordine} = Dubito che capisca.
+% J'espère que tout ira bien. = Spero che andrà tutto bene.
+? Je ne suis pas sûr qu'il ___ compris. {ait | a | aura} = Non sono sicuro che abbia capito.
+
+### Traduci
+Je crois que tu as raison. = Credo che tu abbia ragione.
+J'espère que vous allez bien. = Spero che stiate bene.
+Je ne pense pas que ce soit une bonne idée. = Non penso che sia una buona idea.
+Il est possible qu'ils soient déjà partis. = È possibile che siano già partiti.
+Il me semble que le magasin est fermé. = Mi sembra che il negozio sia chiuso.
+Je doute qu'il vienne. = Dubito che venga.
+
+### Vivo
+- Parlato (25 min): dieci opinioni, dieci speranze, dieci dubbi.
+- Ripasso (5 min): la sezione «Coniugazione».
+
+## Giorno 334 | La pronuncia: gli ultimi difetti
+obiettivo: Levigare l'accento.
+breve: u/ou, é/è, les nasales, le e muet, les consonnes finales.
+
+### Lezione
+#### Les cinq pièges de l'italien
+| Problème | Exercice |
+| **u** /ü/ vs **ou** /u/ | **tu / tout, rue / roue, sur / sourd** |
+| **é** vs **è** | **les / lait, été / était** |
+| **an / in / on** | **vent / vin / vont** |
+| **r** grasseyée | **Paris, rouge, Robert** |
+| **consonnes muettes** | **petit, trop, vous** (pas de « t », « p », « s ») |
+
+---
+#### La mélodie
+L'accento francese cade sull'**ultima sillaba** del gruppo. La frase sale fino alle pause e scende alla fine.
+
+### Parole
+améliorer = migliorare [v] /amelioré/
+la voyelle = la vocale [f] /la vuaièl/
+la consonne = la consonante [f] /la kõsòn/
+la nasale = la nasale [f] /la nazàl/
+la syllabe accentuée = la sillaba accentata [f] /la silàb aksãtüé/
+l'intonation = l'intonazione [f] /lẽtonasiõ/
+le débit = il ritmo (di parola) [m] /lë debì/
+le rythme de la phrase = il ritmo della frase [m] /lë ritm dë la fraz/
+grasseyer = arrotare la r [v] /graseié/
+s'exercer = esercitarsi [v] /segzèrsé/
+s'enregistrer = registrarsi [v] /sãrëjistré/
+imiter = imitare [v] /imité/
+la liaison = il legamento fra parole [f] /la liezõ/
+la roue = la ruota [f] /la ru/
+sourd = sordo [agg; femminile sourde] /sur/
+
+### Frasi
+Il faut distinguer « tu » et « tout ». = Bisogna distinguere «tu» e «tout».
+La roue tourne dans la rue. = La ruota gira nella strada.
+Je m'enregistre pour m'écouter. = Mi registro per riascoltarmi.
+Imitez les acteurs. = Imitate gli attori.
+Son intonation est très naturelle. = La sua intonazione è molto naturale.
+La liaison est obligatoire dans « les amis ». = La liaison è obbligatoria in «les amis».
+Exercez-vous chaque jour. = Esercitatevi ogni giorno.
+
+### Esercizi
+? In «les amis» c'è la liaison: si sente… {lez ami | le ami | les ami con s muta}
+? «vent» si pronuncia con… {a nasale | o nasale | i nasale}
+? «rue» ha il suono… {ü | u italiana | o}
+? Nel francese l'accento cade… {sull'ultima sillaba del gruppo | sulla prima | a caso}
+? «la vocale» → {la voyelle | la voie | la voile}
+> Scrivi «registrarsi» → s'enregistrer = registrarsi
+~ Répétez après moi. = Ripetete dopo di me.
+@ Il pleut beaucoup ce soir. → Quante parole hanno consonanti finali mute? {beaucoup e pleut finiscono mute | nessuna | tutte le finali si pronunciano} = Stasera piove molto.
+% Un bon vin blanc. = Un buon vino bianco.
+? «arrotare la r» → {grasseyer | grasser | gratter}
+
+### Traduci
+Je voudrais améliorer mon accent. = Vorrei migliorare l'accento.
+Pouvez-vous répéter plus lentement ? = Può ripetere più piano?
+C'est difficile de prononcer ce son. = È difficile pronunciare questo suono.
+J'écoute la radio pour m'habituer. = Ascolto la radio per abituarmi.
+Mon professeur dit que je progresse. = Il mio insegnante dice che miglioro.
+On apprend en répétant. = Si impara ripetendo.
+
+### Vivo
+- Pronuncia (30 min): coppie minime nella sezione «Suoni» e una registrazione di un brano.
+
+## Giorno 335 | L'ortografia: omofoni
+obiettivo: Scrivere senza confondere parole gemelle.
+breve: a/à, et/est, son/sont, on/ont, ou/où, ces/ses/c'est.
+
+### Lezione
+#### Les trucs
+| Paire | Test |
+| **a / à** | **a** = **avait** (si peut remplacer) |
+| **et / est** | **est** = **était** |
+| **son / sont** | **sont** = **étaient** |
+| **ou / où** | **ou** = **ou bien** ; **où** = luogo |
+| **ces / ses** | **ces** = dimostrativo, **ses** = possessivo |
+| **c'est / s'est** | **s'est** = pronominale (**il s'est levé**) |
+
+---
+#### Et les verbes en -er
+**Manger / mangé** : si sostituisce con **vendre / vendu**.
+
+### Parole
+sympa = simpatico, carino [agg] /sẽpa/
+l'homonyme = l'omonimo [m] /lomonìm/
+remplacer pour vérifier = sostituire per controllare [espr] /rãplasé pur verifié/
+les accords du participe = gli accordi del participio [m] /lez akòr dü partisìp/
+la coquille = il refuso, il guscio [f] /la kokìj/
+le correcteur = il correttore [m] /lë korektör/
+se relire = rileggersi [v] /së rëlìr/
+la terminaison = la desinenza [f] /la terminezõ/
+l'apostrophe = l'apostrofo [f] /lapostròf/
+le tréma = la dieresi [m] /lë tremà/
+la cédille = la cediglia [f] /la sedìj/
+l'accent aigu = l'accento acuto [m] /laksã egü/
+l'accent grave = l'accento grave [m] /laksã grav/
+l'accent circonflexe = l'accento circonflesso [m] /laksã sirkõfleks/
+le trait d'union = il trattino [m] /lë trè düniõ/
+
+### Frasi
+Il a un livre à la maison. = Ha un libro a casa.
+Elle est partie et elle est revenue. = È partita ed è tornata.
+Ils sont venus avec leur fils et son ami. = Sono venuti con il figlio e un suo amico.
+Où vas-tu ou que fais-tu ? = Dove vai o che cosa fai?
+Ces clés sont à ses parents. = Queste chiavi sono dei suoi genitori.
+C'est lui qui s'est levé le premier. = È lui che si è alzato per primo.
+Il y a une coquille dans ce texte. = C'è un refuso nel testo.
+
+### Esercizi
+? Il ___ un chien. {a | à | as} = Ha un cane.
+? Je vais ___ Rome. {à | a | as} = Vado a Roma.
+? Elle ___ partie. {est | et | es} = È partita.
+? Tu préfères le thé ___ le café ? {ou | où | ont} = Tè o caffè?
+? ___ garçons jouent. {Ces | Ses | C'est} = Questi ragazzi giocano.
+? Il ___ levé tôt. {s'est | c'est | ses} = Si è alzato presto.
+> Scrivi la parola «cediglia» → la cédille = la cediglia
+~ Ont-ils mangé ? = Hanno mangiato?
+@ C'est un « é » avec l'accent aigu. → Quale accento? {acuto | grave | circonflesso} = È una e con l'accento acuto.
+% Relisez bien votre texte. = Rileggete bene il testo.
+? Elles ___ parties. {sont | son | sons} = Sono partite.
+
+### Traduci
+Où est la gare ou l'arrêt de bus ? = Dov'è la stazione o la fermata?
+Il a mangé et il est parti. = Ha mangiato ed è partito.
+Ses amis sont sympas. = I suoi amici sono simpatici.
+C'est à toi de jouer. = Tocca a te giocare.
+Je n'ai pas d'accent sur mon clavier. = Sulla mia tastiera non ho accenti.
+Il faut relire avant d'envoyer. = Bisogna rileggere prima di inviare.
+
+### Vivo
+- Dettato (20 min): un dettato dai Dialoghi, poi controlla gli omofoni.
+- Scrittura (10 min): una coppia per ogni frase.
+
+## Giorno 336 | Ripasso e test del modulo 12
+obiettivo: Leggere un testo pieno di trappole e correggerlo.
+
+### Lettura | Le courriel de Marco | La mail di Marco
+Marco avait écrit à sa professeure : « Je vais à la mer avec mes parents, ou je reste chez moi, ça dépend. » = Marco aveva scritto alla sua insegnante: «Vado al mare con i miei, o resto a casa, dipende.»
+La professeure a souri : pour une fois, il n'y avait aucune coquille. = L'insegnante ha sorriso: per una volta non c'era nessun refuso.
+Il avait écrit « il a plu » et non « il est plu », et il avait bien accordé le participe. = Aveva scritto «il a plu» e non «il est plu», e aveva accordato bene il participio.
+Il avait réalisé, dit-il, qu'on ne traduit pas tout mot à mot. = Si era reso conto, dice, che non si traduce tutto parola per parola.
+« J'ai longtemps cru que « sensible » voulait dire « sensé » », avoue-t-il. = «Per molto ho creduto che “sensible” volesse dire “sensato”», ammette.
+Aujourd'hui, il relit ses textes à voix haute et les erreurs lui sautent aux yeux. = Oggi rilegge i testi ad alta voce e gli errori gli saltano agli occhi.
+Il ne croit pas qu'il soit encore parfait, mais il espère qu'il y arrivera. = Non crede di essere ancora perfetto, ma spera di riuscirci.
+La professeure lui a répondu : « Vous y êtes presque. » = L'insegnante gli ha risposto: «Ci è quasi.»
+
+### Domande
+? Che cosa nota l'insegnante? {nessun refuso | molti errori | un testo troppo breve}
+? Che cosa ha confuso in passato? {sensible e sensé | ou e où | a e à}
+? Come controlla i testi? {li rilegge ad alta voce | li fa correggere a un amico | non li controlla}
+? Che cosa gli risponde l'insegnante? {che ci è quasi | che deve ricominciare | niente}
+
+### Traduci
+Il est allé à la mer avec ses parents. = È andato al mare con i genitori.
+La professeure a lu son message. = L'insegnante ha letto il suo messaggio.
+Il relit toujours avant d'envoyer. = Rilegge sempre prima di inviare.
+Il espère qu'il réussira. = Spera di riuscire.
+Il a fait beaucoup de progrès. = Ha fatto molti progressi.
+
+### Vivo
+- Autocorrezione (25 min): rileggi un tuo testo lungo e correggilo con le liste della settimana.
+- Parlato (5 min): quali errori fai ancora?
