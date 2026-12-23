@@ -226,7 +226,7 @@ NOMI_OK = {"marc", "julie", "paul", "marie", "luca", "marco", "anna", "léa", "h
            "claire", "louis", "filou", "rome", "milan", "paris", "lyon", "nantes", "naples",
            "turin", "bologne", "genève", "bruxelles", "nice", "loire", "bretagne", "provence", "colmar",
            "alsace", "anvers", "québec", "québécois", "montréal", "sénégal", "louvre", "seine", "eiffel",
-           "jura", "canada", "erasmus", "camille"}
+           "jura", "canada", "erasmus", "camille", "portugal"}
 
 def gettoni(testo):
     testo = testo.lower().replace("’", "'")

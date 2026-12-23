@@ -1,0 +1,417 @@
+# Settimana 46 | Scrivere testi lunghi
+
+## Giorno 316 | La lettera formale
+obiettivo: Scrivere una lettera formale senza errori di registro.
+breve: en-tête, objet, formule d'appel, corps, formule de politesse.
+
+### Lezione
+#### La mise en page
+| Élément | Contenu |
+| **en-tête** | expéditeur, destinataire, lieu et date |
+| **objet** | la raison de la lettre |
+| **formule d'appel** | **Madame, Monsieur,** |
+| **corps** | situation, demande, justification |
+| **formule de politesse** | **Je vous prie d'agréer…** |
+| **signature** | |
+
+---
+#### Les phrases clés
+- **Je me permets de vous écrire afin de…**
+- **Je vous serais reconnaissant de bien vouloir…**
+- **Vous trouverez ci-joint…**
+- **Dans l'attente de votre réponse,…**
+
+### Parole
+le renseignement = l'informazione [m] /lë rãsenhëmã/
+l'en-tête = l'intestazione [m] /lãtèt/
+reconnaissant = riconoscente [agg; femminile reconnaissante] /rëkonesã/
+je me permets de = mi permetto di [espr] /jë më pèrmè dë/
+bien vouloir = cortesemente [espr] /biẽ vuluàr/
+dûment = debitamente [avv] /dümã/
+le dossier joint = il fascicolo allegato [m] /lë dosié juẽ/
+accuser réception = accusare ricevuta [espr] /aküzé resepsiõ/
+
+### Frasi
+Je me permets de vous écrire afin de demander des informations. = Mi permetto di scrivervi per chiedere informazioni.
+Vous trouverez ci-joint mon CV. = In allegato trovate il mio curriculum.
+Je vous serais reconnaissant de bien vouloir me répondre. = Vi sarei grato se voleste rispondermi.
+Dans l'attente de votre réponse, je vous salue. = In attesa di una risposta, vi saluto.
+Nous accusons réception de votre demande. | On accuse réception de votre demande. = Accusiamo ricevuta della vostra richiesta.
+La signature est en bas à droite. = La firma è in basso a destra.
+Indiquez l'objet en haut de la lettre. = Indicate l'oggetto in cima alla lettera.
+
+### Esercizi
+? «in allegato» → {ci-joint | ci-gît | ci-dessus uniquement}
+? Je vous serais ___ de répondre vite. {reconnaissant | reconnaître | reconnu} = Vi sarei grato.
+? Dans ___ de votre réponse. {l'attente | l'atteinte | l'attention} = In attesa.
+? «il mittente» → {l'expéditeur | l'expert | l'exportateur}
+? ___ me permets de vous écrire. {Je | Moi | Tu} = Mi permetto di scrivervi.
+> Scrivi «la firma» → la signature = la firma
+~ Je vous prie d'agréer mes salutations respectueuses. = Vi prego di accettare i miei saluti rispettosi.
+@ Vous trouverez ci-joint les documents demandés. → Che cosa c'è? {documenti allegati | una fattura da pagare | un invito} = In allegato i documenti richiesti.
+% Veuillez me faire parvenir une réponse. | Merci de me répondre. = Vi prego di farmi avere una risposta.
+? J'écris ___ demander un remboursement. {afin de | afin que de | pour que de} = Scrivo per chiedere un rimborso.
+
+### Traduci
+Je voudrais demander des renseignements. = Vorrei chiedere informazioni.
+Je n'ai pas encore reçu de réponse. = Non ho ancora ricevuto risposta.
+Pouvez-vous m'envoyer le document ? = Può inviarmi il documento?
+Je vous remercie par avance. = Vi ringrazio in anticipo.
+Cordialement. | Salutations. = Cordiali saluti.
+J'attends votre réponse avec intérêt. = Attendo con interesse la risposta.
+
+### Vivo
+- Scrittura (30 min): una lettera di richiesta di informazioni a una scuola di lingue (180 parole).
+
+## Giorno 317 | Il saggio argomentativo
+obiettivo: Costruire un saggio di 250 parole.
+breve: introduction, deux parties, conclusion ; une idée par paragraphe.
+
+### Lezione
+#### La dissertation courte
+| Partie | Longueur (environ) |
+| **introduction** | 50 mots : sujet, problème, plan |
+| **première partie** | 80 mots : un argument + exemple |
+| **deuxième partie** | 80 mots : une objection ou un second argument |
+| **conclusion** | 40 mots : réponse + ouverture |
+
+---
+#### La règle P.E.E.L.
+**Point** (idée) → **Explication** → **Exemple** → **Lien** avec la question.
+
+> Un paragraphe = une idée. Le lecteur doit pouvoir lire les premières phrases et comprendre le plan.
+
+### Parole
+définir = definire [v] /definìr/
+la dissertation = il saggio, il tema argomentativo [f] /la disertasiõ/
+à titre d'exemple = a titolo di esempio [espr] /a titr degzãpl/
+pour illustrer = per illustrare [espr] /pur ilüstré/
+illustrer = illustrare [v] /ilüstré/
+l'explication = la spiegazione [f] /leksplikasiõ/
+la transition = la transizione, il collegamento [f] /la trãzisiõ/
+étayer = sostenere (un'idea), avvalorare [v] /eteié/
+autrement dit = in altre parole [espr] /otrëmã di/
+en d'autres termes = in altri termini [espr] /ã dótr tèrm/
+il convient de = è opportuno [espr] /il kõviẽ dë/
+soulever une question = sollevare una questione [espr] /sulëvé ün kèstiõ/
+pertinent = pertinente [agg; femminile pertinente] /pèrtinã/
+rédiger = redigere [v] /redijé/
+
+### Frasi
+Il convient de rappeler quelques faits. = È opportuno ricordare alcuni fatti.
+Cet exemple illustre bien l'idée. = L'esempio illustra bene l'idea.
+Autrement dit, tout est lié. = In altre parole, tutto è collegato.
+Cette question soulève plusieurs problèmes. = Questa questione solleva diversi problemi.
+Il faut étayer chaque argument. = Bisogna sostenere ogni argomento.
+Rédigez une introduction courte. = Redigete un'introduzione breve.
+Votre remarque est très pertinente. = La vostra osservazione è molto pertinente.
+
+### Esercizi
+? Point, Explication, ___, Lien. {Exemple | Erreur | Entrée} = Punto, spiegazione, esempio, legame.
+? «in altre parole» → {autrement dit | autrement fait | dit autrement rien}
+? Il ___ de le rappeler. {convient | convainc | convertit} = È opportuno ricordarlo.
+? «pertinente» → {pertinent | persistant | pénible}
+? Un paragraphe = une ___. {idée | idéale | identité} = Un'idea per paragrafo.
+> Scrivi «sostenere un'idea» (avvalorare) → étayer = sostenere
+~ Pour illustrer mon propos, voici un exemple. = Per illustrare il mio discorso, ecco un esempio.
+@ En d'autres termes, ce n'est pas si simple. → Che cosa fa? {riformula | contraddice | conclude il saggio} = In altri termini non è così semplice.
+% Commencez par une question. = Cominciate con una domanda.
+? Il faut ___ son texte avec soin. {rédiger | rédigé | rédaction} = Redigere con cura.
+
+### Traduci
+Voici un exemple concret. = Ecco un esempio concreto.
+En d'autres mots, c'est impossible. | En d'autres termes, c'est impossible. = In altre parole, è impossibile.
+Il faut d'abord définir le problème. | Il faut d'abord préciser le problème. = Bisogna prima definire il problema.
+Ensuite, on présente les arguments. = Poi si presentano gli argomenti.
+La conclusion répond à la question. = La conclusione risponde alla domanda.
+Cet argument ne tient pas. = L'argomento non regge.
+
+### Vivo
+- Saggio (30 min): 250 parole: «I libri di carta spariranno?»
+
+## Giorno 318 | Introduzione e conclusione
+obiettivo: Aprire e chiudere un testo con efficacia.
+breve: accroche, problématique, annonce du plan ; bilan et ouverture.
+
+### Lezione
+#### L'accroche
+| Type | Exemple |
+| **une question** | **Peut-on vivre sans téléphone ?** |
+| **un chiffre** | **Une personne sur deux…** |
+| **une citation** | **« … » disait Hugo.** |
+| **une scène** | **Imaginez une ville sans voitures.** |
+
+---
+#### La conclusion
+1. **Bilan** : **En somme, nous avons vu que…**
+2. **Réponse** à la problématique.
+3. **Ouverture** (sans ouvrir un nouveau débat complet) : **Reste à savoir si…**
+
+### Parole
+l'accroche = l'attacco (incipit accattivante) [f] /lakròsh/
+l'ouverture finale = l'apertura conclusiva [f] /luvertür finàl/
+reste à savoir si = resta da vedere se [espr] /rèst a savuàr si/
+pour conclure = per concludere [espr] /pur kõklür/
+conclure = concludere [v] /kõklür/
+imaginez = immaginate [espr] /imajiné/
+en effet = infatti [avv] /ãn efè/
+partant de là = partendo da qui [espr] /partã dë la/
+annoncer le plan = annunciare il piano [espr] /anõsé lë plã/
+le bilan final = il bilancio finale [m] /lë bilã finàl/
+le point de départ = il punto di partenza [m] /lë puẽ dë depàr/
+frappant = che colpisce, impressionante [agg; femminile frappante] /frapã/
+la statistique = la statistica [f] /la statistìk/
+mûrement réfléchi = ben ponderato [espr] /mürëmã refleshì/
+
+### Frasi
+Imaginez une ville sans voitures. = Immaginate una città senza auto.
+Pour conclure, il faut agir avec prudence. = Per concludere, bisogna agire con prudenza.
+Reste à savoir si nous en sommes capables. = Resta da vedere se ne siamo capaci.
+Le chiffre est frappant. = La cifra colpisce.
+Partant de là, on peut se demander pourquoi. = Partendo da qui, ci si può chiedere perché.
+L'introduction annonce le plan. = L'introduzione annuncia il piano.
+C'est un choix mûrement réfléchi. = È una scelta ben ponderata.
+
+### Esercizi
+? L'___ donne envie de lire la suite. {accroche | accrochage | accrocher} = L'attacco invoglia.
+? «resta da vedere se» → {reste à savoir si | reste à voir que | il reste de savoir}
+? La conclusion fait un ___. {bilan | bilingue | billet} = Fa un bilancio.
+? «per concludere» → {pour conclure | pour conclurer | à conclure de}
+? Une bonne ouverture ne commence pas un nouveau ___. {débat | décor | départ de rien} = Non apre un nuovo dibattito.
+> Scrivi «la statistica» → la statistique = la statistica
+~ En effet, les chiffres sont impressionnants. = Infatti le cifre sono impressionanti.
+@ Une personne sur trois dit ne jamais lire de livre. → Che accroche è? {un numero | una citazione | una scena} = Una persona su tre dice di non leggere mai libri.
+% Voilà ma réponse. = Ecco la mia risposta.
+? ___ de là, la question se pose. {Partant | Parti | Partout} = Da qui nasce la domanda.
+
+### Traduci
+Aujourd'hui, nous allons parler de la nature. | Aujourd'hui, on va parler de la nature. = Oggi parleremo della natura.
+Pour commencer, voici une question. = Per cominciare, ecco una domanda.
+En conclusion, il faut changer nos habitudes. = In conclusione, bisogna cambiare abitudini.
+Il reste une question importante. = Resta una domanda importante.
+Qu'est-ce que nous pouvons faire ? = Che cosa possiamo fare?
+La réponse n'est pas évidente. = La risposta non è scontata.
+
+### Vivo
+- Scrittura (25 min): tre introduzioni diverse per lo stesso tema.
+- Parlato (5 min): la conclusione migliore ad alta voce.
+
+## Giorno 319 | La coesione
+obiettivo: Cucire un testo con connettivi e riprese.
+breve: de plus, en outre, par ailleurs, d'ailleurs, ainsi, de ce fait.
+
+### Lezione
+#### Les familles de connecteurs
+| Fonction | Connecteurs |
+| **ajouter** | de plus, en outre, par ailleurs |
+| **illustrer** | ainsi, par exemple, notamment |
+| **causer** | en effet, car, puisque |
+| **conséquence** | donc, de ce fait, c'est pourquoi |
+| **opposer** | cependant, en revanche |
+| **conclure** | en somme, finalement |
+
+---
+#### Attention
+**Par ailleurs** = inoltre, d'altra parte. **D'ailleurs** = del resto. **Ailleurs** = altrove.
+
+### Parole
+ailleurs = altrove [avv] /aiör/
+ainsi = così [avv] /ẽsì/
+de ce fait = di conseguenza [espr] /dë së fè/
+de sorte que = cosicché [cong] /dë sort kë/
+à tel point que = a tal punto che [espr] /a tel puẽ kë/
+la répétition utile = la ripetizione utile [f] /la repetisiõ ütìl/
+la fluidité = la fluidità [f] /la flüidité/
+le fil conducteur = il filo conduttore [m] /lë fil kõdüktör/
+
+### Frasi
+Plusieurs villes, notamment Lyon, ont agi. = Diverse città, in particolare Lione, hanno agito.
+Par ailleurs, les coûts ont augmenté. = D'altra parte i costi sono aumentati.
+Il pleuvait, de sorte que nous sommes restés. | Il pleuvait, de sorte qu'on est restés. = Pioveva, così siamo rimasti.
+Elle a tant travaillé, à tel point qu'elle est tombée malade. = Ha lavorato tanto da ammalarsi.
+Le fil conducteur est clair. = Il filo conduttore è chiaro.
+On a perdu le contrat, c'est pourquoi nous changeons. | On a perdu le contrat, c'est pourquoi on change. = Abbiamo perso il contratto, per questo cambiamo.
+Cherchons ailleurs. = Cerchiamo altrove.
+
+### Esercizi
+? Il travaille beaucoup, ___ il est fatigué. {de ce fait | de ce fois | à ce fait de} = Lavora molto, quindi è stanco.
+? «altrove» → {ailleurs | d'ailleurs | par ailleurs}
+? «in particolare» → {notamment | notablement jamais | note mentale}
+? Il faisait froid, ___ que nous sommes rentrés. {si bien | si mal | tant mieux} = Faceva freddo, tanto che siamo rientrati.
+? Je ne viens pas, ___ je suis malade. {car | or | mais de} = Non vengo perché sono malato.
+> Scrivi «così» (in questo modo) → ainsi = così
+~ Puisque tu es là, aide-moi. = Visto che sei qui, aiutami.
+@ Il a tant plu que la route est coupée. → Conseguenza? {la strada è interrotta | la strada è libera | c'è sole} = Ha piovuto tanto che la strada è interrotta.
+% C'est donc une bonne idée. = È dunque una buona idea.
+? Il a voyagé, ___ il a appris. {ainsi | ainsi que de | aussi bien à} = Ha viaggiato, così ha imparato.
+
+### Traduci
+De plus, ce n'est pas cher. = Inoltre non è caro.
+Il a beaucoup neigé, donc l'école est fermée. = Ha nevicato molto, quindi la scuola è chiusa.
+Par exemple, on pourrait commencer lundi. = Per esempio si potrebbe cominciare lunedì.
+Comme je l'ai dit, c'est difficile. = Come ho detto, è difficile.
+Tout est plus simple maintenant. = Ora è tutto più semplice.
+C'est pour ça que je suis là. = È per questo che sono qui.
+
+### Vivo
+- Riscrittura (25 min): un testo a frasi staccate: collegale con cinque connettivi.
+- Ascolto (5 min): quali connettivi usa un oratore?
+
+## Giorno 320 | Il reclamo formale
+obiettivo: Protestare per iscritto con fermezza e cortesia.
+breve: Suite à… / Je constate avec regret… / Je vous demande de…
+
+### Lezione
+#### La structure
+| Étape | Formules |
+| **les faits** | **Le 3 mai, j'ai commandé… Suite à cette commande…** |
+| **le problème** | **Je constate avec regret que…** |
+| **la demande** | **Je vous demande de procéder au remboursement / à l'échange.** |
+| **le délai** | **…dans un délai de quinze jours.** |
+| **la menace courtoise** | **À défaut, je me verrai contraint de saisir…** |
+
+---
+#### Le ton
+Precis, daté, factuel. Mai d'insultes.
+
+### Parole
+à défaut = in mancanza [espr] /a defó/
+saisir un service = rivolgersi a un servizio [espr] /sezìr ẽ servìs/
+contraint = costretto [agg; femminile contrainte] /kõtrẽ/
+procéder à = procedere a [espr] /prosedé a/
+l'échange du produit = la sostituzione del prodotto [m] /leshãj dü prodüì/
+défectueux = difettoso [agg; femminile défectueuse] /defektüö/
+la commande = l'ordine (acquisto) [f] /la komãd/
+endommagé = danneggiato [agg; femminile endommagée] /ãdomajé/
+rembourser intégralement = rimborsare per intero [espr] /rãbursé ẽtegralëmã/
+le service client = il servizio clienti [m] /lë sèrvìs kliã/
+
+### Frasi
+Suite à ma commande du trois mai, je vous écris. = In seguito al mio ordine del 3 maggio vi scrivo.
+Je constate avec regret que l'appareil est défectueux. = Constato con rammarico che l'apparecchio è difettoso.
+Le colis est arrivé endommagé. = Il pacco è arrivato danneggiato.
+Je vous demande de rembourser intégralement la somme. = Vi chiedo di rimborsare per intero la somma.
+La garantie couvre ce défaut. = La garanzia copre questo difetto.
+Veuillez trouver ci-joint la facture. = Vi allego la fattura.
+À défaut de réponse, je saisirai le service compétent. | À défaut de réponse, je saisirai le médiateur. = In mancanza di risposta mi rivolgerò al servizio competente.
+
+### Esercizi
+? «in seguito a» → {suite à | suivant de | à la suite que}
+? L'appareil est ___. {défectueux | défaillir | défaut} = L'apparecchio è difettoso.
+? ___ de réponse, je porterai plainte. {À défaut | À défi | À défendre} = In mancanza di risposta.
+? «la fattura» → {la facture | la fracture | la face}
+? J'ai ___ une veste en ligne. {commandé | commandée | commander} = Ho ordinato una giacca.
+> Scrivi «la garanzia» → la garantie = la garanzia
+~ Je suis contraint de demander un échange. = Sono costretto a chiedere la sostituzione.
+@ Le produit est cassé et le délai de livraison dépassé. → Due problemi? {rotto e in ritardo | caro e brutto | piccolo e rosso} = Il prodotto è rotto e la consegna in ritardo.
+% Merci de procéder au remboursement. = Vi prego di procedere al rimborso.
+? Le service ___ n'a pas répondu. {client | cliente | clientèle} = Il servizio clienti non ha risposto.
+
+### Traduci
+Je voudrais me plaindre. | Je voudrais faire une réclamation. = Vorrei fare un reclamo.
+Ce que j'ai reçu n'est pas ce que j'ai commandé. = Quello che ho ricevuto non è quello che ho ordinato.
+La machine ne marche plus. = La macchina non funziona più.
+Je veux être remboursé. = Voglio essere rimborsato.
+J'attends une réponse avant vendredi. = Attendo risposta entro venerdì.
+C'est la deuxième fois que ça arrive. = È la seconda volta che succede.
+
+### Vivo
+- Scrittura (30 min): un reclamo di 180 parole per un prodotto difettoso.
+
+## Giorno 321 | Il forum: prendere posizione
+obiettivo: Partecipare a un forum in francese.
+breve: Personnellement… / Pour ma part… / Je rejoins / Je ne partage pas…
+
+### Lezione
+#### Écrire sur un forum
+Più diretto di una lettera, ma **educato** :
+
+| Fonction | Formules |
+| **entrer** | **Bonjour à tous, je voudrais réagir à…** |
+| **approuver** | **Je rejoins tout à fait…** |
+| **nuancer** | **Je comprends, mais…** |
+| **contredire** | **Je ne partage pas cet avis.** |
+| **finir** | **Qu'en pensez-vous ?** |
+
+---
+#### Abréger ?
+Meglio evitare le abbreviazioni se si discute seriamente.
+
+### Parole
+le forum = il forum [m] /lë foròm/
+le message posté = il messaggio pubblicato [m] /lë mesàj posté/
+poster = pubblicare (un messaggio) [v] /posté/
+rejoindre un avis = condividere un'opinione [espr] /rëjuẽdr ẽn avì/
+rejoindre = raggiungere [v] /rëjuẽdr/
+personnellement = personalmente [avv] /pèrsonèlëmã/
+qu'en pensez-vous ? = che ne pensate? [espr] /kã pãsé vu/
+le fil de discussion = la discussione (thread) [m] /lë fil dë disküsiõ/
+répondre à un message = rispondere a un messaggio [espr] /repõdr a ẽ mesàj/
+modérer = moderare [v] /moderé/
+le pseudonyme = lo pseudonimo [m] /lë psödonìm/
+anonyme = anonimo [agg] /anonìm/
+respecter les autres = rispettare gli altri [espr] /rèspekté lez ótr/
+la courtoisie en ligne = la cortesia in rete [f] /la kurtuazì ã linh/
+
+### Frasi
+Bonjour à tous, je voudrais réagir à ce message. = Ciao a tutti, vorrei rispondere a questo messaggio.
+Je rejoins tout à fait l'avis précédent. = Condivido del tutto l'opinione precedente.
+Personnellement, je ne partage pas cette vision. = Personalmente non condivido questa visione.
+Qu'en pensez-vous ? = Che ne pensate?
+Ce pseudonyme n'est pas sérieux. = Questo pseudonimo non è serio.
+Restons courtois. = Restiamo cortesi.
+J'ai posté un message hier. = Ieri ho pubblicato un messaggio.
+
+### Esercizi
+? «che ne pensate» → {qu'en pensez-vous | que pensez-vous en | qu'est-ce pensez}
+? Je ___ tout à fait. {rejoins | rejoint | rejoindre} = Sono pienamente d'accordo.
+? Un message ___ n'a pas de nom. {anonyme | anonymat | anonymement} = Anonimo.
+? «pubblicare» (un messaggio) → {poster | posséder | porter}
+? Il faut ___ les autres. {respecter | respect | respectueux} = Bisogna rispettare gli altri.
+> Scrivi «moderare» → modérer = moderare
+~ Je comprends votre point de vue, mais je nuancerais. = Capisco il punto di vista, ma farei delle precisazioni.
+@ Le fil de discussion compte déjà cent réponses. → Che cosa significa? {la discussione è molto attiva | è chiusa | è anonima} = La discussione ha già cento risposte.
+% Bonjour, voici mon avis. = Ciao, ecco la mia opinione.
+? Personnellement, je ___ contre. {suis | ai | suis d'être} = Personalmente sono contrario.
+
+### Traduci
+Je suis complètement d'accord avec vous. = Sono completamente d'accordo con voi.
+Ça ne me semble pas une bonne idée. = Non mi sembra una buona idea.
+Quelqu'un a-t-il déjà essayé ? = Qualcuno ha già provato?
+Merci pour vos réponses. = Grazie per le risposte.
+Chacun peut avoir son opinion. = Ognuno può avere la sua opinione.
+Je voudrais partager mon expérience. = Vorrei condividere la mia esperienza.
+
+### Vivo
+- Forum (25 min): scrivi un intervento di 160 parole su un tema a scelta.
+- Risposta (5 min): rispondi a un'obiezione immaginaria.
+
+## Giorno 322 | Ripasso della settimana
+obiettivo: Leggere uno scambio di posta e capire che cosa viene chiesto.
+
+### Lettura | Objet : commande endommagée | Oggetto: ordine danneggiato
+Madame, Monsieur, suite à ma commande du douze février, je me permets de vous écrire. = Gentili signori, in seguito al mio ordine del 12 febbraio mi permetto di scrivervi.
+La lampe que j'ai reçue est cassée, et le carton était endommagé à la livraison. = La lampada che ho ricevuto è rotta, e il cartone era danneggiato alla consegna.
+Je vous serais reconnaissante de bien vouloir procéder à l'échange. = Vi sarei grata se voleste procedere alla sostituzione.
+À défaut, je souhaiterais être remboursée intégralement. = In caso contrario desidererei essere rimborsata per intero.
+Vous trouverez ci-joint la facture et deux photos. = In allegato la fattura e due foto.
+Madame, nous accusons réception de votre réclamation et vous présentons nos excuses. = Gentile signora, abbiamo ricevuto il suo reclamo e ci scusiamo.
+Une nouvelle lampe partira dans les trois jours, et un bon de vingt euros vous sera offert. = Una lampada nuova partirà entro tre giorni, con un buono di venti euro in omaggio.
+Nous vous prions d'agréer nos salutations les meilleures. = Vi porgiamo i nostri migliori saluti.
+
+### Domande
+? Che cosa è successo? {la lampada è arrivata rotta | non è arrivata | è arrivata un'altra cosa}
+? Che cosa chiede per prima? {la sostituzione | il rimborso | uno sconto}
+? Che cosa allega? {fattura e foto | la lampada | una lettera di un avvocato}
+? Che cosa riceve in più? {un buono di 20 euro | due lampade | il rimborso doppio}
+
+### Traduci
+La lampe est arrivée cassée. = La lampada è arrivata rotta.
+Elle demande un échange. = Chiede una sostituzione.
+L'entreprise s'est excusée. = L'azienda si è scusata.
+Elle recevra une nouvelle lampe bientôt. = Riceverà presto una lampada nuova.
+Je dois répondre à cette lettre. = Devo rispondere a questa lettera.
+
+### Vivo
+- Scrittura (25 min): la risposta di ringraziamento della cliente.
+- Parlato (5 min): al telefono col servizio clienti.
