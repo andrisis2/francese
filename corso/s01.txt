@@ -1,0 +1,481 @@
+# Settimana 1 | I suoni del francese
+
+## Giorno 1 | Bonjour! Saluti e lettere mute
+obiettivo: Salutare, ringraziare e congedarti in francese.
+breve: Le consonanti finali di solito non si leggono: salu(t), Pari(s).
+breve: L'accento di voce cade sempre sull'ultima sillaba.
+
+### Lezione
+#### Benvenuto
+Il francese per un italiano è una lingua «cugina»: tante parole si capiscono subito. La difficoltà vera è il **suono**: si scrive in un modo e si legge in un altro. Questa settimana si impara proprio a leggere.
+
+> Tocca le parole francesi in grassetto per ascoltarle. Ripetile ad alta voce, sempre: parlare da subito vale più di rileggere dieci volte.
+
+#### Come è scritta la pronuncia
+Accanto alle parole nuove trovi la pronuncia «all'italiana» tra barre.
+| Segno | Suono |
+| ü | la «u» francese: labbra da «u», lingua da «i» |
+| ö | «eu»: labbra da «o», lingua da «e» |
+| ã õ ẽ | vocali nasali, dette «nel naso» |
+| j | come in «garage» |
+| z | «s» di «rosa» |
+
+---
+#### Le lettere che non si sentono
+Di regola la **consonante finale** è muta: **salut** si dice /salü/, **Paris** /parì/.
+
+- **s, t, d, p, x, z** in fondo alla parola non si sentono
+- la **-e** finale è muta: **madame** /madàm/
+- **c, r, f, l** in fondo spesso si sentono: **bonjour**, **au revoir**
+
+#### L'accento
+In francese l'accento di voce cade **sempre sull'ultima sillaba**: **merci** /mersì/, **pardon** /pardõ/.
+
+#### Salutare
+- **Bonjour** di giorno, con chiunque
+- **Bonsoir** la sera
+- **Salut** solo con amici: vale «ciao», sia arrivando sia andando via
+
+> In Francia si saluta sempre entrando in un negozio: **Bonjour, madame!** Non farlo è considerato maleducato.
+
+### Parole
+bonjour = buongiorno, salve [espr] /bõjùr/
+bonsoir = buonasera [espr] /bõsuàr/
+salut = ciao [espr; tra amici] /salü/
+au revoir = arrivederci [espr] /o rvuàr/
+à bientôt = a presto [espr] /a bjẽtò/
+bonne nuit = buonanotte [espr] /bon nuì/
+merci = grazie [espr] /mersì/
+s'il vous plaît = per favore [espr; formale] /sil vu plè/
+pardon = scusi, permesso [espr] /pardõ/
+oui = sì [avv] /uì/
+non = no [avv] /nõ/
+madame = signora [f] /madàm/
+monsieur = signore [m] /mössiö/
+et = e [cong; la t non si sente mai] /é/
+
+### Frasi
+Bonjour, madame. = Buongiorno, signora.
+Bonsoir, monsieur. = Buonasera, signore.
+Salut, à bientôt ! = Ciao, a presto!
+Oui, s'il vous plaît. = Sì, per favore.
+Non, merci. = No, grazie.
+Pardon, monsieur. = Scusi, signore.
+Au revoir et bonne nuit. = Arrivederci e buonanotte.
+
+### Esercizi
+? Entri in una panetteria alle 10 di mattina. Che cosa dici? {Bonjour | Bonsoir | Bonne nuit} // Di giorno si usa sempre bonjour.
+? Quale lettera NON si sente in «salut»? {la t | la s | la l} // La consonante finale è muta.
+? Come si pronuncia «Paris»? {/parì/ | /pàris/ | /parìs/} // La s finale è muta e l'accento va in fondo.
+? Con chi puoi usare «salut»? {con un amico | con un poliziotto | con il direttore di banca}
+> Scrivi «grazie» → merci
+> Scrivi «arrivederci» → au revoir
+~ Non, merci, madame. = No, grazie, signora.
+@ Bonsoir, madame. → In quale momento della giornata siamo? {sera | mattina | notte fonda} = Buonasera, signora.
+% Merci, monsieur. = Grazie, signore.
+
+### Traduci
+Bonjour, monsieur. = Buongiorno, signore.
+Merci, madame. = Grazie, signora.
+Non, monsieur. = No, signore.
+Pardon, madame. = Scusi, signora.
+Au revoir, à bientôt. = Arrivederci, a presto.
+Salut et bonne nuit ! = Ciao e buonanotte!
+
+### Vivo
+- Ascolto (15 min): su YouTube cerca il canale «Easy French» e guarda un'intervista per strada. Non devi capire: conta quante volte senti «bonjour», «oui», «merci».
+- Parlato (10 min): saluta ad alta voce, davanti allo specchio, in tre situazioni: un negozio, un amico, la sera.
+- Ambiente (5 min): metti in francese la lingua di un'app che conosci bene.
+
+## Giorno 2 | Le vocali: é, è, e muta, u, ou
+obiettivo: Distinguere le vocali che in italiano non esistono o non si scrivono così.
+breve: ou = «u» italiana; u = «ü».
+breve: é chiusa, è aperta; la e senza accento in fondo è muta.
+
+### Lezione
+#### Tre «e» diverse
+- **é** (accento acuto): «e» chiusa, come in «perché»: **café**
+- **è**, **ê** (grave, circonflesso): «e» aperta, come in «bello»: **père**, **fête**
+- **e** senza accento: spesso muta in fondo (**table** /tabl/), oppure un suono breve tra «e» e «ö»: **le**, **je**, **petit**
+
+---
+#### u e ou
+| Scrittura | Suono | Esempi |
+| ou | u italiana | **vous**, **jour**, **tout** |
+| u | ü | **tu**, **rue**, **salut** |
+
+> Per fare la **ü** di' una «i» lunga e, senza muovere la lingua, stringi le labbra come per fischiare.
+
+La differenza cambia il significato: **dessus** (sopra) e **dessous** (sotto).
+
+### Parole
+un café = un caffè [m] /ẽ kafé/
+un thé = un tè [m] /ẽ té/
+la rue = la via [f] /la rü/
+la fête = la festa [f] /la fèt/
+le père = il padre [m] /lë pèr/
+la mère = la madre [f] /la mèr/
+le bébé = il bebè [m] /lë bebé/
+la table = il tavolo [f] /la tàbl/
+tu = tu [pron] /tü/
+vous = voi, Lei [pron] /vu/
+tout = tutto [pron] /tu/
+petit = piccolo [agg] /ptì/
+rouge = rosso [agg] /ruj/
+
+### Frasi
+Un café, s'il vous plaît. = Un caffè, per favore.
+Un thé et un café. = Un tè e un caffè.
+La rue et la table. = La via e il tavolo.
+Le père et la mère. = Il padre e la madre.
+Merci, et vous ? = Grazie, e Lei?
+Salut, tout va bien ? = Ciao, va tutto bene? // «tout va bien» si usa moltissimo: lo ritroverai.
+
+### Esercizi
+? Quale suono ha «ou» in «jour»? {u italiana | ü | o}
+? In quale parola senti «ü»? {rue | rouge | vous}
+? Che suono ha la «é» di «café»? {e chiusa | e aperta | è muta}
+? «table» si pronuncia… {/tabl/ | /tàble/ | /teibl/} // La e finale è muta.
+> Scrivi «un caffè» → un café
+> Scrivi «la via» → la rue
+~ Un thé, s'il vous plaît. = Un tè, per favore.
+@ La table rouge. → Di che colore è il tavolo? {rosso | verde | blu} = Il tavolo rosso.
+% Un café et un thé. = Un caffè e un tè.
+
+### Traduci
+Un thé, s'il vous plaît. = Un tè, per favore.
+Le père et le bébé. = Il padre e il bebè.
+La fête, merci ! = La festa, grazie!
+Un café, merci, madame. = Un caffè, grazie, signora.
+Et vous, monsieur ? = E Lei, signore?
+La table et la rue. = Il tavolo e la via.
+
+### Vivo
+- Ascolto (15 min): ascolta una canzone francese lenta (per esempio di Carla Bruni) col testo davanti e cerchia le «ou» e le «u».
+- Parlato (10 min): ripeti venti volte le coppie tu / tout, rue / roue, vu / vous.
+- Lettura (5 min): leggi ad alta voce l'etichetta di un prodotto in francese, o il menu di un bar francese trovato in rete.
+
+## Giorno 3 | Due lettere, un suono: oi, au, eau, eu
+obiettivo: Leggere i gruppi di vocali senza compitarli.
+breve: oi = «ua»; au ed eau = «o»; eu = «ö»; ai = «è».
+
+### Lezione
+#### I gruppi di vocali
+Il francese scrive un solo suono con due o tre lettere. Imparali come blocchi.
+
+| Gruppo | Suono | Esempi |
+| oi | ua | **moi**, **trois**, **bonsoir** |
+| ai, ei | è | **lait**, **maison**, **seize** |
+| au, eau | o | **aussi**, **eau**, **beau** |
+| eu, œu | ö | **deux**, **bleu**, **sœur** |
+
+---
+#### Leggi piano, poi veloce
+**beaucoup** = **eau** (o) + **ou** (u) + **p** muta: /bokù/.
+
+> **moi** e **toi** servono continuamente: **Et toi ?** «E tu?», **Moi aussi** «Anch'io».
+
+### Parole
+moi = io, me [pron] /muà/
+toi = tu, te [pron] /tuà/
+aussi = anche [avv] /ossì/
+beaucoup = molto, tanto [avv] /bokù/
+l'eau = l'acqua [f] /lo/
+le lait = il latte [m] /lë lè/
+la maison = la casa [f] /la mèzõ/
+la sœur = la sorella [f] /la sör/
+le frère = il fratello [m] /lë frèr/
+bleu = blu [agg] /blö/
+beau = bello [agg] /bo/
+deux = due [num] /dö/
+trois = tre [num] /truà/
+
+### Frasi
+Merci beaucoup ! = Grazie mille!
+Moi aussi. = Anch'io.
+Et toi, ça va ? = E tu, come va?
+De l'eau, s'il vous plaît. = Dell'acqua, per favore.
+La maison est belle. = La casa è bella. // «belle» è il femminile di «beau».
+Deux cafés au lait. = Due caffellatte.
+Mon frère et ma sœur. = Mio fratello e mia sorella.
+
+### Esercizi
+? Come si legge «eau»? {/o/ | /e-a-u/ | /ö/}
+? Come si legge «trois»? {/truà/ | /tròis/ | /trè/}
+? In quale parola «ai» suona «è»? {lait | moi | deux}
+? Quale parola ha il suono «ö»? {sœur | beau | maison}
+> Scrivi «la casa» → la maison
+> Scrivi «anch'io» → moi aussi
+~ Merci beaucoup, madame. = Grazie mille, signora.
+@ Trois cafés, s'il vous plaît. → Quanti caffè? {tre | due | uno} = Tre caffè, per favore.
+% La sœur et le frère. = La sorella e il fratello.
+
+### Traduci
+Merci beaucoup, monsieur. = Grazie mille, signore.
+Moi aussi, merci. = Anch'io, grazie.
+L'eau et le lait. = L'acqua e il latte.
+La maison bleue. = La casa blu.
+Deux thés, s'il vous plaît. = Due tè, per favore.
+Et toi ? = E tu?
+
+### Vivo
+- Ascolto (15 min): cerca «comptine française» (filastrocche) e ascolta «Un, deux, trois»: canta insieme.
+- Parlato (10 min): leggi ad alta voce tutte le parole nuove dei primi tre giorni, poi registrati e riascoltati.
+- Ambiente (5 min): nomina in francese tre cose di casa mentre le tocchi.
+
+## Giorno 4 | Le vocali nasali
+obiettivo: Pronunciare on, an, in e un senza far sentire la n.
+breve: Vocale + n o m (senza altra vocale dopo) = vocale nasale: bon, grand, vin.
+
+### Lezione
+#### Il suono nel naso
+Quando dopo una vocale c'è **n** o **m** e poi una consonante (o niente), la n non si pronuncia: cambia la vocale, che passa dal naso.
+
+| Scrittura | Suono | Esempi |
+| on, om | õ | **bon**, **non**, **nom** |
+| an, am, en, em | ã | **grand**, **enfant**, **comment** |
+| in, im, ain, ein | ẽ | **vin**, **pain**, **plein** |
+| un | ẽ | **un**, **lundi** |
+
+---
+#### Quando la n torna a sentirsi
+Se dopo la n c'è una **vocale** o un'altra **n**, niente nasale:
+
+- **bon** /bõ/ ma **bonne** /bon/
+- **un** /ẽ/ ma **une** /ün/
+- **italien** /italiẽ/ ma **italienne** /italièn/
+
+> È il modo in cui il francese distingue spesso maschile e femminile.
+
+### Parole
+bon = buono [agg] /bõ/
+grand = grande [agg] /grã/
+le vin = il vino [m] /lë vẽ/
+le pain = il pane [m] /lë pẽ/
+le nom = il cognome, il nome [m] /lë nõ/
+le prénom = il nome di battesimo [m] /lë prenõ/
+un enfant = un bambino [m] /ẽn ãfã/
+le matin = la mattina [m] /lë matẽ/
+le soir = la sera [m] /lë suàr/
+un = un, uno [num] /ẽ/
+une = una [num] /ün/
+comment = come [avv] /komã/
+bien = bene [avv] /bjẽ/
+
+### Frasi
+Un bon vin. = Un buon vino.
+Une bonne maison. = Una buona casa.
+Un grand enfant. = Un bambino grande.
+Du pain et du vin. = Pane e vino. // «du» indica una quantità non precisata: lo studierai nel modulo 2.
+Bonjour, comment ça va ? = Buongiorno, come va?
+Très bien, merci. = Molto bene, grazie.
+Quel est votre nom ? = Qual è il suo cognome?
+
+### Esercizi
+? In quale parola la n NON si sente? {bon | bonne | une}
+? «pain» si pronuncia… {/pẽ/ | /pàin/ | /pan/}
+? Quale coppia suona diversa? {un / une | non / nom | vin / vingt}
+? Che suono hanno «an» ed «en»? {ã | õ | ẽ}
+> Scrivi «il pane» → le pain
+> Scrivi «la mattina» → le matin
+~ Un grand café, s'il vous plaît. = Un caffè grande, per favore.
+@ Du pain et une bouteille de vin. → Che cosa c'è insieme al pane? {vino | acqua | latte} = Del pane e una bottiglia di vino.
+% Un bon vin. = Un buon vino.
+
+### Traduci
+Un bon pain. = Un buon pane.
+Un enfant et une sœur. = Un bambino e una sorella.
+Le matin et le soir. = La mattina e la sera.
+Bien, merci, et toi ? = Bene, grazie, e tu?
+Un grand vin rouge. = Un grande vino rosso.
+Comment ? Pardon ? = Come? Scusi?
+
+### Vivo
+- Ascolto (15 min): cerca su YouTube «voyelles nasales français» e ripeti dopo il madrelingua.
+- Parlato (10 min): coppie allo specchio: bon / bonne, un / une, plein / pleine.
+- Lettura (5 min): cerca il nome di tre paesi o marche francesi con una nasale e leggili.
+
+## Giorno 5 | Le consonanti: ch, j, gn, r, ç, h
+obiettivo: Leggere le consonanti francesi senza «italianizzarle».
+breve: ch = «sc» di scena; j = «g» di garage; gn = «gn»; h = muta; r = in gola.
+
+### Lezione
+#### Le consonanti diverse
+| Scrittura | Suono | Esempi |
+| ch | sc di «scena» | **chat**, **chien** |
+| j, ge, gi | j di «garage» | **je**, **rouge**, **girafe** |
+| gn | gn di «bagno» | **champagne**, **montagne** |
+| qu | k | **qui**, **quatre** |
+| ç | s | **ça**, **français** |
+| h | non si pronuncia | **homme**, **hôtel** |
+
+---
+#### c e g
+Come in italiano cambiano secondo la vocale che segue, ma i suoni sono altri:
+
+- **c** + a, o, u = /k/: **café**; **c** + e, i = /s/: **merci**, **cinéma**
+- **g** + a, o, u = g dura: **garçon**; **g** + e, i = /j/: **orange**
+
+#### La r
+Si fa in fondo alla gola, come un leggero gargarismo: **Paris**, **merci**, **rouge**.
+
+> Se non ti viene, non bloccarti: con la pratica arriva. Meglio una r «italiana» detta con sicurezza che il silenzio.
+
+#### il, ill
+**ill** spesso suona «ii»: **fille** /fij/, **famille** /famìj/.
+
+### Parole
+le chat = il gatto [m] /lë sha/
+le chien = il cane [m] /lë shjẽ/
+le garçon = il ragazzo [m] /lë garsõ/
+la fille = la ragazza, la figlia [f] /la fij/
+un homme = un uomo [m] /ẽn òm/
+une femme = una donna, la moglie [f] /ün fam/
+un hôtel = un albergo [m] /ẽn otèl/
+la montagne = la montagna [f] /la mõtàgn/
+français = francese [agg] /frãsè/
+italien = italiano [agg] /italiẽ/
+je = io [pron] /jë/
+qui = chi [pron] /ki/
+quatre = quattro [num] /katr/
+ça = ciò, questo [pron] /sa/
+
+### Frasi
+Le chat et le chien. = Il gatto e il cane.
+Un homme et une femme. = Un uomo e una donna.
+Qui est-ce ? = Chi è?
+C'est un garçon français. = È un ragazzo francese.
+C'est une fille. = È una ragazza.
+Je suis italien. = Sono italiano.
+Ça va très bien. = Va benissimo.
+
+### Esercizi
+? «chat» si pronuncia… {/sha/ | /ciat/ | /kat/}
+? La «h» di «hôtel»… {non si sente | si aspira forte | suona come k}
+? «femme» si pronuncia… {/fam/ | /fem/ | /fèmme/} // È un'eccezione famosa.
+? In «garçon» la ç suona… {s | k | c di cena}
+> Scrivi «il cane» → le chien
+> Scrivi «un uomo» → un homme
+~ C'est un chien italien. = È un cane italiano.
+@ C'est un hôtel français. → Di che cosa si parla? {di un albergo | di un ristorante | di un uomo} = È un albergo francese.
+% Le garçon et la fille. = Il ragazzo e la ragazza.
+
+### Traduci
+Le garçon et le chien. = Il ragazzo e il cane.
+Une femme et un chat. = Una donna e un gatto.
+Une grande montagne. = Una grande montagna.
+Un bon hôtel italien. = Un buon albergo italiano.
+Qui ? Moi ? = Chi? Io?
+Quatre cafés, s'il vous plaît. = Quattro caffè, per favore.
+
+### Vivo
+- Ascolto (15 min): un video di «Easy French»: ogni volta che senti la r francese, ripeti la parola.
+- Parlato (10 min): frase da allenamento: «Un chasseur sachant chasser» (è uno scioglilingua vero).
+- Lettura (5 min): leggi i nomi di cinque città francesi su una mappa.
+
+## Giorno 6 | Accento, elisione e liaison
+obiettivo: Legare le parole come fanno i francesi.
+breve: Elisione: le, la, je, de perdono la vocale davanti a vocale: l'eau, j'aime.
+breve: Liaison: la consonante muta si sente davanti a vocale: les‿amis /lezamì/.
+
+### Lezione
+#### L'elisione (si vede)
+Davanti a vocale o h muta, **le, la, je, de, ne, ce, que** diventano **l', j', d', n', c', qu'**.
+
+- **la eau** → **l'eau**
+- **je aime** → **j'aime**
+- **ce est** → **c'est**
+
+---
+#### La liaison (si sente)
+Una consonante finale muta **si risveglia** se la parola dopo comincia per vocale.
+
+| Scritto | Si dice |
+| les amis | /le-z-amì/ |
+| un homme | /ẽ-n-òm/ |
+| vous avez | /vu-z-avé/ |
+| c'est un chat | /se-t-ẽ sha/ |
+
+> Dopo **et** la liaison non si fa mai: **et elle** /é èl/.
+
+#### Il ritmo
+Il francese corre in gruppi: l'accento sta in fondo al **gruppo**, non a ogni parola. **Comment allez-vous ?** /komã-t-alé-vù/ è un blocco solo.
+
+### Parole
+un ami = un amico [m] /ẽn amì/
+une amie = un'amica [f] /ün amì/
+les = i, gli, le [pron; articolo plurale] /le/
+le, la = il, la [pron; articolo singolare] /lë, la/
+c'est = è, questo è [espr] /se/
+j'aime = mi piace, amo [espr] /jèm/
+il = lui, egli [pron] /il/
+elle = lei, ella [pron] /èl/
+ou = o, oppure [cong] /u/
+où = dove [avv; l'accento distingue] /u/
+avec = con [prep] /avèk/
+très = molto [avv] /trè/
+la musique = la musica [f] /la müzìk/
+le cinéma = il cinema [m] /lë sinemà/
+
+### Frasi
+C'est un ami. = È un amico.
+Les amis de Julie. = Gli amici di Julie.
+J'aime le cinéma. = Mi piace il cinema.
+J'aime la musique italienne. = Mi piace la musica italiana.
+Il est avec une amie. = Lui è con un'amica.
+Un café ou un thé ? = Un caffè o un tè?
+Où est la maison ? = Dov'è la casa?
+
+### Esercizi
+? Scegli la forma giusta. {l'eau | la eau | le eau} // Davanti a vocale c'è l'elisione.
+? In «les amis», la s… {si sente come z | non si sente | si sente come s}
+? Che differenza c'è tra «ou» e «où»? {ou = o, où = dove | nessuna | ou = dove, où = o}
+? ___ aime la musique. {J' | Je | Le} = Amo la musica.
+> Scrivi «un amico» → un ami
+> Scrivi «mi piace il caffè» → j'aime le café = Mi piace il caffè.
+~ J'aime les amis de mon frère. = Mi piacciono gli amici di mio fratello.
+@ C'est une amie italienne. → Di chi si parla? {di un'amica | di un amico | di una sorella} = È un'amica italiana.
+% J'aime le cinéma. = Mi piace il cinema.
+
+### Traduci
+C'est une amie. = È un'amica.
+J'aime le pain et le vin. = Mi piacciono il pane e il vino.
+Où est le chien ? = Dov'è il cane?
+Il est avec un ami. = Lui è con un amico.
+Le cinéma ou la musique ? = Il cinema o la musica?
+C'est très beau. = È molto bello.
+
+### Vivo
+- Ascolto (15 min): ascolta «Comment ça va ?» in un video per principianti e segna le liaison che senti.
+- Parlato (10 min): leggi le frasi del giorno legando le parole, senza pause.
+- Scrivi (5 min): tre cose che ti piacciono, cominciando con «J'aime…».
+
+## Giorno 7 | Ripasso della settimana
+obiettivo: Leggere da solo un piccolo dialogo.
+
+### Lettura | Au café | Al bar
+Bonjour, madame ! = Buongiorno, signora!
+Bonjour, monsieur. = Buongiorno, signore.
+Un café et un verre d'eau, s'il vous plaît. = Un caffè e un bicchiere d'acqua, per favore.
+Et pour l'enfant ? = E per il bambino?
+Pour le garçon, du lait. = Per il ragazzo, del latte.
+Très bien. = Molto bene.
+Merci beaucoup. = Grazie mille.
+Au revoir et à bientôt ! = Arrivederci e a presto!
+
+### Domande
+? Che cosa ordina il cliente per sé? {un caffè e acqua | un tè e latte | vino e pane}
+? Che cosa prende il ragazzo? {latte | caffè | acqua}
+? Come si salutano alla fine? {Au revoir | Salut | Bonne nuit}
+
+### Traduci
+Bonsoir, un café, s'il vous plaît. = Buonasera, un caffè, per favore.
+J'aime la montagne et la musique. = Mi piacciono la montagna e la musica.
+C'est un garçon très grand. = È un ragazzo molto alto.
+Au revoir, madame, merci beaucoup. = Arrivederci, signora, grazie mille.
+Où est l'hôtel ? = Dov'è l'albergo?
+Le matin, un café au lait. = La mattina, un caffellatte.
+
+### Vivo
+- Ripasso (15 min): rileggi ad alta voce la lettura finché scorre senza intoppi.
+- Ascolto (15 min): riascolta il primo video di «Easy French» visto lunedì: quante parole in più riconosci?

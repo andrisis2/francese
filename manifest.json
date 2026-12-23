@@ -1,0 +1,15 @@
+{
+  "name": "Français — Impara il francese",
+  "short_name": "Français",
+  "description": "Dal primo bonjour al B2: un corso di francese per italiani in 365 giorni.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fb",
+  "theme_color": "#ffffff",
+  "lang": "it",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
