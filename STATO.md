@@ -5,9 +5,8 @@
   obiettivo B2; repository separato dal russo. L'app va fatta **tutta e
   completa**, con le stesse sezioni di quella russa e copertina francese.
 - **Funzioni:** complete (corso, pratica, teoria, tutor Chloé, grafica).
-- **Corso scritto:** completo, giorni 1-365 (`s01`-`s52`, l’esame finale è in `s52`).
-  seguendo `corso/PROGRAMMA.md` e `corso/FORMATO.md`. Per arrivare al B2
-  servono circa 4000 parole: 12-15 per lezione. Dal B1 la lezione può essere
-  in parte in francese, e le letture si allungano.
+- **Corso scritto:** completo, giorni 1-365 (`s01`-`s52`; l’esame finale, che
+  si supera col 60%, è in `s52`). Circa 4200 parole, 2200 frasi, 3000 esercizi.
+  Le correzioni si fanno nel sorgente della settimana, poi si ricostruisce.
 - **Non provato su un telefono vero:** voce, microfono, Chloé. I testi francesi
   non sono stati rivisti da un madrelingua.
