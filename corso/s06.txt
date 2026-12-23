@@ -1,0 +1,456 @@
+# Settimana 6 | Casa e routine
+
+## Giorno 36 | Le stanze della casa
+obiettivo: Descrivere la casa in cui abiti.
+breve: Il y a + stanze. Au rez-de-chaussée, au premier étage.
+
+### Lezione
+#### La casa
+- **J'habite dans un appartement.** Abito in un appartamento.
+- **J'habite dans une maison.** Abito in una casa indipendente.
+
+**Une pièce** è un locale; **une chambre** è la camera da letto.
+
+| Stanza | Francese |
+| soggiorno | **le salon** |
+| sala da pranzo | **la salle à manger** |
+| bagno | **la salle de bains** |
+| gabinetto | **les toilettes** |
+
+> Il bagno e il gabinetto in Francia sono spesso separati.
+
+---
+#### I piani
+**le rez-de-chaussée** (piano terra), **le premier étage**, **le deuxième étage**.
+
+**Chez moi, il y a quatre pièces.**
+
+### Parole
+l'appartement = l'appartamento [m] /lapartëmã/
+la pièce = il locale, la stanza [f] /la piès/
+le salon = il soggiorno [m] /lë salõ/
+la salle à manger = la sala da pranzo [f] /la sal a mãjé/
+la salle de bains = il bagno [f] /la sal dë bẽ/
+le balcon = il balcone [m] /lë balkõ/
+la cave = la cantina [f] /la kav/
+le garage = il garage [m] /lë garàj/
+l'escalier = le scale [m] /leskalié/
+l'ascenseur = l'ascensore [m] /lasãsör/
+l'étage = il piano [m] /letàj/
+le rez-de-chaussée = il piano terra [m] /lë red shosé/
+l'immeuble = il palazzo [m] /limöbl/
+clair = luminoso, chiaro [agg] /klèr/
+calme = tranquillo [agg] /kalm/
+
+### Frasi
+J'habite au troisième étage. = Abito al terzo piano.
+Il y a un balcon dans le salon. = C'è un balcone nel soggiorno.
+La salle de bains est petite mais claire. = Il bagno è piccolo ma luminoso.
+Il n'y a pas d'ascenseur dans l'immeuble. = Nel palazzo non c'è l'ascensore.
+Ma chambre donne sur le jardin. = La mia camera dà sul giardino.
+C'est un appartement calme. = È un appartamento tranquillo.
+
+### Esercizi
+? Dove si cucina? {dans la cuisine | dans la chambre | dans le garage}
+? «piano terra» è… {le rez-de-chaussée | le premier étage | la cave}
+? Il n'y a pas ___ ascenseur. {d' | un | l'} = Non c'è l'ascensore.
+? «Una stanza da letto» è… {une chambre | une pièce à vivre | un salon}
+> Scrivi «le scale» → l'escalier = le scale
+~ Nous avons trois pièces et un balcon. = Abbiamo tre locali e un balcone.
+@ Mon appartement est au deuxième étage. → Dove abita? {al secondo piano | al primo piano | al terzo piano} = Il mio appartamento è al secondo piano.
+% La cuisine est grande. = La cucina è grande.
+
+### Traduci
+Ma maison est grande et claire. = La mia casa è grande e luminosa.
+Il y a deux chambres. = Ci sono due camere.
+La salle de bains est à droite. = Il bagno è a destra.
+Nous habitons au premier étage. | On habite au premier étage. = Abitiamo al primo piano.
+Tu as un jardin ? = Hai un giardino?
+Il n'y a pas de garage. = Non c'è il garage.
+
+### Vivo
+- Parlato (15 min): fai il giro di casa e nomina ogni stanza ad alta voce.
+- Scrittura (10 min): descrivi il tuo appartamento in cinque frasi.
+
+## Giorno 37 | I mobili e le preposizioni di luogo
+obiettivo: Dire dove stanno le cose.
+breve: sur, sous, dans, devant, derrière, entre, à côté de, en face de.
+
+### Lezione
+#### Dov'è?
+| Preposizione | Significato |
+| **sur** | sopra |
+| **sous** | sotto |
+| **dans** | dentro |
+| **devant** | davanti a |
+| **derrière** | dietro |
+| **entre** | tra |
+| **à côté de** | accanto a |
+| **en face de** | di fronte a |
+
+**Devant, derrière, sur, sous** non vogliono **de**: **derrière la porte**.
+
+---
+#### Con de
+**À côté de, près de, loin de, au milieu de, en face de** si contraggono:
+
+- **à côté du lit** (de + le)
+- **près des fenêtres** (de + les)
+- **en face de la télé**
+
+### Parole
+le meuble = il mobile [m] /lë möbl/
+le canapé = il divano [m] /lë kanapé/
+le fauteuil = la poltrona [m] /lë fotöi/
+l'armoire = l'armadio [f] /larmuàr/
+l'étagère = la mensola, lo scaffale [f] /letajèr/
+le bureau = la scrivania, l'ufficio [m] /lë büró/
+le tapis = il tappeto [m] /lë tapì/
+la lampe = la lampada [f] /la lãp/
+le miroir = lo specchio [m] /lë miruàr/
+le frigo = il frigo [m] /lë frigó/
+entre = tra [prep] /ãtr/
+à côté de = accanto a [espr] /a koté dë/
+près de = vicino a [espr] /prè dë/
+loin de = lontano da [espr] /luẽ dë/
+en face de = di fronte a [espr] /ã fas dë/
+
+### Frasi
+Le canapé est en face de la télé. = Il divano è di fronte alla tivù.
+Le chat dort sur le fauteuil. = Il gatto dorme sulla poltrona.
+La lampe est à côté du lit. = La lampada è accanto al letto.
+Il y a un tapis sous la table. = C'è un tappeto sotto il tavolo.
+Mes clés sont sur l'étagère. = Le mie chiavi sono sulla mensola.
+L'armoire est entre la porte et la fenêtre. = L'armadio è tra la porta e la finestra.
+
+### Esercizi
+? Le chat est ___ la table. {sous | dedans | à côté} = Il gatto è sotto il tavolo.
+? La chaise est à côté ___ bureau. {du | de | de le} = La sedia è accanto alla scrivania.
+? «di fronte a» è… {en face de | derrière | près de}
+? J'habite loin ___ gares. {des | de les | du} = Abito lontano dalle stazioni.
+> Scrivi «lo specchio» → le miroir = lo specchio
+~ Le frigo est derrière la porte. = Il frigo è dietro la porta.
+@ Le livre est dans l'armoire. → Dov'è il libro? {nell'armadio | sull'armadio | sotto l'armadio} = Il libro è nell'armadio.
+% Le canapé est près de la fenêtre. = Il divano è vicino alla finestra.
+
+### Traduci
+La lampe est sur le bureau. = La lampada è sulla scrivania.
+Le miroir est à côté de la porte. = Lo specchio è accanto alla porta.
+Il y a un fauteuil près de la fenêtre. = C'è una poltrona vicino alla finestra.
+Où est le frigo ? = Dov'è il frigo?
+Mon sac est sous la chaise. = La mia borsa è sotto la sedia.
+La pharmacie est en face de la gare. = La farmacia è di fronte alla stazione.
+
+### Vivo
+- Gioco (10 min): nascondi un oggetto e descrivi dove si trova, con tre preposizioni.
+- Ascolto (20 min): guarda la visita di un appartamento francese in video e annota i mobili.
+
+## Giorno 38 | I verbi riflessivi
+obiettivo: Usare i verbi con il pronome: alzarsi, lavarsi…
+breve: me, te, se, nous, vous, se davanti al verbo.
+
+### Lezione
+#### Il pronome davanti
+| se lever (alzarsi) | |
+| je | **me lève** |
+| tu | **te lèves** |
+| il, elle | **se lève** |
+| nous | **nous levons** |
+| vous | **vous levez** |
+| ils, elles | **se lèvent** |
+
+Davanti a vocale: **je m'habille**, **tu t'habilles**, **il s'habille**.
+
+---
+#### Negazione e infinito
+- **Je ne me lève pas tôt.**
+- **Je vais me doucher.** Vado a fare la doccia.
+- **Tu dois te reposer.** Devi riposarti.
+
+> All'infinito il pronome cambia con la persona: non si dice «je vais se coucher».
+
+### Parole
+se lever = alzarsi [v] /së lëvé/
+se réveiller = svegliarsi [v] /së reveié/
+se laver = lavarsi [v] /së lavé/
+se doucher = fare la doccia [v] /së dushé/
+s'habiller = vestirsi [v] /sabijé/
+se coucher = andare a letto [v] /së kushé/
+se reposer = riposarsi [v] /së rëpozé/
+se dépêcher = sbrigarsi [v] /së depeshé/
+se brosser = spazzolarsi [v] /së brosé/
+se promener = passeggiare [v] /së promëné/
+la dent = il dente [f] /la dã/
+le réveil = la sveglia [m] /lë revèi/
+la douche = la doccia [f] /la dush/
+le pyjama = il pigiama [m] /lë pijamà/
+
+### Frasi
+Je me réveille à sept heures. = Mi sveglio alle sette.
+Tu te lèves tôt le dimanche ? = Ti alzi presto la domenica?
+Elle se douche le soir. = Lei si fa la doccia la sera.
+Nous nous habillons vite. = Ci vestiamo in fretta.
+Je me brosse les dents. = Mi lavo i denti.
+Ils se couchent tard. = Vanno a letto tardi.
+Dépêche-toi, on est en retard ! = Sbrigati, siamo in ritardo!
+
+### Esercizi
+? Je ___ réveille à six heures. {me | te | se} = Mi sveglio alle sei.
+? Nous ___ reposons. {nous | se | vous} = Ci riposiamo.
+? Il ___ habille. {s' | se | lui} = Si veste.
+? Je vais ___ coucher. {me | se | te} = Vado a letto.
+> Tu (se laver) → tu te laves
+> Ils (se promener) → ils se promènent
+~ Je ne me lève pas tôt. = Non mi alzo presto.
+@ Il se douche avant de sortir. → Quando fa la doccia? {prima di uscire | dopo essere uscito | la sera tardi} = Si fa la doccia prima di uscire.
+% Vous vous couchez à quelle heure ? = A che ora andate a letto?
+
+### Traduci
+Je me lève à huit heures. = Mi alzo alle otto.
+Tu te reposes l'après-midi ? = Ti riposi il pomeriggio?
+Elle s'habille dans la chambre. = Si veste in camera.
+Nous nous couchons tôt. | On se couche tôt. = Andiamo a letto presto.
+Les enfants se brossent les dents. = I bambini si lavano i denti.
+Je ne me douche pas le matin. = La mattina non faccio la doccia.
+
+### Vivo
+- Parlato (15 min): domattina, mentre ti prepari, di' ogni azione in francese.
+- Ascolto (15 min): cerca un video «ma routine du matin» e conta i verbi riflessivi.
+
+## Giorno 39 | La mia giornata
+obiettivo: Raccontare una giornata intera dall'inizio alla fine.
+breve: Unisci riflessivi, orari e connettivi: d'abord, ensuite, après.
+
+### Lezione
+#### Una giornata tipo
+**Je me réveille à sept heures. D'abord, je me douche, puis je prends le petit-déjeuner. À huit heures, je pars au travail. À midi, je déjeune avec mes collègues. Je rentre vers six heures. Le soir, je dîne, je regarde une série et je me couche.**
+
+#### I tre pasti
+- **le petit-déjeuner** — colazione
+- **le déjeuner** — pranzo
+- **le dîner** — cena
+
+---
+#### Verso, circa
+- **vers huit heures** = verso le otto
+- **de neuf heures à midi** = dalle nove a mezzogiorno
+- **jusqu'à minuit** = fino a mezzanotte
+
+### Parole
+le petit-déjeuner = la colazione [m] /lë pëtì dejöné/
+le déjeuner = il pranzo [m] /lë dejöné/
+le dîner = la cena [m] /lë diné/
+prendre = prendere [v] /prãdr/
+déjeuner = pranzare [v] /dejöné/
+dîner = cenare [v] /diné/
+rentrer = rientrare [v] /rãtré/
+la journée = la giornata [f] /la jurné/
+le collègue = il collega [m] /lë kolèg/
+la série = la serie [f] /la serì/
+vers = verso [prep] /vèr/
+jusqu'à = fino a [prep] /jüska/
+chaque = ogni [agg] /shak/
+normalement = di solito [avv] /normalmã/
+
+### Frasi
+Normalement, je déjeune à une heure. = Di solito pranzo all'una.
+Je rentre à la maison vers sept heures. = Rientro a casa verso le sette.
+Il travaille de neuf heures à cinq heures. = Lavora dalle nove alle cinque.
+Chaque matin, je prends le métro. = Ogni mattina prendo la metro.
+Nous dînons ensemble. = Ceniamo insieme.
+Elle lit jusqu'à minuit. = Legge fino a mezzanotte.
+
+### Esercizi
+? La mattina si fa… {le petit-déjeuner | le dîner | le déjeuner}
+? Je travaille ___ neuf heures à midi. {de | à | vers} = Lavoro dalle nove a mezzogiorno.
+? «ogni giorno» è… {chaque jour | toute jour | chacun jour}
+? «fino a» è… {jusqu'à | vers | depuis}
+> Scrivi «rientrare» → rentrer = rientrare
+~ Je prends le petit-déjeuner à la maison. = Faccio colazione a casa.
+@ Il rentre tard et il dîne seul. → Come cena? {da solo | con i colleghi | in famiglia} = Rientra tardi e cena da solo.
+% Chaque soir, je regarde une série. = Ogni sera guardo una serie.
+
+### Traduci
+Je me réveille vers six heures. = Mi sveglio verso le sei.
+Tu déjeunes avec tes collègues ? = Pranzi con i tuoi colleghi?
+Ma journée commence tôt. = La mia giornata comincia presto.
+Nous rentrons à la maison à huit heures. | On rentre à la maison à huit heures. = Rientriamo a casa alle otto.
+Normalement, elle dîne à sept heures. = Di solito cena alle sette.
+Il travaille jusqu'à six heures. = Lavora fino alle sei.
+
+### Vivo
+- Parlato (20 min): racconta la tua giornata di ieri al presente, con gli orari. Registrati e riascolta.
+- Lettura (10 min): cerca «la journée d'un boulanger» e leggi i primi paragrafi.
+
+## Giorno 40 | Faire e le faccende di casa
+obiettivo: Parlare dei lavori di casa con faire.
+breve: je fais, tu fais, il fait, nous faisons, vous faites, ils font.
+
+### Lezione
+#### Il verbo faire
+| faire | |
+| je | **fais** |
+| tu | **fais** |
+| il | **fait** |
+| nous | **faisons** /fëzõ/ |
+| vous | **faites** |
+| ils | **font** |
+
+---
+#### Le faccende
+- **faire le ménage** — fare le pulizie
+- **faire la vaisselle** — lavare i piatti
+- **faire la lessive** — fare il bucato
+- **faire les courses** — fare la spesa
+- **faire la cuisine** — cucinare
+- **faire le lit** — rifare il letto
+
+> **Qu'est-ce que tu fais ?** = che cosa fai? È una delle domande più usate.
+
+### Parole
+le ménage = le pulizie [m] /lë menàj/
+la vaisselle = i piatti da lavare [f] /la vesèl/
+la lessive = il bucato [f] /la lesìv/
+les courses = la spesa [f] /le kurs/
+faire la cuisine = cucinare [espr] /fèr la küizìn/
+ranger = mettere in ordine [v] /rãjé/
+nettoyer = pulire [v] /netuaié/
+laver = lavare [v] /lavé/
+repasser = stirare [v] /rëpasé/
+aider = aiutare [v] /edé/
+la poubelle = la pattumiera [f] /la pubèl/
+l'aspirateur = l'aspirapolvere [m] /laspiratör/
+sale = sporco [agg] /sal/
+propre = pulito [agg] /propr/
+
+### Frasi
+Le samedi, je fais le ménage. = Il sabato faccio le pulizie.
+Qui fait la vaisselle ce soir ? = Chi lava i piatti stasera?
+Mon mari fait très bien la cuisine. = Mio marito cucina benissimo.
+Nous faisons les courses ensemble. = Facciamo la spesa insieme.
+Tu ranges ta chambre ? = Metti in ordine la tua camera?
+La cuisine est propre. = La cucina è pulita.
+Les enfants aident leurs parents. = I bambini aiutano i genitori.
+
+### Esercizi
+? Vous ___ le ménage ? {faites | faisez | font} = Fate le pulizie?
+? Ils ___ les courses. {font | faisent | fait} = Fanno la spesa.
+? «lavare i piatti» è… {faire la vaisselle | faire la lessive | faire le lit}
+? Il contrario di «sale» è… {propre | clair | calme}
+> Nous (faire) → nous faisons
+> Tu (nettoyer) → tu nettoies
+~ Je fais mon lit chaque matin. = Rifaccio il letto ogni mattina.
+@ Ce soir, c'est moi qui fais la cuisine. → Chi cucina stasera? {chi parla | chi ascolta | nessuno} = Stasera cucino io.
+% La salle de bains est sale. = Il bagno è sporco.
+
+### Traduci
+Je fais les courses le samedi. = Faccio la spesa il sabato.
+Qu'est-ce que tu fais ce soir ? = Che cosa fai stasera?
+Elle fait la lessive. = Lei fa il bucato.
+Nous rangeons la maison. | On range la maison. = Mettiamo in ordine la casa.
+Vous faites la cuisine ? = Cucinate voi?
+Ma chambre est propre. = La mia camera è pulita.
+
+### Vivo
+- Azione (20 min): fai una faccenda di casa descrivendo ogni gesto in francese.
+- Ascolto (10 min): riascolta le frasi di oggi a velocità normale e ripetile subito.
+
+## Giorno 41 | Tous les jours, souvent, jamais
+obiettivo: Dire con che frequenza fai le cose.
+breve: toujours, souvent, parfois, rarement, ne… jamais: di solito dopo il verbo.
+
+### Lezione
+#### La scala della frequenza
+**toujours** → **souvent** → **parfois** → **rarement** → **ne … jamais**
+
+L'avverbio va **subito dopo il verbo**:
+
+- **Je mange souvent au restaurant.**
+- **Elle est toujours en retard.**
+- **Il ne fume jamais.**
+
+---
+#### Quante volte
+- **une fois par semaine** — una volta alla settimana
+- **deux fois par jour** — due volte al giorno
+- **tous les jours** — tutti i giorni
+- **tous les deux jours** — un giorno sì e uno no
+
+> **De temps en temps** = ogni tanto.
+
+### Parole
+toujours = sempre [avv] /tujùr/
+souvent = spesso [avv] /suvã/
+parfois = a volte [avv] /parfuà/
+rarement = raramente [avv] /rarmã/
+quelquefois = qualche volta [avv] /kelkëfuà/
+de temps en temps = ogni tanto [espr] /dë tãz ã tã/
+une fois = una volta [espr] /ün fuà/
+par = per, al [prep] /par/
+tous les jours = tutti i giorni [espr] /tu le jur/
+d'habitude = di solito [avv] /dabitüd/
+le temps = il tempo [m] /lë tã/
+la gymnastique = la ginnastica [f] /la jimnastìk/
+courir = correre [v] /kurìr/
+lire = leggere [v] /lir/
+écrire = scrivere [v] /ekrìr/
+
+### Frasi
+Je vais souvent au cinéma. = Vado spesso al cinema.
+Nous mangeons parfois au restaurant. = A volte mangiamo al ristorante.
+Il ne lit jamais le journal. = Non legge mai il giornale.
+Elle court deux fois par semaine. = Corre due volte alla settimana.
+D'habitude, je me couche à onze heures. = Di solito vado a letto alle undici.
+De temps en temps, j'écris à mon oncle. = Ogni tanto scrivo a mio zio.
+
+### Esercizi
+? Je vais ___ au marché. {souvent | jamais | ne} = Vado spesso al mercato.
+? Il ___ sort jamais. {ne | pas | non} = Non esce mai.
+? «una volta alla settimana» è… {une fois par semaine | une fois à la semaine | un temps par semaine}
+? Qual è la frequenza più alta? {toujours | souvent | parfois}
+> Scrivi «ogni tanto» → de temps en temps = ogni tanto
+~ Elle est toujours contente. = È sempre contenta.
+@ Je ne cours plus, mais je lis beaucoup. → Che cosa fa molto? {legge | corre | scrive} = Non corro più, ma leggo molto.
+% Tu écris souvent ? = Scrivi spesso?
+
+### Traduci
+Je lis tous les jours. = Leggo tutti i giorni.
+Tu cours souvent ? = Corri spesso?
+Il ne fait jamais le ménage. = Non fa mai le pulizie.
+Parfois, nous dînons dans le jardin. | Parfois, on dîne dans le jardin. = A volte ceniamo in giardino.
+D'habitude, je prends le métro. = Di solito prendo la metro.
+Elle écrit une fois par mois. = Scrive una volta al mese.
+
+### Vivo
+- Parlato (15 min): di' cinque cose che fai sempre, spesso, a volte, raramente e mai.
+- Lettura (15 min): leggi un breve questionario francese sulle abitudini e rispondi.
+
+## Giorno 42 | Ripasso della settimana
+obiettivo: Capire la descrizione di una casa e di una routine.
+
+### Lettura | Chez la famille Martin | Dalla famiglia Martin
+La famille Martin habite au deuxième étage d'un petit immeuble. = La famiglia Martin abita al secondo piano di un palazzetto.
+Leur appartement a quatre pièces et un balcon. = Il loro appartamento ha quattro locali e un balcone.
+Chaque matin, le père se lève le premier et fait le petit-déjeuner. = Ogni mattina il padre si alza per primo e prepara la colazione.
+La mère se douche vite et cherche toujours ses clés. = La madre fa la doccia in fretta e cerca sempre le chiavi.
+Les enfants ne se réveillent jamais à l'heure. = I bambini non si svegliano mai in orario.
+Le soir, ils rentrent vers six heures. = La sera rientrano verso le sei.
+D'habitude, le fils fait la vaisselle et la fille range le salon. = Di solito il figlio lava i piatti e la figlia riordina il soggiorno.
+Et le chat ? Il dort sur le canapé, en face de la télé. = E il gatto? Dorme sul divano, di fronte alla tivù.
+
+### Domande
+? A che piano abitano? {al secondo | al primo | al quarto}
+? Chi prepara la colazione? {il padre | la madre | la figlia}
+? Che cosa fa di solito il figlio? {lava i piatti | riordina il soggiorno | cerca le chiavi}
+? Dove dorme il gatto? {sul divano | sul balcone | sotto il letto}
+
+### Traduci
+Je me lève tôt et je fais le petit-déjeuner. = Mi alzo presto e preparo la colazione.
+Le balcon est à côté du salon. = Il balcone è accanto al soggiorno.
+Nous faisons souvent le ménage le dimanche. | On fait souvent le ménage le dimanche. = Spesso facciamo le pulizie la domenica.
+Il ne range jamais sa chambre. = Non mette mai in ordine la sua camera.
+Le canapé est entre la lampe et le fauteuil. = Il divano è tra la lampada e la poltrona.
+
+### Vivo
+- Scrittura (20 min): descrivi la mattina a casa tua, almeno otto frasi.
+- Parlato (10 min): leggila ad alta voce senza fermarti.

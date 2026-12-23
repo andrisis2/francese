@@ -1,0 +1,481 @@
+# Settimana 5 | L'ora e il calendario
+
+## Giorno 29 | Che ore sono?
+obiettivo: Chiedere e dire l'ora.
+breve: Il est + numero + heure(s). Poi i minuti: et quart, et demie, moins le quart.
+breve: Midi = mezzogiorno, minuit = mezzanotte.
+
+### Lezione
+#### La domanda
+**Quelle heure est-il ?** (formale) · **Il est quelle heure ?** (parlato).
+
+La risposta comincia sempre con **Il est** al singolare, anche quando in italiano diciamo «sono»:
+
+- **Il est une heure.** È l'una.
+- **Il est trois heures.** Sono le tre.
+- **Il est midi.** È mezzogiorno.
+- **Il est minuit.** È mezzanotte.
+
+La parola **heure** non si può saltare: «sono le tre» non è «il est trois».
+
+---
+#### I minuti
+| Ora | Si dice |
+| 3:10 | **trois heures dix** |
+| 3:15 | **trois heures et quart** |
+| 3:30 | **trois heures et demie** |
+| 3:40 | **quatre heures moins vingt** |
+| 3:45 | **quatre heures moins le quart** |
+
+> Negli orari ufficiali (treni, cinema) si conta fino a 24: **quinze heures quarante**.
+
+#### A che ora?
+**À quelle heure ?** — **À huit heures.** Attenzione ai legamenti: **deux heures** /dëzör/, **six heures** /sizör/, **neuf heures** /növör/.
+
+### Parole
+l'heure = l'ora [f] /lör/
+la minute = il minuto [f] /la minüt/
+midi = mezzogiorno [m] /midì/
+minuit = mezzanotte [m] /minüì/
+le quart = il quarto [m] /lë kar/
+et demie = e mezza [espr] /é dëmì/
+moins = meno [avv] /muẽ/
+quelle heure est-il ? = che ora è? [espr] /kel ör etìl/
+à quelle heure = a che ora [espr] /a kel ör/
+la montre = l'orologio (da polso) [f] /la mõtr/
+commencer = cominciare [v] /komãsé/
+le cours = il corso, la lezione [m] /lë kur/
+le rendez-vous = l'appuntamento [m] /lë rãdevù/
+tôt = presto [avv] /tò/
+tard = tardi [avv] /tar/
+
+### Frasi
+Quelle heure est-il, s'il vous plaît ? = Che ora è, per favore?
+Il est deux heures et quart. = Sono le due e un quarto.
+Il est midi moins dix. = È mezzogiorno meno dieci.
+Le cours commence à neuf heures. = La lezione comincia alle nove.
+J'ai un rendez-vous à cinq heures et demie. = Ho un appuntamento alle cinque e mezza.
+Il est tard, au revoir ! = È tardi, arrivederci!
+
+### Esercizi
+? ___ est une heure. {Il | Elle | C'} = È l'una.
+? Il est trois ___. {heures | heure | ore} = Sono le tre.
+? 8:15 si dice… {huit heures et quart | huit heures moins le quart | huit heures et demie}
+? 6:45 si dice… {sept heures moins le quart | six heures et quart | sept heures et quart}
+> Scrivi «mezzogiorno» → midi = mezzogiorno
+~ Le cours commence à dix heures. = La lezione comincia alle dieci.
+@ Il est quatre heures vingt. → Che ora è? {4:20 | 4:40 | 3:20} = Sono le quattro e venti.
+% Il est minuit. = È mezzanotte.
+
+### Traduci
+Il est une heure et demie. = È l'una e mezza.
+À quelle heure est ton rendez-vous ? | Ton rendez-vous est à quelle heure ? = A che ora è il tuo appuntamento?
+Il est neuf heures moins le quart. = Sono le nove meno un quarto.
+Le cours commence à midi. = La lezione comincia a mezzogiorno.
+Il est trop tôt. = È troppo presto.
+J'ai une nouvelle montre. = Ho un orologio nuovo.
+
+### Vivo
+- Parlato (10 min): ogni volta che guardi l'orologio oggi, di' l'ora ad alta voce in francese.
+- Ascolto (20 min): guarda l'inizio di un telegiornale francese in rete e cerca di cogliere l'orario annunciato.
+
+## Giorno 30 | Giorni, mesi, date
+obiettivo: Dire che giorno è e quando è il tuo compleanno.
+breve: le + numero + mese: le 3 mai. Solo il primo è «premier».
+breve: Giorni e mesi sono maschili e minuscoli.
+
+### Lezione
+#### La settimana
+**lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.**
+
+- **Lundi, je travaille.** Lunedì (questo) lavoro.
+- **Le lundi, je travaille.** Il lunedì (tutti) lavoro.
+
+#### I mesi
+**janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.**
+
+---
+#### La data
+**Nous sommes le 14 juillet.** oppure **C'est le 14 juillet.**
+
+- Si usano i numeri normali: **le deux mai, le trois mai**…
+- Eccezione: **le premier mai** (il primo).
+- Il mese: **en mai** oppure **au mois de mai**.
+
+> **Aujourd'hui, on est quel jour ?** — **On est jeudi.**
+
+### Parole
+lundi = lunedì [m] /lẽdì/
+mardi = martedì [m] /mardì/
+mercredi = mercoledì [m] /merkrëdì/
+jeudi = giovedì [m] /jödì/
+vendredi = venerdì [m] /vãdrëdì/
+samedi = sabato [m] /samdì/
+dimanche = domenica [m] /dimãsh/
+le jour = il giorno [m] /lë jur/
+la semaine = la settimana [f] /la sëmèn/
+le mois = il mese [m] /lë muà/
+l'année = l'anno [f] /lané/
+janvier = gennaio [m] /jãvié/
+février = febbraio [m] /fevrié/
+mars = marzo [m] /mars/
+avril = aprile [m] /avrìl/
+mai = maggio [m] /mè/
+juin = giugno [m] /jüẽ/
+juillet = luglio [m] /jüiè/
+août = agosto [m] /ut/
+septembre = settembre [m] /septãbr/
+octobre = ottobre [m] /oktòbr/
+novembre = novembre [m] /novãbr/
+décembre = dicembre [m] /desãbr/
+l'anniversaire = il compleanno [m] /lanivèrsèr/
+premier = primo [num; femminile première] /prëmié/
+
+### Frasi
+Aujourd'hui, nous sommes mercredi. = Oggi è mercoledì.
+Mon anniversaire est le cinq avril. = Il mio compleanno è il cinque aprile.
+La fête est samedi soir. = La festa è sabato sera.
+Le dimanche, je ne travaille pas. = La domenica non lavoro.
+En août, nous allons en Italie. = In agosto andiamo in Italia.
+C'est le premier janvier. = È il primo gennaio.
+Il y a sept jours dans une semaine. = Ci sono sette giorni in una settimana.
+
+### Esercizi
+? Dopo mardi viene… {mercredi | jeudi | lundi}
+? Il primo maggio si dice… {le premier mai | le un mai | le première mai}
+? ___ août, il fait chaud. {En | À | Au} = In agosto fa caldo.
+? «La domenica (tutte le domeniche)» si dice… {le dimanche | dimanche | au dimanche}
+> Scrivi «giovedì» → jeudi = giovedì
+~ Mon anniversaire est en juin. = Il mio compleanno è in giugno.
+@ Le rendez-vous est vendredi à trois heures. → Quando è l'appuntamento? {venerdì alle tre | martedì alle tre | venerdì alle due} = L'appuntamento è venerdì alle tre.
+% Nous sommes le douze mars. = È il dodici marzo.
+
+### Traduci
+Aujourd'hui, nous sommes lundi. | Aujourd'hui, on est lundi. = Oggi è lunedì.
+Mon anniversaire est en octobre. = Il mio compleanno è in ottobre.
+Le samedi, je joue avec mes amis. = Il sabato gioco con i miei amici.
+C'est le premier avril. = È il primo di aprile.
+La semaine est longue. = La settimana è lunga.
+Quel jour est ton anniversaire ? = Che giorno è il tuo compleanno?
+
+### Vivo
+- Scrittura (10 min): scrivi in francese le date di compleanno di cinque persone che conosci.
+- Telefono (5 min): metti il calendario del telefono in francese per questa settimana.
+- Ascolto (15 min): cerca una canzone o un video che elenchi i mesi e ripetili.
+
+## Giorno 31 | I verbi in -ir (finir)
+obiettivo: Usare i verbi del tipo finir.
+breve: finir: finis, finis, finit, finissons, finissez, finissent.
+
+### Lezione
+#### Il secondo gruppo
+| Persona | finir |
+| je | **finis** |
+| tu | **finis** |
+| il, elle | **finit** |
+| nous | **finissons** |
+| vous | **finissez** |
+| ils, elles | **finissent** |
+
+Al singolare le tre forme suonano uguali: /finì/. Al plurale si sente **-iss-**.
+
+> Funzionano così: **choisir** (scegliere), **réussir** (riuscire), **remplir** (riempire), **grandir** (crescere), **réfléchir** (riflettere).
+
+---
+#### Molti vengono da un aggettivo
+- **grand** → **grandir** (crescere)
+- **rouge** → **rougir** (arrossire)
+- **vieux** → **vieillir** (invecchiare)
+- **gros** → **grossir** (ingrassare)
+
+### Parole
+finir = finire [v] /finìr/
+choisir = scegliere [v] /shuazìr/
+réussir = riuscire [v] /reüsìr/
+remplir = riempire [v] /rãplìr/
+grandir = crescere [v] /grãdìr/
+réfléchir = riflettere [v] /refleshìr/
+grossir = ingrassare [v] /grosìr/
+maigrir = dimagrire [v] /megrìr/
+obéir = ubbidire [v] /obeìr/
+le film = il film [m] /lë film/
+le menu = il menu (fisso) [m] /lë mënü/
+le formulaire = il modulo [m] /lë formülèr/
+l'examen = l'esame [m] /legzamẽ/
+vite = in fretta [avv] /vit/
+
+### Frasi
+Je finis le travail à six heures. = Finisco il lavoro alle sei.
+Vous choisissez un menu ? = Scegliete un menu?
+Les enfants grandissent vite. = I bambini crescono in fretta.
+Elle réussit toujours ses examens. = Supera sempre gli esami.
+Nous remplissons le formulaire. = Compiliamo il modulo.
+Tu réfléchis trop. = Rifletti troppo.
+
+### Esercizi
+? Nous ___ (finir) à midi. {finissons | finons | finissez} = Finiamo a mezzogiorno.
+? Tu ___ (choisir) le film. {choisis | choisit | choisisses} = Scegli tu il film.
+? Ils ___ (réussir). {réussissent | réussent | réussit} = Ci riescono.
+? Il ___ (remplir) le verre. {remplit | remplis | remplie} = Riempie il bicchiere.
+> Vous (finir) → vous finissez
+> Je (réfléchir) → je réfléchis
+~ Le cours finit à cinq heures. = La lezione finisce alle cinque.
+@ Ma fille grandit beaucoup. → Di chi parla? {della figlia | del figlio | della nipote} = Mia figlia cresce molto.
+% Nous choisissons un cadeau. = Scegliamo un regalo.
+
+### Traduci
+Je finis à huit heures. = Finisco alle otto.
+Tu choisis le menu ? = Scegli tu il menu?
+Les enfants n'obéissent pas. = I bambini non ubbidiscono.
+Nous finissons le travail demain. | On finit le travail demain. = Finiamo il lavoro domani.
+Elle grandit vite. = Cresce in fretta.
+Vous remplissez le formulaire ? = Compilate il modulo?
+
+### Vivo
+- Parlato (10 min): racconta a che ora cominci e finisci le tue attività di oggi.
+- Ascolto (20 min): guarda una breve ricetta in francese e segna i verbi che senti.
+
+## Giorno 32 | Partir, sortir, dormir
+obiettivo: Parlare di uscite, partenze e sonno.
+breve: partir, sortir, dormir: je pars, je sors, je dors; al plurale torna la consonante.
+
+### Lezione
+#### Un altro tipo di -ir
+Questi verbi **non** hanno -iss-:
+
+| | partir | sortir | dormir |
+| je | **pars** | **sors** | **dors** |
+| tu | **pars** | **sors** | **dors** |
+| il | **part** | **sort** | **dort** |
+| nous | **partons** | **sortons** | **dormons** |
+| vous | **partez** | **sortez** | **dormez** |
+| ils | **partent** | **sortent** | **dorment** |
+
+> Il trucco: al singolare sparisce la consonante (/par/), al plurale ricompare (/part/).
+
+---
+#### Sortir, partir, quitter
+- **sortir** = uscire: **Je sors ce soir.**
+- **partir** = andare via: **Je pars demain.**
+- **quitter** + qualcosa = lasciare: **Je quitte la maison à huit heures.**
+
+### Parole
+partir = partire [v] /partìr/
+sortir = uscire [v] /sortìr/
+dormir = dormire [v] /dormìr/
+sentir = sentire (odore), profumare [v] /sãtìr/
+servir = servire [v] /servìr/
+mentir = mentire [v] /mãtìr/
+quitter = lasciare [v] /kité/
+la nuit = la notte [f] /la nüì/
+ce soir = stasera [espr] /së suar/
+cette nuit = stanotte [espr] /set nüì/
+le train = il treno [m] /lë trẽ/
+l'avion = l'aereo [m] /laviõ/
+les vacances = le vacanze [f] /le vakãs/
+la soirée = la serata [f] /la suaré/
+
+### Frasi
+Je pars en vacances samedi. = Parto in vacanza sabato.
+Tu sors ce soir ? = Esci stasera?
+Le train part à sept heures. = Il treno parte alle sette.
+Les enfants dorment déjà. = I bambini dormono già.
+Cette soupe sent bon. = Questa zuppa ha un buon profumo.
+Nous sortons avec des amis. = Usciamo con degli amici.
+Vous dormez bien ? = Dormite bene?
+
+### Esercizi
+? Je ___ (partir) demain. {pars | part | partis} = Parto domani.
+? Elle ___ (dormir) beaucoup. {dort | dors | dormit} = Dorme molto.
+? Ils ___ (sortir) souvent. {sortent | sortissent | sorts} = Escono spesso.
+? «Lascio l'ufficio» si dice… {Je quitte le bureau. | Je pars le bureau. | Je sors le bureau.}
+> Nous (partir) → nous partons
+> Tu (dormir) → tu dors
+~ L'avion part à midi. = L'aereo parte a mezzogiorno.
+@ Ce soir, je ne sors pas. → Che cosa fa stasera? {resta a casa | esce | parte} = Stasera non esco.
+% Vous partez en vacances ? = Partite per le vacanze?
+
+### Traduci
+Je dors huit heures. = Dormo otto ore.
+Tu pars quand ? | Quand est-ce que tu pars ? = Quando parti?
+Elle ne sort pas ce soir. = Stasera non esce.
+Nous partons en avion. | On part en avion. = Partiamo in aereo.
+Le train part à midi. = Il treno parte a mezzogiorno.
+Ils dorment dans la chambre. = Dormono in camera.
+
+### Vivo
+- Scrittura (10 min): scrivi quattro righe su quando esci, quando parti e quanto dormi.
+- Ascolto (20 min): ascolta «Frère Jacques» o un'altra filastrocca e ripetila.
+
+## Giorno 33 | Quando? Prima, dopo, presto, tardi
+obiettivo: Mettere in ordine le azioni nel tempo.
+breve: d'abord, puis, ensuite, enfin · avant, après.
+
+### Lezione
+#### Raccontare in ordine
+- **d'abord** = per prima cosa
+- **puis / ensuite** = poi
+- **après** = dopo
+- **enfin** = infine
+
+**D'abord je mange, puis je pars.**
+
+#### Prima e dopo
+- **avant** + nome: **avant le cours** (prima della lezione)
+- **avant de** + infinito: **avant de sortir** (prima di uscire)
+- **après** + nome: **après le travail** (dopo il lavoro)
+
+---
+#### Domani, dopodomani, la prossima
+| Francese | Italiano |
+| **hier** | ieri |
+| **aujourd'hui** | oggi |
+| **demain** | domani |
+| **après-demain** | dopodomani |
+| **la semaine prochaine** | la settimana prossima |
+
+### Parole
+d'abord = per prima cosa [avv] /dabòr/
+puis = poi [avv] /püì/
+ensuite = in seguito, poi [avv] /ãsüìt/
+enfin = infine [avv] /ãfẽ/
+avant = prima [prep] /avã/
+après = dopo [prep] /aprè/
+hier = ieri [avv] /ièr/
+après-demain = dopodomani [avv] /aprè dëmẽ/
+prochain = prossimo [agg; femminile prochaine] /proshẽ/
+l'après-midi = il pomeriggio [m] /laprèmidì/
+la matinée = la mattinata [f] /la matiné/
+en retard = in ritardo [espr] /ã rëtàr/
+à l'heure = in orario [espr] /a lör/
+en avance = in anticipo [espr] /ãn avãs/
+attendre = aspettare [v] /atãdr/
+
+### Frasi
+D'abord je travaille, ensuite je joue. = Prima lavoro, poi gioco.
+Après le cours, on prend un café ? = Dopo la lezione prendiamo un caffè?
+Avant de partir, je ferme la fenêtre. = Prima di partire chiudo la finestra.
+La semaine prochaine, je suis à Lyon. = La settimana prossima sono a Lione.
+Le train est en retard. = Il treno è in ritardo.
+J'attends depuis une heure. = Aspetto da un'ora.
+
+### Esercizi
+? ___ le travail, je rentre. {Après | Avant de | Puis} = Dopo il lavoro rientro.
+? Avant ___ sortir, je mange. {de | à | que} = Prima di uscire mangio.
+? «dopodomani» si dice… {après-demain | avant-hier | demain matin}
+? Il contrario di «en avance» è… {en retard | à l'heure | tôt}
+> Scrivi «poi» → puis / ensuite = poi
+~ Je dors toujours l'après-midi. = Dormo sempre il pomeriggio.
+@ D'abord il mange, puis il dort. → Che cosa fa per primo? {mangia | dorme | esce} = Prima mangia, poi dorme.
+% La semaine prochaine. = La settimana prossima.
+
+### Traduci
+Après le travail, je joue avec mes enfants. = Dopo il lavoro gioco con i miei bambini.
+Tu es en retard. = Sei in ritardo.
+D'abord je mange, puis je travaille. | D'abord je mange, ensuite je travaille. = Prima mangio, poi lavoro.
+Nous partons après-demain. | On part après-demain. = Partiamo dopodomani.
+Le cours est l'après-midi. = La lezione è il pomeriggio.
+Il est à l'heure. = È in orario.
+
+### Vivo
+- Parlato (15 min): racconta che cosa farai stasera usando d'abord, puis, après, enfin.
+- Ascolto (15 min): ascolta un bollettino di stazione o un annuncio in rete e cerca «retard».
+
+## Giorno 34 | L'appuntamento
+obiettivo: Fissare, spostare e disdire un appuntamento.
+breve: On se voit quand ? — Jeudi, ça te va ?
+
+### Lezione
+#### Proporre
+- **On se voit samedi ?** Ci vediamo sabato?
+- **Tu es libre demain ?** Sei libero domani?
+- **Ça te va à huit heures ?** Ti va alle otto?
+
+#### Rispondere
+| Sì | No |
+| **D'accord !** | **Désolé, je ne peux pas.** |
+| **Ça marche !** | **Je suis pris samedi.** |
+| **Avec plaisir.** | **Une autre fois ?** |
+
+---
+#### Dove?
+**On se retrouve où ?** — **Devant le cinéma.**
+
+> Con chi si dà del **vous**: **Ça vous convient ?** (le va bene?) · **Je voudrais prendre rendez-vous.**
+
+### Parole
+libre = libero [agg] /libr/
+pris = occupato, preso [agg; femminile prise] /prì/
+d'accord = d'accordo [espr] /dakòr/
+ça marche = va bene [espr] /sa marsh/
+avec plaisir = con piacere [espr] /avèk plezìr/
+on se voit = ci vediamo [espr] /õ së vuà/
+on se retrouve = ci troviamo [espr] /õ së rëtrùv/
+ça te va ? = ti va bene? [espr] /sa të va/
+une autre fois = un'altra volta [espr] /ün ótr fuà/
+occupé = impegnato [agg] /oküpé/
+proposer = proporre [v] /propozé/
+accepter = accettare [v] /akseptè/
+annuler = annullare [v] /anülé/
+peut-être = forse [avv] /pöt ètr/
+
+### Frasi
+On se voit samedi soir ? = Ci vediamo sabato sera?
+Tu es libre demain après-midi ? = Sei libero domani pomeriggio?
+Désolé, je suis occupé mardi. = Mi spiace, martedì sono impegnato.
+On se retrouve devant la gare. = Ci troviamo davanti alla stazione.
+Jeudi à six heures, ça vous va ? = Giovedì alle sei le va bene?
+Je voudrais annuler mon rendez-vous. = Vorrei disdire il mio appuntamento.
+Avec plaisir, à samedi ! = Con piacere, a sabato!
+
+### Esercizi
+? Tu es ___ ce soir ? {libre | ouvert | gratuit} = Sei libero stasera?
+? «Va bene!» alla francese: {Ça marche ! | Ça va pas ! | De rien !}
+? On se retrouve ___ ? — Devant le cinéma. {où | quand | qui} = Dove ci troviamo?
+? «Vorrei disdire» è… {Je voudrais annuler. | Je voudrais accepter. | Je voudrais proposer.}
+> Scrivi «forse» → peut-être = forse
+~ On se voit la semaine prochaine ? = Ci vediamo la settimana prossima?
+@ Désolée, je ne suis pas libre vendredi. → Che cosa risponde? {venerdì non può | venerdì va bene | non sa ancora} = Mi spiace, venerdì non sono libera.
+% D'accord, à demain. = D'accordo, a domani.
+
+### Traduci
+Tu es libre samedi ? = Sei libero sabato?
+Désolé, je suis occupé. = Mi spiace, sono impegnato.
+On se voit à huit heures ? = Ci vediamo alle otto?
+D'accord, avec plaisir. = D'accordo, con piacere.
+Peut-être une autre fois. = Forse un'altra volta.
+Elle accepte le rendez-vous. = Lei accetta l'appuntamento.
+
+### Vivo
+- Parlato (15 min): inventa una telefonata in cui inviti un amico, riceve un no e trovate un altro giorno.
+- Scrittura (10 min): scrivi il messaggio con cui disdici un appuntamento.
+
+## Giorno 35 | Ripasso della settimana
+obiettivo: Capire il programma di una settimana piena.
+
+### Lettura | La semaine de Chloé | La settimana di Chloé
+Je m'appelle Chloé et j'habite à Paris. = Mi chiamo Chloé e abito a Parigi.
+Le lundi, je commence à huit heures et je finis tard. = Il lunedì comincio alle otto e finisco tardi.
+Le mardi après-midi, j'ai un cours d'italien. = Il martedì pomeriggio ho un corso di italiano.
+Mercredi prochain, je dîne avec mon frère : c'est son anniversaire. = Mercoledì prossimo ceno con mio fratello: è il suo compleanno.
+Le jeudi soir, je ne sors pas, je dors tôt. = Il giovedì sera non esco, vado a letto presto.
+Le vendredi, après le travail, je choisis un film. = Il venerdì, dopo il lavoro, scelgo un film.
+Et le samedi ? D'abord le marché, puis le sport, enfin une soirée avec des amis. = E il sabato? Prima il mercato, poi lo sport, infine una serata con amici.
+Le dimanche, je suis libre. On se voit ? = La domenica sono libera. Ci vediamo?
+
+### Domande
+? Quando comincia alle otto? {il lunedì | il martedì | la domenica}
+? Di chi è il compleanno? {del fratello | di Chloé | di un'amica}
+? Che cosa fa il giovedì sera? {va a letto presto | guarda un film | esce}
+? Quando è libera? {la domenica | il sabato | il mercoledì}
+
+### Traduci
+Il est sept heures et demie. = Sono le sette e mezza.
+Le mardi, je finis à cinq heures. = Il martedì finisco alle cinque.
+Nous partons en vacances en juillet. | On part en vacances en juillet. = Partiamo per le vacanze in luglio.
+Après le cours, je sors avec des amis. = Dopo la lezione esco con degli amici.
+On se voit dimanche après-midi ? = Ci vediamo domenica pomeriggio?
+
+### Vivo
+- Scrittura (15 min): scrivi la tua settimana tipo, almeno una frase per giorno.
+- Parlato (15 min): leggila ad alta voce e registrati.
