@@ -1,16 +1,27 @@
 # Progetto Francese — istruzioni per Claude
 
 PWA per imparare il francese (da zero al B2, per italiani). Sorella
-dell'app russa (`andrisis2/russo`). **Leggi `STATO.md`** prima di lavorare.
+dell'app russa (`andrisis2/russo`), di cui ha tutte le sezioni.
+**Leggi `STATO.md`** prima di lavorare.
 
 ## File
-- `index.html`, `app.css`, `app.js` — l'app, senza librerie né build.
+- App, senza librerie né build, caricata in quest'ordine:
+  `base.js` (memoria, voce, SRS, navigazione) · `sessioni.js` (motore degli
+  esercizi) · `spiega.js` · `pratica.js` · `teoria.js` · `tutor.js` (Chloé,
+  Gemini con la chiave dell'utente) · `app.js` (corso, home, avvio). `app.css`.
+- `index.html` — **generato** da `python3 arte/pagina.py` (skyline e schermate
+  d'avvio).
 - `corso/` — sorgenti del corso: `PROGRAMMA.md` (i 365 titoli), `FORMATO.md`,
-  `sNN.txt` (una settimana per file).
-- `corso.json` — **generato** da `python3 scripts/build_corso.py`: non si
-  modifica a mano. Si fa commit dei sorgenti e del json insieme.
+  `sNN.txt` (una settimana per file). `corso.json` è **generato** da
+  `python3 scripts/build_corso.py`; `scripts/coniuga.py` coniuga da solo ogni
+  parola segnata `[v]`.
+- `contenuti/` — dialoghi, letture, cultura, regole, frasario… (vedi
+  `contenuti/FORMATO.md`). `dati.json` è **generato** da
+  `python3 scripts/build_dati.py`.
+- `arte/` — copertina e ritratto di Chloé (`copertina.py`, poi
+  `node arte/rendi.js <font Baloo 2>`).
 - `sw.js` — service worker. Cambiando i file dell'app si alza il numero in
-  `CACHE`.
+  `CACHE`; un file nuovo va aggiunto anche a `FILE`.
 
 ## Regole
 - Il dominio `andrisis2.github.io` è condiviso con le altre app: chiavi di
@@ -18,6 +29,7 @@ dell'app russa (`andrisis2/russo`). **Leggi `STATO.md`** prima di lavorare.
   non si cancellano mai cache o chiavi di altri.
 - Gli id di parole, frasi ed esercizi nascono dal testo: cambiare una frase
   ne azzera il ripasso.
-- «Traduci» usa solo parole e grammatica già introdotte; il build deve finire
-  con 0 avvisi (le parole le controlla lui, la grammatica va controllata a mano).
+- «Traduci» usa solo parole e grammatica già introdotte; i due build devono
+  finire con 0 avvisi (le parole le controlla il build, la grammatica va
+  controllata a mano).
 - Deploy: GitHub Pages da `main`.

@@ -12,6 +12,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from coniuga import coniuga  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CORSO = ROOT / "corso"
 
@@ -152,7 +155,7 @@ def leggi_settimana(percorso):
         m = re.match(r"## Giorno (\d+) \| (.+)", riga)
         if m:
             g = {"g": int(m[1]), "titolo": m[2].strip(), "obiettivo": "", "breve": [],
-                 "lezione": [], "parole": [], "verbi": [], "frasi": [], "esercizi": [],
+                 "lezione": [], "parole": [], "frasi": [], "esercizi": [],
                  "traduci": [], "vivo": [], "domande": [], "lettura": None}
             giorni[g["g"]] = g
             sez = None
@@ -176,17 +179,6 @@ def leggi_settimana(percorso):
             g["lezione"].append(riga)
         elif sez == "Parole":
             g["parole"].append(parola(riga, dove))
-        elif sez == "Verbi":
-            nome, resto = riga.split(" = ", 1)
-            pezzi = [p.strip() for p in resto.split("|")]
-            tempi = {}
-            for p in pezzi[1:]:
-                tempo, forme = p.split(":", 1)
-                forme = [f.strip() for f in forme.split(",")]
-                if len(forme) != 6:
-                    errore(f"{dove}: servono 6 forme")
-                tempi[tempo.strip()] = forme
-            g["verbi"].append({"inf": nome.strip(), "it": pezzi[0], "tempi": tempi})
         elif sez == "Frasi":
             fr, it, nota = coppia(riga, dove)
             d = {"id": hid("cf", fr), "fr": fr, "it": it}
@@ -238,17 +230,30 @@ def gettoni(testo):
     testo = testo.lower().replace("’", "'")
     return [t for t in re.findall(r"[a-zàâäçéèêëîïôöùûüœæ]+(?:-[a-zàâäçéèêëîïôöùûüœæ]+)*", testo)]
 
+# femminili e plurali regolari: desinenza flessa -> desinenza della voce
+REGOLE = [("euse", "eur"), ("euse", "eux"), ("ive", "if"), ("ère", "er"), ("enne", "en"), ("elle", "el"),
+          ("onne", "on"), ("che", "c"), ("aux", "al"), ("eaux", "eau"), ("rice", "eur"), ("ette", "et"),
+          ("lle", "l"), ("sse", "s"), ("gue", "g"), ("ète", "et")]
+
 def conosciuta(tok, noti):
     if tok in ELISIONI or tok in NOMI_OK or tok in noti:
         return True
     if FLESSIONI.get(tok) in noti:
         return True
-    for fine in ("es", "e", "s", "x"):
-        if tok.endswith(fine) and tok[: -len(fine)] in noti:
+    prove = [tok] + ([tok[:-1]] if tok.endswith(("s", "x")) else [])
+    for t in prove:
+        if t in noti or FLESSIONI.get(t) in noti:
             return True
-    if "-" in tok:                      # inversione: avez-vous, est-ce
+        if t.endswith("e") and t[:-1] in noti:
+            return True
+        for fine, base in REGOLE:
+            if t.endswith(fine) and t[: -len(fine)] + base in noti:
+                return True
+    if "-" in tok:                      # inversione: avez-vous, est-ce, lève-toi
         return all(conosciuta(p, noti) for p in tok.split("-") if p != "t")
     return False
+
+VERBO = re.compile(r"^(se |s'|s’)?(en )?[a-zàâçéèêëîïôûü]+(er|ir|re|ïr)$")
 
 def main():
     moduli, settimane, titoli, modulo_di = leggi_programma()
@@ -259,7 +264,7 @@ def main():
                 errore(f"giorno {n} scritto due volte")
             scritti[n] = g
 
-    viste, ids, noti, giorni = {}, {}, set(), []
+    viste, ids, noti, giorni, verbi = {}, {}, set(), [], []
     for n in range(1, 366):
         s = (n - 1) // 7 + 1
         base = {"g": n, "s": s, "m": modulo_di[n], "tipo": tipo_di(n), "titolo": titoli[n]}
@@ -279,11 +284,19 @@ def main():
                 avviso(f"giorno {n}: «{w['fr']}» già introdotta il giorno {viste[k]}")
             viste[k] = n
             noti.update(gettoni(w["fr"]))
-        for v in g["verbi"]:
-            noti.update(gettoni(v["inf"]))
-            for forme in v["tempi"].values():
-                for f in forme:
-                    noti.update(gettoni(f))
+            noti.update(gettoni(w.get("nota", "")))
+            if w["t"].split()[0:1] == ["v"]:
+                if not VERBO.match(w["fr"]):
+                    avviso(f"giorno {n}: «{w['fr']}» è segnata [v] ma non è un infinito")
+                    continue
+                c = coniuga(w["fr"])
+                verbi.append({"inf": w["fr"], "it": w["it"], "g": n, "aux": c["aux"], "tempi": c["tempi"]})
+                for forme in c["tempi"].values():
+                    for f in forme:
+                        noti.update(gettoni(f.replace("(e)", "").replace("(s)", "")))
+                        if "(e)" in f:
+                            noti.update(gettoni(c["pp"] + "e " + c["pp"] + "s " + c["pp"] + "es"))
+                noti.update(gettoni(c["pp"] + " " + c.get("ger", "")))
         for x in g["parole"] + g["frasi"] + g["traduci"] + g["esercizi"] + g["domande"]:
             if x["id"] in ids:
                 avviso(f"giorno {n}: elemento ripetuto (già al giorno {ids[x['id']]}): {x.get('fr') or x.get('q')}")
@@ -297,7 +310,7 @@ def main():
                 avviso(f"giorno {n}: Traduci usa parole non introdotte {ignote}: {t['fr']}")
         d = dict(base, pronto=True)
         d["titolo"] = g["titolo"]
-        for k in ("obiettivo", "breve", "lezione", "parole", "verbi", "frasi", "esercizi",
+        for k in ("obiettivo", "breve", "lezione", "parole", "frasi", "esercizi",
                   "traduci", "vivo", "domande", "lettura"):
             if g[k]:
                 d[k] = g[k]
@@ -305,7 +318,7 @@ def main():
 
     for m in moduli:
         m["settimane"] = [{"s": s, "titolo": settimane[s]} for s in range((m["n"] - 1) * 4 + 1, m["n"] * 4 + 1)]
-    out = {"moduli": moduli, "giorni": giorni}
+    out = {"moduli": moduli, "giorni": giorni, "verbi": verbi}
     corpo = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
     out = {"versione": hashlib.sha1(corpo.encode()).hexdigest()[:8], **out}
     (ROOT / "corso.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -313,7 +326,7 @@ def main():
     pronti = [g for g in giorni if g.get("pronto")]
     conta = lambda k: sum(len(g.get(k, [])) for g in pronti)
     print(f"giorni scritti {len(pronti)}/365 · parole {conta('parole')} · frasi {conta('frasi')} · "
-          f"esercizi {conta('esercizi')} · da tradurre {conta('traduci')} · verbi {conta('verbi')}")
+          f"esercizi {conta('esercizi')} · da tradurre {conta('traduci')} · verbi {len(verbi)}")
     for a in avvisi:
         print(" ! " + a)
     print(f"{len(avvisi)} avvisi")
