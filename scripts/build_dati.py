@@ -173,12 +173,28 @@ def frasario():
     return out
 
 
+def glossario():
+    """forma -> italiano, per le parole che «Spiega» non ricava dal vocabolario"""
+    g = {}
+    for r in (SRC / "glossario.txt").read_text(encoding="utf-8").splitlines():
+        if r.startswith("#") or not r.strip():
+            continue
+        for voce in r.split(" ; "):
+            if "=" not in voce:
+                errori.append(f"glossario: manca = in «{voce}»")
+                continue
+            forma, it = voce.split("=", 1)
+            g[forma.strip().lower()] = it.strip()
+    return g
+
+
 def main():
     dati = {
         "dialoghi": dialoghi(), "letture": letture(), "pillole": pillole(),
         "proverbi": tabella("proverbi.txt", ["fr", "lett", "it"]),
         "falsiAmici": tabella("falsi_amici.txt", ["fr", "it", "sembra", "invece"]),
         "gemelle": gemelle(), "regole": regole(), "spiegate": spiegate(), "frasario": frasario(),
+        "glossario": glossario(),
     }
     for e in errori:
         print("!", e)

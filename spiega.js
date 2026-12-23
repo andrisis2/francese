@@ -87,6 +87,8 @@ function analizza(tok){
     const stessi = fv.filter(y=>y.v===x.v && y.tempo===x.tempo && y.persona>=0).map(y=>PERSONE[y.persona]);
     out.push({testo:`${x.v.inf} «${x.v.it}» · ${x.tempo}${stessi.length ? ' · ' + stessi.join(', ') : ''}`, verbo:x.v});
   }
+  // forme che il vocabolario non ricava: nomi, plurali, parole di passaggio
+  if(!out.length && DATI.glossario[t]) out.push({testo:DATI.glossario[t]});
   return out;
 }
 const gettoni = frase => String(frase).replace(/’/g,"'").match(/aujourd'hui|est-ce|[cdjlmnst]'|qu'|[\p{L}]+(?:-[\p{L}]+)*/giu) || [];

@@ -18,9 +18,6 @@ elenchi «- », tabelle «|», riquadri «> ». «---» divide le pagine.
 la maison = la casa [f] /la mèzõ/
 beau = bello [agg; femminile belle] /bo/
 
-### Verbi
-finir = finire | présent: finis, finis, finit, finissons, finissez, finissent
-
 ### Frasi
 C'est ma maison. = È casa mia. // nota facoltativa
 
@@ -41,6 +38,8 @@ Il est ici. | Il est là. = Lui è qui. // la prima è quella mostrata
 - Il **7° giorno** ha `### Lettura | Titre | Titolo` (righe `francese = italiano`),
   `### Domande` (righe `?`), `### Traduci` e `### Vivo`. Riepilogo e test si
   generano da soli; ogni 28 giorni c'è anche il test del modulo.
+- I verbi segnati `[v]` devono essere infiniti (si coniugano da soli); le
+  locuzioni si segnano `[espr]`.
 - Una parola si introduce **una volta sola**, con l'articolo se è un nome.
 - Pronuncia «all'italiana»: `ü ö`, `ã õ ẽ` nasali, `j` di «garage», `sh`,
   `z` = s di «rosa».
