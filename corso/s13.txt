@@ -1,0 +1,467 @@
+# Settimana 13 | Il passé composé
+
+## Giorno 85 | Passé composé con avoir
+obiettivo: Raccontare che cosa hai fatto.
+breve: avoir al presente + participio: j'ai mangé, tu as fini, il a vendu.
+
+### Lezione
+#### Il passato di tutti i giorni
+Il **passé composé** traduce sia «ho mangiato» sia «mangiai»: nel parlato è il tempo dei fatti conclusi.
+
+Si forma con **avoir** (presente) + **participio passato**:
+
+| | |
+| j'**ai** parlé | ho parlato |
+| tu **as** parlé | hai parlato |
+| il **a** parlé | ha parlato |
+| nous **avons** parlé | abbiamo parlato |
+| vous **avez** parlé | avete parlato |
+| ils **ont** parlé | hanno parlato |
+
+---
+#### I participi regolari
+| Gruppo | Participio | Esempio |
+| **-er** | **-é** | parler → **parlé** |
+| **-ir** | **-i** | finir → **fini** |
+| **-re** | **-u** | vendre → **vendu** |
+
+> **parlé, parler, parlez** suonano identici: /parlé/. Si distinguono solo scrivendo.
+
+### Parole
+le passé = il passato [m] /lë pasé/
+vendre = vendere [v] /vãdr/
+louer = affittare, noleggiare [v] /lué/
+visiter un château = visitare un castello [espr] /vizité ẽ sható/
+le château = il castello [m] /lë sható/
+la carte postale = la cartolina [f] /la kart postàl/
+le guide = la guida [m] /lë gid/
+le souvenir de voyage = il souvenir [m] /lë suvnìr dë vuaiàj/
+discuter = discutere, chiacchierare [v] /disküté/
+rigoler = ridere, scherzare (fam.) [v] /rigolé/
+partager = condividere [v] /partajé/
+la découverte = la scoperta [f] /la dekuvèrt/
+l'occasion = l'occasione [f] /lokaziõ/
+enfin bref = insomma [espr] /ãfẽ bref/
+
+### Frasi
+Hier, j'ai visité un château. = Ieri ho visitato un castello.
+Tu as bien dormi ? = Hai dormito bene?
+Nous avons loué des vélos. = Abbiamo noleggiato delle biciclette.
+Elle a vendu sa voiture. = Ha venduto la sua macchina.
+Ils ont beaucoup rigolé. = Hanno riso molto.
+Vous avez fini le travail ? = Avete finito il lavoro?
+On a partagé un bon repas. = Abbiamo diviso un buon pasto.
+
+### Esercizi
+? Hier, j'___ mangé au restaurant. {ai | suis | a} = Ieri ho mangiato al ristorante.
+? Il a ___ le livre. {fini | finir | finit} = Ha finito il libro.
+? Nous avons ___ la maison. {vendu | vendé | vendi} = Abbiamo venduto la casa.
+? Tu ___ parlé avec lui ? {as | es | a} = Hai parlato con lui?
+? Elles ont ___ un appartement. {loué | louer | louées} = Hanno affittato un appartamento.
+> dormir (participio) → dormi
+> vous (regarder, passé composé) → vous avez regardé
+~ J'ai envoyé une carte postale à mes parents. = Ho mandato una cartolina ai miei genitori.
+% Nous avons visité le musée. = Abbiamo visitato il museo.
+
+### Traduci
+J'ai travaillé hier. | Hier, j'ai travaillé. = Ieri ho lavorato.
+Tu as choisi le menu ? = Hai scelto il menu?
+Il a attendu une heure. = Ha aspettato un'ora.
+Nous avons dormi à l'hôtel. | On a dormi à l'hôtel. = Abbiamo dormito in albergo.
+Vous avez acheté des souvenirs ? = Avete comprato dei souvenir?
+Ils ont joué aux cartes. = Hanno giocato a carte.
+
+### Vivo
+- Parlato (15 min): racconta cinque cose che hai fatto ieri.
+- Scrittura (15 min): scrivi una cartolina di sei righe da un posto in cui sei stato.
+
+## Giorno 86 | I participi irregolari
+obiettivo: Usare al passato i verbi più comuni.
+breve: fait, pris, mis, vu, bu, lu, eu, été, pu, dû, voulu, su, dit, écrit, ouvert.
+
+### Lezione
+#### Da imparare a gruppi
+| Infinito | Participio |
+| **faire** | **fait** |
+| **dire** | **dit** |
+| **écrire** | **écrit** |
+| **prendre, apprendre, comprendre** | **pris, appris, compris** |
+| **mettre** | **mis** |
+
+---
+#### Quelli in -u
+| | |
+| **voir** → **vu** | **boire** → **bu** |
+| **lire** → **lu** | **avoir** → **eu** /ü/ |
+| **pouvoir** → **pu** | **devoir** → **dû** |
+| **vouloir** → **voulu** | **savoir** → **su** |
+
+E due speciali: **être** → **été** (j'ai été), **ouvrir** → **ouvert**.
+
+> **J'ai été** = sono stato. In francese **essere** prende **avoir**!
+
+### Parole
+été (participio) = stato [espr] /eté/
+eu = avuto [espr] /ü/
+fait = fatto [espr] /fè/
+pris (participio) = preso [espr] /prì/
+découvrir = scoprire [v] /dekuvrìr/
+recevoir = ricevere [v] /rësëvuàr/
+vivre = vivere [v] /vivr/
+rire = ridere [v] /rir/
+croire = credere [v] /cruàr/
+tenir = tenere (in mano) [v] /tënìr/
+la surprise = la sorpresa [f] /la sürprìz/
+la chance = la fortuna [f] /la shãs/
+par hasard = per caso [espr] /par azàr/
+soudain = all'improvviso [avv] /sudẽ/
+
+### Frasi
+Qu'est-ce que tu as fait hier soir ? = Che cosa hai fatto ieri sera?
+J'ai pris le train de huit heures. = Ho preso il treno delle otto.
+Nous avons vu un film magnifique. = Abbiamo visto un film magnifico.
+Elle a reçu une surprise. = Ha ricevuto una sorpresa.
+J'ai été à Lyon l'année dernière. = L'anno scorso sono stato a Lione.
+Il a eu de la chance. = Ha avuto fortuna.
+Ils n'ont pas compris la question. = Non hanno capito la domanda.
+
+### Esercizi
+? J'ai ___ une lettre. {écrit | écrivé | écri} = Ho scritto una lettera.
+? Tu as ___ ce film ? {vu | voyé | voi} = Hai visto questo film?
+? Nous avons ___ le métro. {pris | prendu | prené} = Abbiamo preso la metro.
+? Elle a ___ un accident. {eu | ayé | été} = Ha avuto un incidente.
+? Il a ___ à la fenêtre. (mettre) {mis | metté | mit} = Lo ha messo alla finestra.
+> boire (participio) → bu
+> ouvrir (participio) → ouvert
+~ J'ai découvert ce restaurant par hasard. = Ho scoperto questo ristorante per caso.
+% Vous avez dit quelque chose ? = Avete detto qualcosa?
+
+### Traduci
+J'ai fait les courses. = Ho fatto la spesa.
+Tu as bu mon café ? = Hai bevuto il mio caffè?
+Il a lu le journal ce matin. = Ha letto il giornale stamattina.
+Nous avons pu entrer. | On a pu entrer. = Siamo potuti entrare.
+Elle a ouvert la porte. = Ha aperto la porta.
+Ils ont été très gentils. = Sono stati molto gentili.
+
+### Vivo
+- Parlato (15 min): racconta la giornata di ieri usando almeno dieci participi irregolari.
+- Ripasso (10 min): apri «Coniugazione» nell'app e allenati col passé composé.
+
+## Giorno 87 | Passé composé con être
+obiettivo: Raccontare spostamenti e cambiamenti.
+breve: je suis allé, elle est venue: con être vanno aller, venir, partir, arriver…
+
+### Lezione
+#### I verbi di movimento
+Alcuni verbi prendono **être**:
+
+| | |
+| **aller / venir** | allé / venu |
+| **arriver / partir** | arrivé / parti |
+| **entrer / sortir** | entré / sorti |
+| **monter / descendre** | monté / descendu |
+| **naître / mourir** | né / mort |
+| **rester / tomber / retourner** | resté / tombé / retourné |
+
+E tutti i composti: **revenir, rentrer, devenir**.
+
+---
+#### La forma
+**je suis allé(e)**, **tu es allé(e)**, **il est allé**, **elle est allée**, **nous sommes allé(e)s**.
+
+> In italiano «essere» si usa più spesso: «ho corso» e «sono corso» in francese sono sempre **j'ai couru**.
+
+### Parole
+naître = nascere [v] /nètr/
+mourir = morire [v] /murìr/
+tomber = cadere [v] /tõbé/
+retourner = ritornare [v] /rëturné/
+né = nato [espr] /né/
+mort = morto [agg; femminile morte] /mor/
+l'accident = l'incidente [m] /laksidã/
+la station = la stazione (metro) [f] /la stasiõ/
+la sortie = l'uscita [f] /la sortì/
+dernier = scorso, ultimo [agg; femminile dernière] /dernié/
+la dernière fois = l'ultima volta [espr] /la dernièr fuà/
+à l'étranger = all'estero [espr] /a letrãjé/
+le retour = il ritorno [m] /lë rëtùr/
+directement = direttamente [avv] /direktëmã/
+
+### Frasi
+Je suis allé à la plage. = Sono andato in spiaggia.
+Elle est arrivée à midi. = È arrivata a mezzogiorno.
+Nous sommes rentrés très tard. = Siamo rientrati molto tardi.
+Mon grand-père est né en mille neuf cent quarante. = Mio nonno è nato nel 1940.
+Ils sont partis à l'étranger. = Sono partiti per l'estero.
+Tu es tombé ? Tu as mal ? = Sei caduto? Ti fa male?
+Je suis resté à la maison tout le week-end. = Sono rimasto a casa tutto il fine settimana.
+
+### Esercizi
+? Je ___ allé au cinéma. {suis | ai | es} = Sono andato al cinema.
+? Elle est ___ hier. {venue | venu | venir} = È venuta ieri.
+? Nous ___ partis tôt. {sommes | avons | sont} = Siamo partiti presto.
+? Quale verbo prende être? {arriver | manger | courir}
+? Ils sont ___ à pied. {venus | venu | venues de} = Sono venuti a piedi.
+> il (naître, passé composé) → il est né
+> elle (sortir, passé composé) → elle est sortie
+~ Le train est arrivé à la station. = Il treno è arrivato alla stazione.
+% Tu es monté au sommet ? = Sei salito in cima?
+
+### Traduci
+Il est allé au marché. = È andato al mercato.
+Je suis arrivé en retard. = Sono arrivato in ritardo.
+Elle est partie hier soir. = È partita ieri sera.
+Mes amis sont venus chez moi. = I miei amici sono venuti da me.
+Nous sommes restés à l'hôtel. | On est resté à l'hôtel. = Siamo rimasti in albergo.
+Elle est née en Belgique. = È nata in Belgio.
+
+### Vivo
+- Parlato (15 min): ricostruisci i tuoi spostamenti di sabato scorso.
+- Biografia (15 min): dove e quando sono nati i tuoi genitori? Dillo in francese.
+
+## Giorno 88 | L'accordo del participio
+obiettivo: Scrivere correttamente il passato con être.
+breve: Con être il participio concorda col soggetto: elle est partie, ils sont partis.
+
+### Lezione
+#### Come un aggettivo
+| Soggetto | Participio |
+| **il** | all**é** |
+| **elle** | allé**e** |
+| **ils** | allé**s** |
+| **elles** | allé**es** |
+
+Con **on** = noi, si accorda col senso: **On est allés au parc.**
+
+---
+#### Con avoir no
+Con **avoir** il participio **non** concorda col soggetto:
+
+- **Elle a mangé.** (mai «mangée»)
+- **Elles ont fini.**
+
+> Quasi sempre l'accordo **non si sente**: **allé, allée, allés, allées** = /alé/. Eccezione: **mort/morte**.
+
+### Parole
+l'accord = l'accordo [m] /lakòr/
+la cousine = la cugina [f] /la kuzìn/
+la nièce = la nipote (di zii) [f] /la niès/
+le neveu = il nipote (di zii) [m] /lë nëvö/
+le mariage = il matrimonio [m] /lë mariàj/
+la naissance = la nascita [f] /la nesãs/
+l'enterrement = il funerale [m] /lãtèrëmã/
+le baptême = il battesimo [m] /lë batèm/
+la cérémonie = la cerimonia [f] /la seremonì/
+assister = assistere, partecipare [v] /asisté/
+féliciter = congratularsi [v] /felisité/
+félicitations = congratulazioni [f] /felisitasiõ/
+ravi = felicissimo [agg; femminile ravie] /ravì/
+ému = commosso [agg; femminile émue] /emü/
+
+### Frasi
+Ma cousine est arrivée de Marseille. = Mia cugina è arrivata da Marsiglia.
+Nous sommes allés à un mariage. = Siamo andati a un matrimonio.
+Les filles sont rentrées à minuit. = Le ragazze sono rientrate a mezzanotte.
+Sa nièce est née en mars. = Sua nipote è nata a marzo.
+Elle a assisté à la cérémonie. = Ha assistito alla cerimonia.
+Félicitations ! Je suis ravi pour vous. = Congratulazioni! Sono felicissimo per voi.
+On est tous très émus. = Siamo tutti molto commossi.
+
+### Esercizi
+? Marie est ___ à Paris. {allée | allé | allés} = Marie è andata a Parigi.
+? Les garçons sont ___. {partis | parti | parties} = I ragazzi sono partiti.
+? Mes sœurs sont ___ hier. {venues | venus | venu} = Le mie sorelle sono venute ieri.
+? Elle a ___ une robe blanche. {porté | portée | portés} = Ha portato un abito bianco.
+? Paul et Julie sont ___. {sortis | sorties | sorti} = Paul e Julie sono usciti.
+> elles (rester, passé composé) → elles sont restées
+> elle (mourir, passé composé) → elle est morte
+~ Toute la famille est venue au baptême. = Tutta la famiglia è venuta al battesimo.
+% Ma nièce est née hier. = Mia nipote è nata ieri.
+
+### Traduci
+La fille est tombée. = La ragazza è caduta.
+Les enfants sont sortis dans le jardin. = I bambini sono usciti in giardino.
+Elle a mangé un gâteau. = Ha mangiato una torta.
+Nous sommes arrivés à l'heure. | On est arrivés à l'heure. = Siamo arrivati in orario.
+Mes cousines sont allées à la mer. = Le mie cugine sono andate al mare.
+Félicitations pour votre mariage ! = Congratulazioni per il vostro matrimonio!
+
+### Vivo
+- Scrittura (20 min): racconta una festa di famiglia e controlla tutti gli accordi.
+- Parlato (10 min): leggilo ad alta voce.
+
+## Giorno 89 | La negazione al passato
+obiettivo: Dire che cosa non hai fatto.
+breve: ne … pas intorno all'ausiliare: je n'ai pas vu. Pas encore, jamais, rien.
+
+### Lezione
+#### Dove va la negazione
+**ne** + ausiliare + **pas** + participio:
+
+- **Je n'ai pas fini.**
+- **Elle n'est pas venue.**
+- **Nous ne sommes pas sortis.**
+
+Con i pronomi: **Je ne l'ai pas vu.** · **Il ne s'est rien passé** (studierai presto i riflessivi).
+
+---
+#### Le altre negazioni
+| | |
+| **pas encore** | non ancora |
+| **ne … jamais** | non … mai |
+| **ne … rien** | non … niente |
+| **ne … personne** | non … nessuno (**personne** va dopo il participio!) |
+
+- **Je n'ai rien mangé.**
+- **Je n'ai vu personne.**
+
+### Parole
+rencontré = incontrato [espr] /rãkõtré/
+pas encore = non ancora [espr] /pa ãkòr/
+ne ... personne = non ... nessuno [espr] /në ... persòn/
+ne ... rien du tout = proprio niente [espr] /në ... riẽ dü tu/
+déjà vu = già visto [espr] /dejà vü/
+même pas = neanche [espr] /mèm pa/
+le rendez-vous manqué = l'appuntamento mancato [m] /lë rãdevù mãké/
+l'excuse = la scusa [f] /leksküz/
+s'excuser = scusarsi [v] /seksküzé/
+la panne = il guasto [f] /la pan/
+le portable éteint = il telefono spento [m] /lë portàbl etẽ/
+éteindre = spegnere [v] /etẽdr/
+allumer = accendere [v] /alümé/
+la batterie vide = la batteria scarica [f] /la batrì vid/
+vide = vuoto, scarico [agg] /vid/
+
+### Frasi
+Je n'ai pas encore mangé. = Non ho ancora mangiato.
+Elle n'est pas venue au rendez-vous. = Non è venuta all'appuntamento.
+Nous n'avons rien compris. = Non abbiamo capito niente.
+Il n'a jamais pris l'avion. = Non ha mai preso l'aereo.
+Je n'ai vu personne. = Non ho visto nessuno.
+Excuse-moi, mon portable était éteint. = Scusami, il telefono era spento.
+Tu n'as même pas répondu ! = Non hai nemmeno risposto!
+
+### Esercizi
+? Je ___ pas dormi. {n'ai | ne ai | n'a} = Non ho dormito.
+? Il n'a ___ fait. {rien | personne | pas rien} = Non ha fatto niente.
+? Nous n'avons vu ___. {personne | rien pas | jamais} = Non abbiamo visto nessuno.
+? Dove va «pas»? «Elle est venue» → {Elle n'est pas venue. | Elle n'est venue pas. | Elle ne pas est venue.}
+? «non ancora» è… {pas encore | pas plus | jamais encore pas}
+> Scrivi «neanche» → même pas = neanche
+~ Je n'ai jamais été en Belgique. = Non sono mai stato in Belgio.
+@ Désolé, je n'ai pas pu venir : ma voiture est tombée en panne. → Perché non è venuto? {la macchina si è rotta | ha dormito troppo | era malato} = Scusa, non sono potuto venire: mi si è guastata la macchina.
+% Il n'a pas allumé la lumière. = Non ha acceso la luce.
+
+### Traduci
+Je n'ai pas compris. = Non ho capito.
+Tu n'as rien acheté ? = Non hai comprato niente?
+Elle n'est jamais venue chez moi. = Non è mai venuta da me.
+Nous n'avons pas encore choisi. | On n'a pas encore choisi. = Non abbiamo ancora scelto.
+Il n'a rencontré personne. | Il n'a vu personne. = Non ha visto nessuno.
+Vous n'avez pas éteint la télé. = Non avete spento la tivù.
+
+### Vivo
+- Parlato (15 min): elenca cinque cose che non hai mai fatto e cinque che non hai ancora fatto oggi.
+- Scrittura (15 min): scrivi un messaggio di scuse per un appuntamento mancato.
+
+## Giorno 90 | Ieri, la settimana scorsa, fa
+obiettivo: Collocare i fatti nel tempo passato.
+breve: il y a + tempo = fa; la semaine dernière; hier soir; avant-hier.
+
+### Lezione
+#### Quando è successo
+| | |
+| **hier matin / soir** | ieri mattina / sera |
+| **avant-hier** | l'altroieri |
+| **la semaine dernière** | la settimana scorsa |
+| **le mois dernier** | il mese scorso |
+| **l'année dernière** | l'anno scorso |
+
+---
+#### «Fa»
+**il y a** + durata: **il y a deux jours** (due giorni fa).
+
+- **Il est parti il y a une heure.**
+- **En 2020**, **en juin dernier**.
+
+#### Per quanto tempo
+**pendant**: **J'ai attendu pendant deux heures.**
+
+### Parole
+avant-hier = l'altroieri [avv] /avãtièr/
+il y a deux jours = due giorni fa [espr] /il ià dö jur/
+pendant = durante, per [prep] /pãdã/
+l'an dernier = l'anno scorso [espr] /lã dernié/
+autrefois = un tempo [avv] /otrëfuà/
+récemment = di recente [avv] /resamã/
+à ce moment-là = in quel momento [espr] /a së momã la/
+le lendemain = il giorno dopo [m] /lë lãdëmẽ/
+la veille = il giorno prima [f] /la vèi/
+tout à coup = di colpo [espr] /tu ta ku/
+finalement = alla fine [avv] /finalmã/
+le début = l'inizio [m] /lë debü/
+la fin = la fine [f] /la fẽ/
+le moment = il momento [m] /lë momã/
+
+### Frasi
+Je l'ai vu avant-hier. = L'ho visto l'altroieri.
+Elle est arrivée il y a une semaine. = È arrivata una settimana fa.
+Nous avons attendu pendant une heure. = Abbiamo aspettato per un'ora.
+L'an dernier, ils ont visité le Québec. = L'anno scorso hanno visitato il Québec.
+La veille, il a préparé sa valise. = Il giorno prima ha preparato la valigia.
+Au début, je n'ai rien compris. = All'inizio non ho capito niente.
+Finalement, tout le monde est venu. = Alla fine sono venuti tutti.
+
+### Esercizi
+? J'ai déménagé ___ trois mois. {il y a | pendant | depuis de} = Ho traslocato tre mesi fa.
+? Il a plu ___ toute la nuit. {pendant | il y a | avant} = Ha piovuto tutta la notte.
+? «la settimana scorsa» è… {la semaine dernière | la dernière semaine du mois | la semaine prochaine}
+? «l'altroieri» è… {avant-hier | après-demain | hier soir}
+? Il contrario di «le début» è… {la fin | la veille | le moment}
+> Scrivi «di recente» → récemment = di recente
+~ Le lendemain, nous sommes repartis. = Il giorno dopo siamo ripartiti.
+@ Elle a commencé ce travail il y a deux ans. → Quando ha cominciato? {due anni fa | fra due anni | per due anni} = Ha cominciato questo lavoro due anni fa.
+% Hier soir, je suis sorti. = Ieri sera sono uscito.
+
+### Traduci
+J'ai fini il y a dix minutes. = Ho finito dieci minuti fa.
+La semaine dernière, nous avons beaucoup travaillé. = La settimana scorsa abbiamo lavorato molto.
+Avant-hier, il a fait très froid. = L'altroieri ha fatto molto freddo.
+Elle est restée pendant un mois. = È rimasta per un mese.
+Qu'est-ce que tu as fait l'an dernier ? = Che cosa hai fatto l'anno scorso?
+Finalement, il n'est pas venu. = Alla fine non è venuto.
+
+### Vivo
+- Linea del tempo (15 min): disegna gli ultimi dodici mesi e racconta un fatto per ciascuno.
+- Ascolto (15 min): ascolta qualcuno che racconta le sue vacanze e segna le espressioni di tempo.
+
+## Giorno 91 | Ripasso della settimana
+obiettivo: Capire il racconto di un fine settimana.
+
+### Lettura | Un week-end à la montagne | Un fine settimana in montagna
+Vendredi dernier, nous sommes partis à la montagne avec des amis. = Venerdì scorso siamo partiti per la montagna con degli amici.
+Nous avons pris le train, puis un petit bus. = Abbiamo preso il treno, poi un piccolo autobus.
+Le samedi, il a fait un temps magnifique et nous avons marché toute la journée. = Sabato il tempo è stato magnifico e abbiamo camminato tutto il giorno.
+Julie est tombée, mais ce n'est pas grave. = Julie è caduta, ma non è grave.
+Le soir, on a préparé une fondue et on a beaucoup ri. = La sera abbiamo preparato una fonduta e abbiamo riso molto.
+Dimanche, il a neigé ! Nous n'avons pas pu sortir. = Domenica ha nevicato! Non siamo potuti uscire.
+Alors, nous avons joué aux cartes pendant des heures. = Allora abbiamo giocato a carte per ore.
+Nous sommes rentrés fatigués mais ravis. = Siamo tornati stanchi ma felicissimi.
+
+### Domande
+? Come sono andati in montagna? {treno e autobus | in macchina | in aereo}
+? Che cosa è successo a Julie? {è caduta | si è persa | si è ammalata}
+? Che cosa hanno mangiato la sera? {una fonduta | una zuppa | delle crêpe}
+? Perché domenica non sono usciti? {ha nevicato | erano stanchi | non avevano scarpe}
+
+### Traduci
+Samedi, nous avons visité un château. = Sabato abbiamo visitato un castello.
+Je suis parti à huit heures. = Sono partito alle otto.
+Elle n'a pas pris de photos. = Non ha fatto foto.
+Ils sont rentrés il y a une heure. = Sono rientrati un'ora fa.
+Vous avez bien mangé ? = Avete mangiato bene?
+
+### Vivo
+- Scrittura (20 min): racconta il tuo ultimo fine settimana in dieci frasi al passé composé.
+- Parlato (10 min): raccontalo di nuovo senza leggere.
