@@ -26,7 +26,7 @@ function parolaCarta(w, rovescia){
     : {k:'card', front:w.it, back:w.fr, sub:'Ti ricordi come si dice?', audio:w.fr, parlaRetro:true, srs:w.id, pr:w.pr, err:[w.it, w.fr]};
 }
 function fraseAscolta(f, pool){
-  return scelta('🔊 Che cosa hai sentito?', f.it, pool.map(x=>x.it), {srs:f.id, ascolta:f.fr, nascosta:true, dopo:f.fr, err:[f.it, f.fr]});
+  return scelta(`${ic('vol')} Che cosa hai sentito?`, f.it, pool.map(x=>x.it), {srs:f.id, ascolta:f.fr, nascosta:true, dopo:f.fr, err:[f.it, f.fr]});
 }
 function fraseComponi(f){ return {k:'order', fr:f.fr, it:f.it, srs:f.id, err:[f.it, f.fr]}; }
 function fraseDetta(f){ return {k:'dict', fr:f.fr, it:f.it, srs:f.id, err:[f.it, f.fr]}; }
@@ -96,14 +96,14 @@ function sessione(items, opt){
     if(sola) return avanti();                                 // voto dato da chi studia
     const giusta = risposta(it);
     const righe = [
-      `<b class="head">${ok ? (quasi ? '≈ Quasi: attento agli accenti' : '✓ Giusto') : '✗ Non proprio'}</b>`,
+      `<b class="head">${ok ? (quasi ? '≈ Quasi: attento agli accenti' : `${ic('spunta')} Giusto`) : `${ic('x')} Non proprio`}</b>`,
       !ok || quasi ? `<div>Risposta: <b>${esc(giusta)}</b></div>` : '',
       it.dopo && it.dopo !== giusta ? `<div lang="fr">${esc(it.dopo)}</div>` : '',
       it.pr ? `<div class="muted small">/${esc(it.pr)}/</div>` : '',
       it.it && it.k!=='order' ? `<div class="muted">${esc(it.it)}</div>` : '',
       it.sp ? `<div class="small">${esc(it.sp)}</div>` : ''
     ].join('');
-    const f = $(`<div class="feedback ${ok?'ok':'ko'}" role="status">${righe}</div>`);
+    const f = $(`<div class="feedback ${!ok?'ko':quasi?'mid':'ok'}" role="status">${righe}</div>`);
     const audio = it.dopo || it.ascolta || it.fr || (it.k==='type' ? it.parla || (it.srs ? it.a[0] : '') : '');
     if(audio){
       const t = $('<div class="tools"></div>');
@@ -125,10 +125,17 @@ function sessione(items, opt){
     }
     if(opt.fine) opt.fine(pct);
     const passato = pct >= 60;
-    add($(`<div class="card center"><div class="big-num">${s.tot ? pct+'%' : '✓'}</div>
-      <h2>${!s.tot ? 'Fatto' : passato ? (pct>=90?'Excellent !':'Très bien !') : 'Encore un effort !'}</h2>
-      <p class="muted">${s.tot ? `${String(s.ok).replace('.',',')} su ${s.tot} al primo colpo` : 'Sessione finita'}${opt.test && !passato ? ' · per superare il test serve il 60%' : ''}</p></div>`));
-    if(opt.diploma && passato) add($(`<div class="card center" style="border:3px double var(--oro)"><div style="font-size:2.4rem">🎓</div><h2>Diplôme</h2><p>Hai superato l’esame finale del corso con ${pct}%.</p><p class="muted small">${new Date().toLocaleDateString('it-IT')}</p></div>`));
+    const lode = !s.tot ? 'Fatto !' : pct >= 90 ? 'Excellent !' : passato ? 'Très bien !' : 'Encore un effort !';
+    const box = $(`<div class="card done-box"><div class="coccarda"><b>${s.tot ? pct+'%' : ic('spunta')}</b></div>
+      <h2><button type="button" lang="fr">${lode} ${ic('vol')}</button></h2>
+      <p>${s.tot ? `${String(s.ok).replace('.',',')} su ${s.tot} al primo colpo` : 'Sessione finita'}${opt.test && !passato ? ' · per superare il test serve il 60%' : ''}</p></div>`);
+    box.querySelector('h2 button').onclick = () => speak(lode);
+    if(passato){
+      box.insertAdjacentHTML('afterbegin', DIS.fuochi());
+      if(opt.test || pct >= 90) lancia(opt.test ? 90 : 60);
+    }
+    add(box);
+    if(opt.diploma && passato) add($(`<div class="card center diploma"><span class="ico g9" style="margin:0 auto 8px;width:60px;height:60px">${DIS.motivo('tocco')}</span><h2>Diplôme</h2><p>Hai superato l’esame finale del corso con ${pct}%.</p><p class="muted small">${new Date().toLocaleDateString('it-IT')}</p></div>`));
     const sbagli = uniq(s.sbagli.map(risposta));
     if(sbagli.length){
       add($('<div class="sec">Da rivedere</div>'));
@@ -141,11 +148,19 @@ function sessione(items, opt){
 }
 
 // ---------- tipi di esercizio ----------
-function ascoltoTesta(testo){
+function ascoltoTesta(testo, dentro){
   const t = $('<div class="tools"></div>');
   t.append(sayBtn(testo), sayBtn(testo, true));
-  add(t);
+  if(dentro) dentro.appendChild(t); else add(t);
   setTimeout(()=>{ if(t.isConnected) speak(testo); }, 250);
+}
+/** la domanda su una carta, con sopra il tipo di esercizio */
+function domanda(sotto, html){
+  if(sotto) add($(`<p class="kick">${sotto}</p>`));
+  const c = $(`<div class="qcard"><div class="q">${html}</div></div>`);
+  if(c.textContent.trim().length > 70) c.firstChild.classList.add('long');
+  add(c);
+  return c;
 }
 function campo(invia){
   const inp = $('<input class="input" lang="fr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Écris ici…" aria-label="La tua risposta">');
@@ -174,9 +189,9 @@ function campo(invia){
 function voto(rispondi){
   const r = $('<div class="row"></div>');
   r.append(
-    btn('✗ Sbagliata', ()=>rispondi({ok:false, sola:true})),
+    btn(`${ic('x')} Sbagliata`, ()=>rispondi({ok:false, sola:true})),
     btn('≈ Quasi', ()=>rispondi({ok:true, quasi:true, sola:true})),
-    btn('✓ Giusta', ()=>rispondi({ok:true, sola:true}), 'primary')
+    btn(`${ic('spunta')} Giusta`, ()=>rispondi({ok:true, sola:true}), 'primary')
   );
   return r;
 }
@@ -185,7 +200,7 @@ const genere = t => t==='m'||t==='f' ? `<span class="gender ${t}">${t}</span>` :
 const RENDER = {
   pres(it, rispondi){
     const w = it.w;
-    const c = $(`<div class="card center"><div class="muted small">Parola nuova</div><div class="word" lang="fr">${esc(w.fr)}</div>
+    const c = $(`<div class="card center presenta">${DIS.motivo('fumetto')}<span class="eyebrow">Parola nuova</span><div class="word" lang="fr">${esc(w.fr)}</div>
       ${w.pr?`<div class="pron">/${esc(w.pr)}/</div>`:''}<h2 style="margin-top:12px">${esc(w.it)} ${genere(w.t)}</h2>${w.nota?`<p class="muted">${esc(w.nota)}</p>`:''}</div>`);
     const t = $('<div class="tools"></div>');
     t.append(sayBtn(w.fr), sayBtn(w.fr, true), spiegaBtn(w.fr, w.it), saveBtn(w.fr, w.it));
@@ -195,9 +210,8 @@ const RENDER = {
     speak(w.fr);
   },
   mc(it, rispondi){
-    if(it.sub) add($(`<p class="muted small">${it.sub}</p>`));
-    add($(`<div class="q">${it.q}</div>`));
-    if(it.ascolta) ascoltoTesta(it.ascolta);
+    const carta = domanda(it.sub, it.q);
+    if(it.ascolta) ascoltoTesta(it.ascolta, carta);
     let detto = false;
     const giusta = it.o[0];
     shuffle(it.o).forEach(o => {
@@ -214,9 +228,8 @@ const RENDER = {
     });
   },
   type(it, rispondi){
-    if(it.sub) add($(`<p class="muted small">${it.sub}</p>`));
-    add($(`<div class="q">${it.q}</div>`));
-    if(it.orologio) add($(it.orologio));
+    const carta = domanda(it.sub, it.q);
+    if(it.orologio) carta.appendChild($(it.orologio));
     campo(v => {
       let dato = v;
       // nella coniugazione si può scrivere anche il pronome soggetto
@@ -228,12 +241,11 @@ const RENDER = {
     });
   },
   dict(it, rispondi){
-    add($('<p class="muted small">Dettato</p>'), $('<div class="q">Scrivi quello che senti</div>'));
-    ascoltoTesta(it.fr);
+    ascoltoTesta(it.fr, domanda('Dettato', 'Scrivi quello che senti'));
     campo(v => { const r = confronta(v, [it.fr]); rispondi({ok:r>0, quasi:r===1}); });
   },
   order(it, rispondi){
-    add($('<p class="muted small">Componi la frase</p>'), $(`<div class="q">${esc(it.it)}</div>`));
+    domanda('Componi la frase', esc(it.it));
     // la punteggiatura staccata (« ? », « ! ») resta attaccata alla parola prima
     const parole = it.fr.replace(/ ([?!;:»])/g,'\u00a0$1').replace(/« /g,'«\u00a0').split(' ');
     const scelte = $('<div class="built" aria-label="La tua frase"></div>');
@@ -258,27 +270,32 @@ const RENDER = {
     add(scelte, pool);
   },
   card(it, rispondi){
-    const c = $(`<div class="card center"><div class="muted small">${esc(it.sub||'Ti ricordi?')}</div><div class="word">${esc(it.front)}</div></div>`);
-    if(!it.parlaRetro && it.audio){ const t = $('<div class="tools"></div>'); t.appendChild(sayBtn(it.audio)); c.appendChild(t); speak(it.audio); }
-    add(c);
+    const flip = $(`<div class="flip"><div class="flip-in"><div class="lato davanti">${DIS.motivo('torre')}<span class="kick">${esc(it.sub||'Ti ricordi?')}</span><div class="word">${esc(it.front)}</div></div>
+      <div class="lato dietro" aria-hidden="true">${DIS.motivo('croissant')}</div></div></div>`);
+    if(!it.parlaRetro && it.audio){ const t = $('<div class="tools"></div>'); t.appendChild(sayBtn(it.audio)); flip.querySelector('.davanti').appendChild(t); speak(it.audio); }
+    add(flip);
     const gira = btn('Gira la carta', ()=>{
       gira.remove();
-      c.appendChild($(`<div class="word" lang="fr" style="margin-top:14px;color:var(--blu)">${esc(it.back)}</div>`));
-      if(it.pr) c.appendChild($(`<div class="pron">/${esc(it.pr)}/</div>`));
+      const retro = flip.querySelector('.dietro');
+      retro.removeAttribute('aria-hidden');
+      retro.appendChild($(`<div class="word" lang="${it.parlaRetro?'fr':'it'}" style="color:var(--blu)">${esc(it.back)}</div>`));
+      if(it.pr) retro.appendChild($(`<div class="pron">/${esc(it.pr)}/</div>`));
       const fr = it.audio || it.back;
       const t = $('<div class="tools"></div>');
       t.append(sayBtn(fr), spiegaBtn(fr, it.parlaRetro ? it.front : it.back), saveBtn(fr, it.parlaRetro ? it.front : it.back));
       const m = micBtn(fr, esitoMic); if(m) t.appendChild(m);
-      c.appendChild(t);
+      retro.appendChild(t);
+      flip.classList.add('girata');
       if(it.parlaRetro) speak(fr);
       add(voto(rispondi));
     }, 'wide primary');
+    flip.querySelector('.davanti').onclick = e => { if(!e.target.closest('button')) gira.click(); };
     add(gira);
   },
   tr(it, rispondi){
     const t = it.t, attese = [t.fr, ...(t.alt||[])];
-    add($('<p class="muted small">Dillo in francese</p>'), $(`<div class="q">${esc(t.it)}</div>`));
-    if(t.nota) add($(`<p class="muted small">${esc(t.nota)}</p>`));
+    const carta = domanda('Dillo in francese', esc(t.it));
+    if(t.nota) carta.appendChild($(`<p class="muted small" style="margin-top:8px">${esc(t.nota)}</p>`));
     const zona = $('<div class="card" hidden></div>');
     let scopri;
     const soluzione = messaggio => {
@@ -289,11 +306,11 @@ const RENDER = {
       scopri.remove();
       const v = voto(rispondi); add(v); v.scrollIntoView({block:'nearest'});
     };
-    const scrivi = btn('✍️ Preferisco scrivere', ()=>{
+    const scrivi = btn(`${ic('penna')} Preferisco scrivere`, ()=>{
       scrivi.remove(); strumenti.remove(); scopri.hidden = true;
       const inp = campo(v => {
         const r = confronta(v, attese);
-        soluzione(`<p><b>${r===2?'✓ Perfetto':r===1?'≈ Giusto, ma controlla gli accenti':'Confronta con la tua risposta'}</b></p>`);
+        soluzione(`<p><b>${r===2?`${ic('spunta')} Perfetto`:r===1?'≈ Giusto, ma controlla gli accenti':'Confronta con la tua risposta'}</b></p>`);
       });
       inp.focus();
     }, 'wide');
@@ -302,7 +319,7 @@ const RENDER = {
       if(!scopri.isConnected) return;
       const giusta = ok || confronta(sentito, attese) > 0;
       strumenti.remove(); scrivi.remove();
-      soluzione(`<p><b>${giusta?'✓ Ben detto':'Ho sentito:'}</b> <span lang="fr">${esc(sentito)}</span></p>`);
+      soluzione(`<p><b>${giusta?`${ic('spunta')} Ben detto`:'Ho sentito:'}</b> <span lang="fr">${esc(sentito)}</span></p>`);
     });
     if(m) strumenti.appendChild(m);
     scopri = btn('La so: controlla', ()=>{ scrivi.remove(); strumenti.remove(); soluzione(); }, 'wide primary');

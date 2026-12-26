@@ -43,7 +43,7 @@ const FONTI = [['tutte','Tutte'],['settimana','Questa settimana'],['modulo','Que
 // ---------- flashcard ----------
 function vistaFlash(){
   titolo('Flashcard');
-  add($('<p class="muted small">Guardi la carta, provi a ricordare, la giri e ti dai il voto. Il ripasso ti ripropone le carte al momento giusto.</p>'));
+  add(testata('carte','g1','Guardi la carta, provi a ricordare, la giri e ti dai il voto. Il ripasso ti ripropone le carte al momento giusto.'));
   const verso = scelte([['itfr','Italiano → francese'],['frit','Francese → italiano'],['misto','Misto']], ['itfr']);
   const fonte = scelte(FONTI, ['tutte'], false, conta);
   const quante = scelte([[10,'10'],[20,'20'],[40,'40'],[999,'Tutte']], [20]);
@@ -56,7 +56,7 @@ function vistaFlash(){
     const v = verso.valore();
     avvia(lista.map((w,i)=>parolaCarta(w, v==='frit' || (v==='misto' && i%2))), 'Flashcard');
   }, 'wide primary'));
-  add(btn('☑️ Scegli tu le parole', ()=>vai(vistaScegli), 'wide'));
+  add(btn(`${ic('casella')} Scegli tu le parole`, ()=>vai(vistaScegli), 'wide'));
 }
 function vistaScegli(){
   titolo('Scegli le parole');
@@ -91,13 +91,13 @@ function vistaScegli(){
 // ---------- scrittura ----------
 function vistaScrittura(){
   titolo('Scrittura');
-  add($('<p class="muted small">Scrivere fissa ortografia e accenti: è la parte più difficile del francese.</p>'));
+  add(testata('penna','g2','Scrivere fissa ortografia e accenti: è la parte più difficile del francese.'));
   const parole = () => sample(pescabili('parole'), 12);
   const frasi = () => sample(pescabili('frasi'), 8);
-  add(voceMenu('penna','g2','Scrivi le parole','Vedi l’italiano, scrivi il francese', ()=>avvia(parole().map(parolaScrivi), 'Scrivi le parole')));
-  add(voceMenu('cuffie','g4','Dettato di parole','Ascolta e scrivi', ()=>avvia(parole().map(parolaDetta), 'Dettato di parole')));
-  add(voceMenu('cuffie','g5','Dettato di frasi','Ascolta la frase intera e scrivila', ()=>avvia(frasi().map(fraseDetta), 'Dettato di frasi')));
-  add(voceMenu('traduci','g3','Scrivi le frasi','Traduci in francese per iscritto', ()=>avvia(sample(pescabili('traduci'),8).map(t=>({k:'type', q:esc(t.it), sub:'Scrivi in francese', a:[t.fr, ...(t.alt||[])], it:'', srs:t.id, parla:t.fr, dopo:t.fr, err:[t.it, t.fr]})), 'Scrivi le frasi')));
+  add(voceMenu('penna','g2','Scrivi le parole','Vedi l’italiano, scrivi il francese', ()=>avvia(parole().map(parolaScrivi), 'Scrivi le parole'), 'piuma'));
+  add(voceMenu('cuffie','g4','Dettato di parole','Ascolta e scrivi', ()=>avvia(parole().map(parolaDetta), 'Dettato di parole'), 'telefono'));
+  add(voceMenu('cuffie','g5','Dettato di frasi','Ascolta la frase intera e scrivila', ()=>avvia(frasi().map(fraseDetta), 'Dettato di frasi'), 'fisarmonica'));
+  add(voceMenu('traduci','g3','Scrivi le frasi','Traduci in francese per iscritto', ()=>avvia(sample(pescabili('traduci'),8).map(t=>({k:'type', q:esc(t.it), sub:'Scrivi in francese', a:[t.fr, ...(t.alt||[])], it:'', srs:t.id, parla:t.fr, dopo:t.fr, err:[t.it, t.fr]})), 'Scrivi le frasi'), 'globo'));
 }
 
 // ---------- coniugazione ----------
@@ -133,9 +133,9 @@ function tabelleVerbo(v){
 function vistaConiugazione(){
   titolo('Coniugazione');
   const tutti = verbiNoti();
-  add($('<p class="muted small">Scegli i tempi e quante domande. Puoi scrivere la forma con o senza il pronome.</p>'));
+  add(testata('coniuga','g3','Scegli i tempi e quante domande. Puoi scrivere la forma con o senza il pronome.'));
   const studiati = tempiStudiati();
-  const tempi = scelte(TEMPI.map(([t,g])=>[t, t + (studiati.includes(t)?'':' 🔒')]), ['présent'], true);
+  const tempi = scelte(TEMPI.map(([t,g])=>[t, t + (studiati.includes(t)?'':` ${ic('lucchetto')}`)]), ['présent'], true);
   const quali = scelte([['tutti',`Tutti (${tutti.length})`],['recenti','Ultimi imparati'],['salvati','Salvati'],['irregolari','Irregolari']], ['tutti']);
   const quante = scelte([[10,'10'],[20,'20'],[30,'30']], [10]);
   add($('<div class="sec">Tempi</div>'), tempi, $('<div class="sec">Verbi</div>'), quali, $('<div class="sec">Domande</div>'), quante);
@@ -147,7 +147,7 @@ function vistaConiugazione(){
     if(q==='irregolari') lista = tutti.filter(v=>!/er$/.test(v.inf) || ['aller','envoyer'].includes(v.inf));
     avvia(sample(lista.flatMap(v=>domandeVerbo(v, tempi.valori())), quante.valore()), 'Coniugazione');
   }, 'wide primary'));
-  add(voceMenu('lampo','g2','Le tabelle dei verbi','Consulta e ascolta tutte le forme', ()=>vai(vistaVerbi)));
+  add(voceMenu('lampo','g2','Le tabelle dei verbi','Consulta e ascolta tutte le forme', ()=>vai(vistaVerbi), 'arco'));
 }
 
 // ---------- frasi ----------
@@ -155,11 +155,12 @@ function vistaFrasiHub(){
   titolo('Frasi');
   const frasi = n => sample(pescabili('frasi'), n);
   const pool = () => pescabili('frasi');
-  add(voceMenu('puzzle','g4','Completa e ascolta','Manca una parola: quale?', ()=>avvia(frasi(10).map(f=>fraseCompleta(f, pool())), 'Completa')));
-  add(voceMenu('puzzle','g7','Componi la frase','Rimetti le parole in ordine', ()=>avvia(sample(pool().filter(f=>f.fr.split(' ').length>2), 10).map(fraseComponi), 'Componi')));
-  add(voceMenu('cuffie','g5','Ascolta e scegli','Capisci la frase detta', ()=>avvia(frasi(10).map(f=>fraseAscolta(f, pool())), 'Ascolto')));
-  add(voceMenu('cuffie','g1','Dettato','Scrivi quello che senti', ()=>avvia(frasi(8).map(fraseDetta), 'Dettato')));
-  add(voceMenu('traduci','g3','Traduci tu','Dillo in francese', ()=>vai(vistaTraduci)));
+  add(testata('cuffie','g4','Allena l’orecchio e l’ordine delle parole con le frasi che hai già incontrato.'));
+  add(voceMenu('puzzle','g4','Completa e ascolta','Manca una parola: quale?', ()=>avvia(frasi(10).map(f=>fraseCompleta(f, pool())), 'Completa'), 'croissant'));
+  add(voceMenu('puzzle','g7','Componi la frase','Rimetti le parole in ordine', ()=>avvia(sample(pool().filter(f=>f.fr.split(' ').length>2), 10).map(fraseComponi), 'Componi'), 'mongolfiera'));
+  add(voceMenu('cuffie','g5','Ascolta e scegli','Capisci la frase detta', ()=>avvia(frasi(10).map(f=>fraseAscolta(f, pool())), 'Ascolto'), 'telefono'));
+  add(voceMenu('cuffie','g1','Dettato','Scrivi quello che senti', ()=>avvia(frasi(8).map(fraseDetta), 'Dettato'), 'piuma'));
+  add(voceMenu('traduci','g3','Traduci tu','Dillo in francese', ()=>vai(vistaTraduci), 'globo'));
 }
 
 // ---------- numeri e ore ----------
@@ -210,34 +211,34 @@ const casuale = max => max <= 100 ? Math.floor(Math.random()*(max+1)) : Math.ran
 const distinti = (n, f) => { const s = new Set(); let giri = 0; while(s.size < n && giri++ < 500) s.add(f()); return [...s]; };
 function vistaNumeri(){
   titolo('Numeri e ore');
-  add($('<p class="muted small">In Francia 70 è «sessanta-dieci», 80 «quattro-venti», 90 «quattro-venti-dieci»: serve tanto orecchio.</p>'));
+  add(testata('numeri','g5','In Francia 70 è «sessanta-dieci», 80 «quattro-venti», 90 «quattro-venti-dieci»: serve tanto orecchio.'));
   const max = scelte(INTERVALLI_NUM, [100]);
   add(max);
   const lista = () => distinti(10, ()=>casuale(max.valore()));
-  add(voceMenu('cuffie','g4','Dettato di numeri','Ascolta e scrivi le cifre', ()=>avvia(lista().map(n=>({k:'dictnum', fr:numero(n), a:[String(n)]})), 'Dettato di numeri')));
+  add(voceMenu('cuffie','g4','Dettato di numeri','Ascolta e scrivi le cifre', ()=>avvia(lista().map(n=>({k:'dictnum', fr:numero(n), a:[String(n)]})), 'Dettato di numeri'), 'telefono'));
   add(voceMenu('numeri','g5','Leggi il numero','Come si dice?', ()=>avvia(lista().map(n=>{
     const vicini = distinti(3, ()=>{ const d = [10,-10,1,-1,20,-20][Math.floor(Math.random()*6)]; return n+d>=0 && n+d!==n ? n+d : n+2; });
     return {k:'mc', q:`<span class="big-num">${n.toLocaleString('it-IT')}</span>`, sub:'Come si dice?', o:[numero(n), ...vicini.map(x=>numero(x))], dopo:numero(n)};
-  }), 'Leggi il numero')));
-  add(voceMenu('penna','g2','Scrivi il numero in lettere','Ortografia dei numeri', ()=>avvia(distinti(8, ()=>casuale(Math.min(max.valore(),100))).map(n=>({k:'type', q:`<span class="big-num">${n}</span>`, sub:'Scrivilo in francese', a:[numero(n)], parla:numero(n), dopo:numero(n)})), 'Numeri in lettere')));
+  }), 'Leggi il numero'), 'zero'));
+  add(voceMenu('penna','g2','Scrivi il numero in lettere','Ortografia dei numeri', ()=>avvia(distinti(8, ()=>casuale(Math.min(max.valore(),100))).map(n=>({k:'type', q:`<span class="big-num">${n}</span>`, sub:'Scrivilo in francese', a:[numero(n)], parla:numero(n), dopo:numero(n)})), 'Numeri in lettere'), 'piuma'));
   add($('<div class="sec">L’ora</div>'));
   const orari = () => distinti(10, ()=>`${Math.floor(Math.random()*24)}:${5*Math.floor(Math.random()*12)}`).map(x=>x.split(':').map(Number));
   add(voceMenu('gioco','g3','Che ora è?','Guarda l’orologio e scegli', ()=>avvia(orari().map(([h,m])=>{
     const giusta = oraParlata(h%12||12, m);
     const altre = uniq([oraParlata((h%12||12)%12+1, m), oraParlata(h%12||12, (m+15)%60), oraParlata(h%12||12, (60-m)%60), oraParlata((h+10)%12+1, (m+30)%60)]).filter(x=>x!==giusta);
     return {k:'mc', q:orologio(h,m), sub:'Che ora è?', o:[giusta, ...altre.slice(0,3)], dopo:giusta};
-  }), 'Che ora è?')));
+  }), 'Che ora è?'), 'orologio'));
   add(voceMenu('cuffie','g6','Ascolta l’ora','Scrivi l’orario che senti (es. 14:30)', ()=>avvia(orari().map(([h,m])=>{
     const h12 = h%12 || 12;
     return {k:'dictnum', fr:oraParlata(h12, m), a:[oraCifre(h12,m), oraCifre((h12+12)%24,m), `${h12}.${String(m).padStart(2,'0')}`, `${h12}h${String(m).padStart(2,'0')}`], sub:'Scrivi l’orario in cifre (es. 3:15)'};
-  }), 'Ascolta l’ora')));
+  }), 'Ascolta l’ora'), 'telefono'));
   add($('<div class="sec">I prezzi</div>'));
   add(voceMenu('numeri','g8','Quanto costa?','Ascolta il prezzo e scrivilo', ()=>avvia(distinti(8, ()=>(1+Math.floor(Math.random()*80))+':'+[0,20,50,90,95,99,75][Math.floor(Math.random()*7)]).map(x=>{
     const [e,c] = x.split(':').map(Number);
     const fr = `${numero(e)} euro${e>1?'s':''}${c?' '+numero(c):''}`;
     const cifre = c ? `${e},${String(c).padStart(2,'0')}` : String(e);
     return {k:'dictnum', fr, a:[cifre, cifre.replace(',','.'), cifre+'€', cifre+' €', `${e},${String(c).padStart(2,'0')}`], sub:'Scrivi il prezzo in cifre (es. 12,50)'};
-  }), 'I prezzi')));
+  }), 'I prezzi'), 'moneta'));
 }
 /** ascolti e scrivi le cifre */
 RENDER.dictnum = (it, rispondi) => {
@@ -262,10 +263,10 @@ const generi = () => sample(tutte('parole').filter(w => w.g <= Math.max(21, ragg
 function itemRegola(r){ return sample(r.drill||[], 10).map(d => daEsercizio(Object.assign({k:'s'}, d))); }
 function vistaPalestra(){
   titolo('Palestra di grammatica');
-  add($('<p class="muted small">Allenamento mirato su un argomento alla volta.</p>'));
+  add(testata('peso','g6','Allenamento mirato su un argomento alla volta.'));
   const aperte = DATI.regole.filter(r => r.g <= Math.max(raggiunto(), 14));
-  add(voceMenu('lampo','g2','Quiz delle regole','Domande miste dagli argomenti già studiati', ()=>avvia(sample(aperte.flatMap(r=>(r.drill||[]).map(d=>daEsercizio(Object.assign({k:'s'}, d)))), 15), 'Quiz delle regole')));
-  add(voceMenu('giro','g6','Maschile o femminile?','Il genere delle parole, l’errore più comune', ()=>avvia(generi(), 'Genere')));
+  add(voceMenu('lampo','g2','Quiz delle regole','Domande miste dagli argomenti già studiati', ()=>avvia(sample(aperte.flatMap(r=>(r.drill||[]).map(d=>daEsercizio(Object.assign({k:'s'}, d)))), 15), 'Quiz delle regole'), 'castello'));
+  add(voceMenu('giro','g6','Maschile o femminile?','Il genere delle parole, l’errore più comune', ()=>avvia(generi(), 'Genere'), 'basco'));
   add($('<div class="sec">Per argomento</div>'));
   DATI.regole.forEach(r => {
     const presto = r.g > Math.max(raggiunto(), 14);
@@ -284,29 +285,30 @@ function vistaPalestra(){
 // ---------- giochi ----------
 function vistaGiochi(){
   titolo('Giochi');
-  add(voceMenu('lampo','g2','Sfida lampo',`60 secondi, più parole che puoi · record ${extra.lampo}`, ()=>vai(vistaLampo)));
-  add(voceMenu('puzzle','g5','Memory',`Abbina francese e italiano${extra.memory?` · record ${extra.memory} mosse`:''}`, ()=>vai(vistaMemory)));
+  add(testata('gioco','g7','Impara giocando: una sfida contro il tempo e il Memory delle parole.'));
+  add(voceMenu('lampo','g2','Sfida lampo',`60 secondi, più parole che puoi · record ${extra.lampo}`, ()=>vai(vistaLampo), 'fuochi'));
+  add(voceMenu('puzzle','g5','Memory',`Abbina francese e italiano${extra.memory?` · record ${extra.memory} mosse`:''}`, ()=>vai(vistaMemory), 'puzzle'));
 }
 function vistaLampo(){
   titolo('Sfida lampo');
   const parole = pescabili('parole');
   let punteggio = 0, resta = 60, timer = null;
   onLeave(()=>clearInterval(timer));
-  add($(`<div class="card center"><div style="font-size:3rem">⚡</div><h2>Sfida lampo</h2><p class="muted">Hai 60 secondi. Una risposta giusta vale 1, una sbagliata toglie 3 secondi.</p><p>Record: <b>${extra.lampo}</b></p></div>`));
+  add($(`<div class="card center presenta">${DIS.motivo('fuochi')}<span class="ico g7" style="margin:0 auto 10px;width:66px;height:66px;border-radius:20px">${ic('lampo')}</span><h2>Sfida lampo</h2><p class="muted">Hai 60 secondi. Una risposta giusta vale 1, una sbagliata toglie 3 secondi.</p><p>Record: <b>${extra.lampo}</b></p></div>`));
   add(btn('Via!', parti, 'wide primary'));
   function parti(){
     app.innerHTML = '';
-    const testa = $('<div class="row"><span class="chip">⏱ <span></span></span><span class="chip">★ <span></span></span></div>');
+    const testa = $(`<div class="row"><span class="chip">${ic('gioco')} <span></span></span><span class="chip oro">${ic('stella')} <span></span></span></div>`);
     const zona = $('<div style="display:flex;flex-direction:column;gap:10px"></div>');
     add(testa, zona);
-    const [t, p] = testa.querySelectorAll('.chip span');
+    const [t, p] = testa.querySelectorAll('.chip > span');
     const aggiorna = () => { t.textContent = Math.max(0,resta)+' s'; p.textContent = punteggio; };
     function domanda(){
       const w = sample(parole,1)[0];
       const fr = Math.random() < .5;
       const giusta = fr ? w.it : w.fr;
       zona.innerHTML = '';
-      zona.appendChild($(`<div class="card center"><div class="word">${esc(fr ? w.fr : w.it)}</div></div>`));
+      zona.appendChild($(`<div class="qcard"><div class="word" lang="${fr?'fr':'it'}">${esc(fr ? w.fr : w.it)}</div></div>`));
       shuffle([giusta, ...distrattori(giusta, parole.map(x=>fr?x.it:x.fr))]).forEach(o => {
         const b = btn(esc(o), ()=>{
           if(o === giusta){ punteggio++; haptic(true); attivita(true); }
@@ -324,7 +326,8 @@ function vistaLampo(){
         const record = punteggio > extra.lampo;
         if(record){ extra.lampo = punteggio; salvaExtra(); }
         zona.innerHTML = '';
-        zona.appendChild($(`<div class="card center"><div class="big-num">${punteggio}</div><h2>${record?'Nuovo record! 🎉':'Tempo scaduto'}</h2><p class="muted">Record: ${extra.lampo}</p></div>`));
+        zona.appendChild($(`<div class="card done-box">${record ? DIS.fuochi() : ''}<div class="coccarda"><b>${punteggio}</b></div><h2>${record?'Nouveau record !':'Temps écoulé !'}</h2><p>${record?'Nuovo record':'Tempo scaduto'} · record: ${extra.lampo}</p></div>`));
+        if(record) lancia();
         zona.appendChild(btn('Ancora', ()=>cambia(vistaLampo), 'wide primary'));
       }
     }, 1000);
@@ -337,27 +340,31 @@ function vistaMemory(){
   let aperte = [], mosse = 0, prese = 0;
   const conto = $('<p class="muted center">Mosse: 0</p>');
   const griglia = $('<div class="memory"></div>');
-  carte.forEach(c => {
-    const b = $(`<button type="button" aria-label="Carta coperta">?</button>`);
+  carte.forEach((c, n) => {
+    const b = $(`<button type="button" class="mem" aria-label="Carta coperta"><span class="retro">${DIS.motivo(n%2 ? 'torre' : 'giglio')}</span><span class="fronte"${c.fr?' lang="fr"':''}></span></button>`);
     b.onclick = () => {
-      if(b.classList.contains('su') || b.classList.contains('presa') || aperte.length === 2) return;
-      b.classList.add('su'); b.textContent = c.t; b.removeAttribute('aria-label');
+      if(b.classList.contains('su') || aperte.length === 2) return;
+      b.classList.add('su'); b.querySelector('.fronte').textContent = c.t; b.removeAttribute('aria-label');
       if(c.fr) speak(c.t);
       aperte.push({b, c});
       if(aperte.length < 2) return;
       mosse++; conto.textContent = `Mosse: ${mosse}`;
       const [x,y] = aperte;
       if(x.c.i === y.c.i){
-        [x,y].forEach(k=>{ k.b.classList.remove('su'); k.b.classList.add('presa'); });
+        [x,y].forEach(k=>k.b.classList.add('presa'));
         aperte = []; haptic(true); prese++;
         if(prese === coppie.length){
           punti(40);
           const record = !extra.memory || mosse < extra.memory;
           if(record){ extra.memory = mosse; salvaExtra(); }
-          add($(`<div class="card center"><h2>${record?'Nuovo record! 🎉':'Bravo!'}</h2><p>${mosse} mosse</p></div>`), btn('Un’altra partita', ()=>cambia(vistaMemory), 'wide primary'));
+          const fine = $(`<div class="card done-box">${DIS.fuochi()}<div class="coccarda"><b>${mosse}</b></div><h2>${record?'Nouveau record !':'Bien joué !'}</h2><p>${mosse} mosse${record?' · il tuo record':''}</p></div>`);
+          const ancora = btn('Un’altra partita', ()=>cambia(vistaMemory), 'wide primary');
+          add(fine, ancora);
+          lancia();
+          setTimeout(()=>{ if(ancora.isConnected) ancora.scrollIntoView({block:'end', behavior:'smooth'}); }, 500);
         }
       } else {
-        const t = setTimeout(()=>{ [x,y].forEach(k=>{ k.b.classList.remove('su'); k.b.textContent = '?'; }); aperte = []; }, 1100);
+        const t = setTimeout(()=>{ [x,y].forEach(k=>{ k.b.classList.remove('su'); k.b.setAttribute('aria-label','Carta coperta'); }); aperte = []; }, 1100);
         onLeave(()=>clearTimeout(t));
       }
     };
@@ -372,10 +379,9 @@ function vistaMiei(){
   const parole = miei.parole.map(x => tutte('parole').find(w=>w.fr===x.fr) || {id:'u:'+x.fr, fr:x.fr, it:x.it, g:1});
   const frasi = miei.frasi.map(x => ({id:'u:'+x.fr, fr:x.fr, it:x.it}));
   const verbi = CORSO.verbi.filter(v => miei.verbi.includes(v.inf));
-  if(!parole.length && !frasi.length && !verbi.length && !errori.length)
-    add($('<div class="card">Qui finisce ciò che salvi tu con il pulsante <b>＋</b> (parole, frasi, verbi) e ciò che sbagli. Puoi allenarlo quando vuoi.</div>'));
+  add(testata('salva','g4',`Qui finisce ciò che salvi tu con il pulsante ${ic('piu')} (parole, frasi, verbi) e ciò che sbagli. Puoi allenarlo quando vuoi.`));
 
-  const aggiungi = $('<details><summary><b>＋ Aggiungi una parola tua</b></summary><div></div></details>');
+  const aggiungi = $(`<details><summary><span class="ico g4">${ic('piu')}</span><span class="grow"><b>Aggiungi una parola tua</b></span></summary><div></div></details>`);
   const box = aggiungi.querySelector('div');
   const fr = $('<input class="input" placeholder="In francese" lang="fr" autocapitalize="off">');
   const it = $('<input class="input" placeholder="In italiano">');
@@ -404,9 +410,9 @@ function vistaMiei(){
     const c = $('<div class="card"></div>');
     verbi.forEach(v => {
       const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(v.inf)}</b> <span class="muted">${esc(v.it)}</span></div></div>`);
-      const t = $('<button type="button" class="icon-btn mini" aria-label="Togli">✕</button>');
+      const t = $(`<button type="button" class="icon-btn mini" aria-label="Togli">${ic('x')}</button>`);
       t.onclick = () => { togliVoce('verbi', v.inf); disegna(); };
-      const apri = $('<button type="button" class="icon-btn mini" aria-label="Coniugazione">›</button>');
+      const apri = $(`<button type="button" class="icon-btn mini" aria-label="Coniugazione">${ic('avanti')}</button>`);
       apri.onclick = () => spiegaVerbo(v);
       l.append(apri, t); c.appendChild(l);
     });
@@ -418,7 +424,7 @@ function vistaMiei(){
     const c = $('<div class="card"></div>');
     errori.slice(0,30).forEach(e => {
       const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(e.back)}</b><br><span class="muted small">${esc(e.front)}${e.n>1?` · sbagliato ${e.n} volte`:''}</span></div></div>`);
-      const x = $('<button type="button" class="icon-btn mini" aria-label="Togli">✕</button>');
+      const x = $(`<button type="button" class="icon-btn mini" aria-label="Togli">${ic('x')}</button>`);
       x.onclick = () => { togliErrore(e.back); disegna(); };
       l.append(sayBtn(e.back, false, true), x); c.appendChild(l);
     });

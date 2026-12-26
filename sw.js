@@ -1,11 +1,12 @@
 // Service worker: l'app funziona anche senza rete.
 // I file dell'app: prima la rete (così gli aggiornamenti arrivano subito); se non
-// risponde in fretta, la copia in cache. Le immagini: prima la cache.
+// risponde in fretta, la copia in cache. Immagini e caratteri: prima la cache.
 // Il dominio andrisis2.github.io è condiviso con altre app: si toccano SOLO le
 // cache che iniziano con «francese-».
-const CACHE = "francese-v14";
-const FILE = ["./", "./index.html", "./app.css", "./base.js", "./sessioni.js", "./spiega.js", "./pratica.js", "./teoria.js",
-  "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icon.png", "./splash.jpg", "./chloe.jpg"];
+const CACHE = "francese-v15";
+const FILE = ["./", "./index.html", "./app.css", "./disegni.js", "./giro.js", "./base.js", "./sessioni.js", "./spiega.js", "./pratica.js", "./teoria.js",
+  "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icon.png", "./splash.jpg", "./chloe.jpg",
+  "./fonts/inter.woff2", "./fonts/playfair-700.woff2", "./fonts/playfair-800.woff2", "./fonts/playfair-500i.woff2"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE)
@@ -26,7 +27,7 @@ self.addEventListener("fetch", e => {
   const dallaCache = () => caches.open(CACHE).then(c =>
     c.match(req, { ignoreSearch: true }).then(r => r || (req.mode === "navigate" ? c.match("./index.html") : undefined)));
 
-  if (/\.(png|jpg)$/.test(url.pathname)) {
+  if (/\.(png|jpg|woff2)$/.test(url.pathname)) {
     e.respondWith(dallaCache().then(r => r || fetch(req)));
     return;
   }
