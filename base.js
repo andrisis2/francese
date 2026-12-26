@@ -61,20 +61,82 @@ const ICONE = {
   ingranaggio:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
   mappa:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
   traduci:'<path d="M4 7h11l-3-3M20 17H9l3 3"/>',
-  bersaglio:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>'
+  bersaglio:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>',
+  vol:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
+  lento:'<path d="M4 15a7 7 0 0 1 14 0z"/><path d="M18 14h2a2 2 0 0 0 0-4h-1a2 2 0 0 0-2 2v2M6 15v3M16 15v3M4 15l-2 1"/>',
+  mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/>',
+  cerca:'<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>',
+  piu:'<path d="M12 5v14M5 12h14"/>',
+  spunta:'<path d="M4 12.500l5 5L20 6.500"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  play:'<path d="M7 5l12 7-12 7z"/>',
+  stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  dado:'<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 9h.01M15 15h.01M12 12h.01M15 9h.01M9 15h.01"/>',
+  nuovo:'<path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 15v6M16 18h6"/>',
+  calendario:'<rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+  scarica:'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',
+  carica:'<path d="M12 16V5M7 9l5-5 5 5M5 20h14"/>',
+  cestino:'<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v6M14 11v6"/>',
+  aggiorna:'<path d="M20 12a8 8 0 1 1-2.500-5.800M20 4v5h-5"/>',
+  fiamma:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-6 2 1 3 3 3 4 1-2 1-5 1-9z"/>',
+  avanti:'<path d="M9 5l7 7-7 7"/>',
+  chiave:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/>',
+  invia:'<path d="M20 4L4 11l7 2 2 7z"/><path d="M11 13l9-9"/>',
+  casella:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/>',
+  medaglia:'<circle cx="12" cy="15" r="6"/><path d="M8.500 10L5 3h5l2 5 2-5h5l-3.500 7"/>',
+  tocco:'<path d="M12 5l10 4-10 4L2 9z"/><path d="M6 11v5c2 2 4 3 6 3s4-1 6-3v-5"/>',
+  mondo:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+  giornale:'<path d="M4 5h13v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v9a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h5"/>',
+  stella:'<path d="M12 3l2.600 5.600 6 .700-4.400 4.200 1.200 6-5.400-3-5.400 3 1.200-6-4.400-4.200 6-.700z"/>',
+  lucchetto:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  mano:'<path d="M8 12V6a1.500 1.500 0 0 1 3 0v5V4.500a1.500 1.500 0 0 1 3 0V11V6a1.500 1.500 0 0 1 3 0v7l1.500-2a1.500 1.500 0 0 1 2.500 1.700L17 19a6 6 0 0 1-10-1.500L4.500 13A1.500 1.500 0 0 1 7 11.500z"/>'
 };
 const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONE[n]||''}</svg>`;
+/** un nome di ICONE diventa l'icona, tutto il resto (un motivo, un emoji) resta com'è */
+const simbolo = x => ICONE[x] ? ic(x) : x;
+/** il colore della barra di sistema del telefono */
+const tinta = c => document.querySelector('meta[name="theme-color"]')?.setAttribute('content', c);
+
+// gli emoji dei contenuti diventano motivi disegnati
+const EMBLEMI = new Map(Object.entries({
+  '👋':'basco','☕':'tazza','🥖':'baguette','🚆':'treno','🏨':'chiave','🗺️':'mappa','🛍️':'borsa','🩺':'medico','📞':'telefono','🍽️':'piatto','🏠':'casa','💼':'valigia',
+  '🎉':'fuochi','🔧':'attrezzo','🧾':'scontrino','🌍':'globo','📰':'giornale','🎬':'ciak','🚗':'auto','🗳️':'megafono','🐈':'gatto','🚲':'bici','🎒':'zaino','🏝️':'onde',
+  '✉️':'busta','🌻':'girasole','🕰️':'orologio','📵':'telefono','🏘️':'casa','🧵':'chiave','🦊':'formaggio','🧳':'valigia','🆘':'salvagente','🚇':'metro','🛏️':'letto',
+  '🚑':'medico','🤝':'cuore','🗣️':'fumetto','💬':'fumetto','🇫🇷':'fuochi','🧀':'formaggio','✊':'megafono','🎓':'tocco','🍷':'vino','🛌':'onde','🚄':'treno','🗼':'torre',
+  '🇨🇭':'zero','❄️':'fiocco','📚':'libro','🎵':'nota','🏡':'casa','🎭':'maschera','✍️':'piuma','🐓':'gallo'
+}).map(([e, m]) => [e.replace(/\uFE0F/g, ''), m]));
+const nomeEmblema = e => EMBLEMI.get(String(e||'').replace(/\uFE0F/g, '')) || '';
+const emblema = e => nomeEmblema(e) ? DIS.motivo(nomeEmblema(e)) : e;
 
 function btn(testo, onclick, cls){
   const b = $(`<button type="button" class="btn ${cls||''}">${testo}</button>`);
   b.onclick = onclick;
   return b;
 }
-/** riga cliccabile con icona, titolo e descrizione */
-function voceMenu(icona, colore, titolo, sotto, onclick){
-  const b = $(`<button type="button" class="item"><span class="ico ${colore}">${ic(icona)}</span><span class="grow"><b>${titolo}</b><br><span class="muted small">${sotto}</span></span></button>`);
+/** riga cliccabile con icona, titolo, descrizione e (se c'è) un motivo in filigrana */
+function voceMenu(icona, colore, titolo, sotto, onclick, motivo){
+  const b = $(`<button type="button" class="item ${colore}"><span class="ico ${colore}">${simbolo(icona)}</span><span class="grow"><b>${titolo}</b><small>${sotto}</small></span>${motivo ? DIS.motivo(motivo) : ''}</button>`);
   b.onclick = onclick;
   return b;
+}
+/** la testata di una sezione: icona grande e due righe di spiegazione */
+function testata(icona, colore, testo){
+  return $(`<div class="testata ${colore}"><span class="ico ${colore}">${simbolo(icona)}</span><p>${testo}</p></div>`);
+}
+
+// ---------- la festa: fuochi, coriandoli blu bianco rosso ----------
+function lancia(n = 70){
+  const colori = ['#2447c9','#ffffff','#d9364a','#f2b134','#3fae7a'];
+  const box = $('<div class="coriandoli" aria-hidden="true"></div>');
+  for(let i=0; i<n; i++){
+    const p = document.createElement('i');
+    p.style.cssText = `left:${(Math.random()*100).toFixed(1)}%;background:${colori[i%colori.length]};--d:${(1.6+Math.random()*1.6).toFixed(2)}s;--x:${Math.round(Math.random()*120-60)}px;--r:${Math.round(Math.random()*900-450)}deg;animation-delay:${(Math.random()*.4).toFixed(2)}s`;
+    if(i%colori.length === 1) p.style.boxShadow = '0 0 0 1px rgba(0,0,0,.14)';
+    box.appendChild(p);
+  }
+  document.body.appendChild(box);
+  setTimeout(()=>box.remove(), 4200);
+  onLeave(()=>box.remove());
 }
 const barra = f => $(`<div class="progress"><i style="width:${Math.round(Math.max(0,Math.min(1,f))*100)}%"></i></div>`);
 function toast(msg){
@@ -127,14 +189,14 @@ function speakSequenza(righe, avviso){
   return () => { fermo = true; speechSynthesis.cancel(); };
 }
 const sayBtn = (testo, lento, mini) => {
-  const b = $(`<button type="button" class="icon-btn${mini?' mini':''}" aria-label="${lento?'Ascolta lentamente':'Ascolta'}">${lento?'🐢':'🔊'}</button>`);
+  const b = $(`<button type="button" class="icon-btn${mini?' mini':''}" aria-label="${lento?'Ascolta lentamente':'Ascolta'}">${ic(lento?'lento':'vol')}</button>`);
   b.onclick = e => { e.stopPropagation(); speak(testo, lento ? 0.6 : 0); };
   return b;
 };
 const Riconoscimento = window.SpeechRecognition || window.webkitSpeechRecognition;
 function micBtn(atteso, esito){
   if(!Riconoscimento) return null;
-  const b = $(`<button type="button" class="icon-btn" aria-label="Pronuncia">🎤</button>`);
+  const b = $(`<button type="button" class="icon-btn" aria-label="Pronuncia">${ic('mic')}</button>`);
   let r = null;
   b.onclick = () => {
     if(r){ r.stop(); return; }
@@ -251,7 +313,7 @@ function togliVoce(tipo, fr){ miei[tipo] = miei[tipo].filter(x => (x.fr||x) !== 
 function saveBtn(fr, it){
   const tipo = fr.trim().split(/\s+/).length > 3 ? 'frasi' : 'parole';
   const b = $(`<button type="button" class="icon-btn mini" aria-label="Salva nei miei esercizi"></button>`);
-  const disegna = () => { b.textContent = salvata(tipo, fr) ? '✓' : '＋'; };
+  const disegna = () => { const si = salvata(tipo, fr); b.innerHTML = ic(si ? 'spunta' : 'piu'); b.classList.toggle('salvato', si); };
   disegna();
   b.onclick = e => {
     e.stopPropagation();
@@ -274,7 +336,7 @@ function disegna(){
   const v = pila[pila.length-1];
   document.getElementById('back').hidden = !v;
   document.body.classList.toggle('home', !v);
-  if(v) v(); else home();
+  if(v){ tinta(buio() ? '#1a1f3a' : '#ffffff'); v(); } else home();
 }
 function vai(vista){ pila.push(vista); history.pushState({d:pila.length}, ''); disegna(); window.scrollTo(0,0); }
 /** sostituisce la schermata in cima (stessa voce di cronologia) */
@@ -289,7 +351,7 @@ const titolo = t => { document.getElementById('titolo').textContent = t; };
 /** foglio che sale dal basso */
 function foglio(testa, riempi){
   document.querySelectorAll('.ov').forEach(x=>x.remove());
-  const ov = $(`<div class="ov"><div class="sheet" role="dialog" aria-modal="true"><div class="head"><h2>${esc(testa)}</h2><button type="button" class="icon-btn mini" aria-label="Chiudi">✕</button></div></div></div>`);
+  const ov = $(`<div class="ov"><div class="sheet" role="dialog" aria-modal="true"><div class="head"><h2>${esc(testa)}</h2><button type="button" class="icon-btn mini" aria-label="Chiudi">${ic('x')}</button></div></div></div>`);
   const corpo = ov.querySelector('.sheet');
   const chiudi = () => { ov.remove(); document.removeEventListener('keydown', esci); };
   const esci = e => { if(e.key === 'Escape') chiudi(); };

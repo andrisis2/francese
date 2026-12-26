@@ -14,8 +14,8 @@ restano sul dispositivo (Impostazioni → Salva una copia).
   vivo ogni giorno; ripasso e test ogni settimana; test di modulo ed esame.
 - **Pratica**: flashcard, scrittura e dettati, coniugazione, frasi, numeri e
   ore, palestra di grammatica, giochi, progressi, i miei esercizi.
-- **Teoria**: vocabolario, verbi, dialoghi, frasario, racconti e cultura,
-  suoni, regole, frasi spiegate.
+- **Teoria**: vocabolario, verbi, dialoghi, frasario, racconti e cultura (con
+  modi di dire e proverbi), suoni, regole, frasi spiegate.
 - **Chloé**, tutor a voce (serve una chiave gratuita di Google Gemini).
 
 Funziona senza rete, tranne Chloé, la traduzione online e il riconoscimento

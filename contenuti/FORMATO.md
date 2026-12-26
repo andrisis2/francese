@@ -13,6 +13,7 @@ Si modificano qui; poi `python3 scripts/build_dati.py` rigenera `dati.json`
 | `spiegate.txt` | `## frase = traduzione \| A1` | `pezzo :: spiegazione`, `nota:` |
 | `frasario.txt` | `## 👋 Categoria` | coppie |
 | `gemelle.txt` | `## regola` | coppie |
+| `modi.txt` | `## Tema` | `espressione \| alla lettera \| significato \| esempio = traduzione` |
 | `proverbi.txt` | (una riga) | `francese \| alla lettera \| equivalente italiano` |
 | `falsi_amici.txt` | (una riga) | `francese \| significato \| sembra \| come si dice «sembra»` |
 

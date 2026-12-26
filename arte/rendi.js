@@ -18,5 +18,6 @@ const font = process.argv[2];
   for (const [w, h] of [[750, 1334], [828, 1792], [1125, 2436], [1170, 2532], [1179, 2556], [1242, 2688], [1284, 2778], [1290, 2796]])
     await scatta('copertina.svg', w, h, `splash-ios/splash-${w}x${h}.jpg`);
   await scatta('chloe.svg', 512, 512, 'chloe.jpg');
+  await scatta('icona.svg', 512, 512, 'icon.png', 'png');
   await b.close();
 })();

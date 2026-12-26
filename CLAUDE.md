@@ -6,11 +6,16 @@ dell'app russa (`andrisis2/russo`), di cui ha tutte le sezioni.
 
 ## File
 - App, senza librerie né build, caricata in quest'ordine:
-  `base.js` (memoria, voce, SRS, navigazione) · `sessioni.js` (motore degli
-  esercizi) · `spiega.js` · `pratica.js` · `teoria.js` · `tutor.js` (Chloé,
-  Gemini con la chiave dell'utente) · `app.js` (corso, home, avvio). `app.css`.
-- `index.html` — **generato** da `python3 arte/pagina.py` (skyline e schermate
-  d'avvio).
+  `disegni.js` (scena di Parigi, sfondo, motivi: tutto SVG originale) ·
+  `giro.js` (mappa del Tour de France e cartoline delle tappe) ·
+  `base.js` (memoria, voce, SRS, navigazione, icone) · `sessioni.js` (motore
+  degli esercizi) · `spiega.js` · `pratica.js` · `teoria.js` · `tutor.js`
+  (Chloé, Gemini con la chiave dell'utente) · `app.js` (corso, home, avvio).
+  `app.css`; caratteri in `fonts/` (Inter e Playfair Display, licenza OFL).
+- Gli emoji nei contenuti diventano motivi disegnati (`EMBLEMI` in `base.js`):
+  un'icona nuova in `contenuti/` va aggiunta lì.
+- `index.html` — **generato** da `python3 arte/pagina.py` (struttura della
+  pagina e schermate d'avvio): non modificarlo a mano.
 - `corso/` — sorgenti del corso: `PROGRAMMA.md` (i 365 titoli), `FORMATO.md`,
   `sNN.txt` (una settimana per file). `corso.json` è **generato** da
   `python3 scripts/build_corso.py`; `scripts/coniuga.py` coniuga da solo ogni
@@ -18,8 +23,8 @@ dell'app russa (`andrisis2/russo`), di cui ha tutte le sezioni.
 - `contenuti/` — dialoghi, letture, cultura, regole, frasario… (vedi
   `contenuti/FORMATO.md`). `dati.json` è **generato** da
   `python3 scripts/build_dati.py`.
-- `arte/` — copertina e ritratto di Chloé (`copertina.py`, poi
-  `node arte/rendi.js <font Baloo 2>`).
+- `arte/` — copertina e ritratto di Chloé (`copertina.py`), icona dell'app
+  (`icona.py`); le immagini si fanno con `node arte/rendi.js <font Baloo 2>`.
 - `sw.js` — service worker. Cambiando i file dell'app si alza il numero in
   `CACHE`; un file nuovo va aggiunto anche a `FILE`.
 

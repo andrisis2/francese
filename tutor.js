@@ -110,7 +110,7 @@ function vistaTutor(){
   const memoria = localStorage.getItem(MEMORIA_IA) || '';
   const salvaConf = () => save('francese_tutor_conf', conf);
 
-  add($('<div class="center"><img src="chloe.jpg" alt="Chloé, la tutor" width="110" height="110" style="border-radius:50%"><h2 lang="fr">Salut, moi c’est Chloé !</h2><p class="muted small">Parla o scrivi. Tocca una parola francese per sapere cosa vuol dire.</p></div>'));
+  add($('<div class="tutor-testa"><img src="chloe.jpg" alt="Chloé, la tutor"><h2 lang="fr">Salut, moi c’est Chloé !</h2><p>Parla o scrivi. Tocca una parola francese per sapere cosa vuol dire.</p></div>'));
   const lingua = scelte([['fr+it','Francese + aiuto italiano'],['fr','Solo francese']], [conf.lingua], false, ()=>{ conf.lingua = lingua.valore(); salvaConf(); });
   const modo = scelte([['chiacchiera','Chiacchiera'],['correzioni','Con correzioni'],['scena','Gioco di ruolo']], [conf.modo], false, ()=>{ conf.modo = modo.valore(); scena.hidden = conf.modo!=='scena'; salvaConf(); });
   const scena = $(`<select aria-label="Scena">${SCENE.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select>`);
@@ -134,7 +134,7 @@ function vistaTutor(){
       });
       const francese = fr.join(' ');
       const t = $('<div class="tools" style="justify-content:flex-start;margin-top:6px"></div>');
-      const tr = $('<button type="button" class="icon-btn mini" aria-label="Traduci in italiano">🇮🇹</button>');
+      const tr = $('<button type="button" class="icon-btn mini" aria-label="Traduci in italiano">IT</button>');
       tr.onclick = async () => {
         tr.disabled = true;
         try{
@@ -174,7 +174,7 @@ function vistaTutor(){
       const sentito = (out.trascrizione||'').trim();
       if(audio) bolla(true, sentito || '(audio non chiaro)');
       storia.push({role:'user', parts:[{text: testo || sentito || 'Salut !'}]});
-      if(out.pronuncia) chat.appendChild($(`<div class="feedback ko small">🗣️ ${esc(out.pronuncia)}</div>`));
+      if(out.pronuncia) chat.appendChild($(`<div class="feedback mid small">${ic('parla')} ${esc(out.pronuncia)}</div>`));
       const risposta = (out.risposta||'').trim();
       if(risposta){
         storia.push({role:'model', parts:[{text:risposta}]});
@@ -187,11 +187,11 @@ function vistaTutor(){
     }finally{ occupata = false; }
   }
 
-  const mic = $('<button type="button" class="mic-big" aria-label="Parla con Chloé">🎤</button>');
+  const mic = $(`<button type="button" class="mic-big" aria-label="Parla con Chloé">${ic('mic')}</button>`);
   mic.onclick = async () => {
     if(ferma){
       const audio = ferma(); ferma = null;
-      mic.classList.remove('on'); mic.textContent = '🎤'; stato_.textContent = '';
+      mic.classList.remove('on'); mic.innerHTML = ic('mic'); stato_.textContent = '';
       if(audio) manda({audio}); else toast('Troppo breve: tieni premuto il tempo di dire la frase.');
       return;
     }
@@ -200,16 +200,17 @@ function vistaTutor(){
     if('speechSynthesis' in window) speechSynthesis.cancel();
     try{
       ferma = await registratore();
-      mic.classList.add('on'); mic.textContent = '⏹'; stato_.textContent = 'Ti ascolto… tocca di nuovo per inviare.';
+      mic.classList.add('on'); mic.innerHTML = ic('stop'); stato_.textContent = 'Ti ascolto… tocca di nuovo per inviare.';
     }catch(e){ toast('Microfono non disponibile: scrivi qui sotto.'); }
   };
   const riga = $('<div class="row" style="flex-wrap:nowrap"><input class="input" lang="fr" placeholder="…oppure scrivi qui" enterkeyhint="send" aria-label="Messaggio"></div>');
   const inp = riga.querySelector('input');
   const invia = () => { const t = inp.value.trim(); if(t && !occupata){ inp.value = ''; manda({testo:t}); } };
   inp.onkeydown = e => { if(e.key === 'Enter'){ e.preventDefault(); invia(); } };
-  riga.appendChild(btn('➤', invia, 'primary'));
+  const manda_ = btn(ic('invia'), invia, 'primary'); manda_.setAttribute('aria-label', 'Invia'); manda_.style.flex = '0 0 auto';
+  riga.appendChild(manda_);
   add(stato_, mic, riga);
-  add(btn('👋 Comincia tu, Chloé', ()=>manda({}), 'wide'));
-  add($(`<button type="button" class="linkbtn">🔑 ${localStorage.getItem(CHIAVE_IA)?'Cambia la chiave di Google':'Configura la chiave di Google'}</button>`));
+  add(btn(`${ic('mano')} Comincia tu, Chloé`, ()=>manda({}), 'wide'));
+  add($(`<button type="button" class="linkbtn">${ic('chiave')} ${localStorage.getItem(CHIAVE_IA)?'Cambia la chiave di Google':'Configura la chiave di Google'}</button>`));
   app.lastElementChild.onclick = () => chiediChiave();
 }

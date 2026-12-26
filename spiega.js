@@ -105,10 +105,10 @@ function spiegaFrase(fr, it){
     for(const p of parole){
       let a = analizza(p);
       if(!a.length && p.includes('-')) a = p.split('-').filter(x=>x!=='t').flatMap(analizza);
-      const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(p)}</b><br><span class="muted small">${a.length ? a.map(x=>esc(x.testo)).join('<br>') : 'non è nel vocabolario del corso (forse un nome proprio)'}</span></div></div>`);
+      const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(p)}</b><br><span class="muted small">${a.length ? [...new Set(a.map(x=>esc(x.testo)))].join('<br>') : 'non è nel vocabolario del corso (forse un nome proprio)'}</span></div></div>`);
       const voce = a.find(x=>x.voce), verbo = a.find(x=>x.verbo);
       if(voce || verbo){
-        const b = $('<button type="button" class="icon-btn mini" aria-label="Scheda della parola">›</button>');
+        const b = $(`<button type="button" class="icon-btn mini" aria-label="Scheda della parola">${ic('avanti')}</button>`);
         b.onclick = () => voce ? spiegaParola(voce.voce) : spiegaVerbo(verbo.verbo);
         l.appendChild(b);
       }
@@ -120,7 +120,7 @@ function spiegaFrase(fr, it){
 }
 function spiegaParola(w){
   foglio(w.fr, corpo => {
-    corpo.appendChild($(`<div class="card center"><div class="word" lang="fr">${esc(w.fr)}</div>${w.pr?`<div class="pron">/${esc(w.pr)}/</div>`:''}<h2>${esc(w.it)} ${genere(w.t)}</h2>${w.nota?`<p class="muted">${esc(w.nota)}</p>`:''}<p class="muted small">Introdotta al giorno ${w.g}</p></div>`));
+    corpo.appendChild($(`<div class="card center presenta">${DIS.motivo('fumetto')}<div class="word" lang="fr">${esc(w.fr)}</div>${w.pr?`<div class="pron">/${esc(w.pr)}/</div>`:''}<h2>${esc(w.it)} ${genere(w.t)}</h2>${w.nota?`<p class="muted">${esc(w.nota)}</p>`:''}<p class="muted small">Introdotta al giorno ${w.g}</p></div>`));
     const azioni = $('<div class="tools"></div>');
     azioni.append(sayBtn(w.fr), sayBtn(w.fr, true), saveBtn(w.fr, w.it));
     const m = micBtn(w.fr, esitoMic); if(m) azioni.appendChild(m);
@@ -149,7 +149,7 @@ function spiega(fr, it){
   spiegaFrase(fr, it);
 }
 function spiegaBtn(fr, it){
-  const b = $('<button type="button" class="icon-btn mini" aria-label="Spiega">🔎</button>');
+  const b = $(`<button type="button" class="icon-btn mini" aria-label="Spiega">${ic('cerca')}</button>`);
   b.onclick = e => { e.stopPropagation(); spiega(fr, it); };
   return b;
 }

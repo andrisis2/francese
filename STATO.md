@@ -8,5 +8,12 @@
 - **Corso scritto:** completo, giorni 1-365 (`s01`-`s52`; l’esame finale, che
   si supera col 60%, è in `s52`). Circa 4200 parole, 2200 frasi, 3000 esercizi.
   Le correzioni si fanno nel sorgente della settimana, poi si ricostruisce.
+- **Grafica rifatta (26/12/2026):** scena di Parigi in testa alla home (cambia
+  con l'ora, la stagione e il meteo; gli elementi si toccano), paesaggio di
+  Provenza sullo sfondo, Tour de France con 13 tappe (una per modulo),
+  cartoline, timbri e medaglie nei progressi, carte che si girano, coriandoli e
+  fuochi a fine prova, icona nuova, caratteri Inter e Playfair inclusi.
+- **Contenuti aggiunti (26/12/2026):** 48 modi di dire con esempio e quiz
+  (`contenuti/modi.txt`); frasi spiegate da 38 a 120 (30 per livello).
 - **Non provato su un telefono vero:** voce, microfono, Chloé. I testi francesi
   non sono stati rivisti da un madrelingua.

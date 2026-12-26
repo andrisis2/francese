@@ -173,6 +173,22 @@ def frasario():
     return out
 
 
+def modi():
+    """modi di dire: «## tema», poi «fr | alla lettera | significato | esempio = traduzione»"""
+    out = []
+    for tema, righe in blocchi("modi.txt"):
+        for r in filter(None, righe):
+            v = [x.strip() for x in r.split("|")]
+            if len(v) != 4:
+                errori.append(f"modi «{tema}»: campi sbagliati in «{r}»")
+                continue
+            fr, lett, it, esempio = v
+            out.append({"fr": fr, "lett": lett, "it": it, "es": coppia(esempio, fr), "tema": tema})
+    if len({m["fr"] for m in out}) != len(out):
+        errori.append("modi: espressioni ripetute")
+    return out
+
+
 def glossario():
     """forma -> italiano, per le parole che «Spiega» non ricava dal vocabolario"""
     g = {}
@@ -194,7 +210,7 @@ def main():
         "proverbi": tabella("proverbi.txt", ["fr", "lett", "it"]),
         "falsiAmici": tabella("falsi_amici.txt", ["fr", "it", "sembra", "invece"]),
         "gemelle": gemelle(), "regole": regole(), "spiegate": spiegate(), "frasario": frasario(),
-        "glossario": glossario(),
+        "glossario": glossario(), "modi": modi(),
     }
     for e in errori:
         print("!", e)

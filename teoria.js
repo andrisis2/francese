@@ -2,6 +2,13 @@
 /* La parte «Teoria»: vocabolario, verbi, dialoghi, frasario, letture e cultura,
    suoni, regole, frasi spiegate. */
 
+const COLORE_LIVELLO = {A1:'g8', A2:'g4', B1:'g3', B2:'g2'};
+/** la riga di un dialogo o di un racconto */
+function rigaScena(x, fatto_, sotto){
+  const col = COLORE_LIVELLO[x.livello] || 'g5';
+  return $(`<button type="button" class="item ${col}${fatto_?' done':''}"><span class="ico ${col}">${emblema(x.icona)}</span><span class="grow"><b lang="fr">${esc(x.titolo)}</b><small>${sotto}</small></span>${fatto_?`<span class="chk" aria-label="fatto">${ic('spunta')}</span>`:ic('avanti')}</button>`);
+}
+
 // ---------- vocabolario ----------
 let ricerca = '';
 function vistaVocabolario(){
@@ -25,7 +32,7 @@ function vistaVocabolario(){
     if(q.length > 1){
       const forme = indice().forme.get(ricerca.trim().toLowerCase().replace(/’/g,"'")) || [];
       uniq(forme.map(x=>x.v)).slice(0,3).forEach(v => fuori.appendChild(voceMenu('coniuga','g3',`${esc(ricerca.trim())} è una forma di ${esc(v.inf)}`, esc(v.it), ()=>spiegaVerbo(v))));
-      fuori.appendChild(btn('🌍 Traduci online', ()=>online(ricerca.trim()), 'wide'));
+      fuori.appendChild(btn(`${ic('mondo')} Traduci online`, ()=>online(ricerca.trim()), 'wide'));
     }
   }
   async function online(testo){
@@ -52,7 +59,7 @@ function vistaVocabolario(){
     }catch(e){ c.textContent = 'La traduzione online non risponde.'; }
   }
   inp.oninput = cerca;
-  add(inp, nota, ris, fuori);
+  add(testata('libro','g8','Tutte le parole del corso, con pronuncia e genere. Cerca in italiano o in francese.'), inp, nota, ris, fuori);
   cerca();
 }
 
@@ -76,9 +83,10 @@ function vistaVerbi(){
         const box = d.querySelector('div');
         if(!d.open || box.children.length) return;
         const r = $('<div class="row"></div>');
-        const salva = btn(miei.verbi.includes(v.inf) ? '✓ Salvato' : '＋ Salva', ()=>{
-          if(miei.verbi.includes(v.inf)){ togliVoce('verbi', v.inf); salva.textContent = '＋ Salva'; }
-          else { salvaVoce('verbi', v.inf); salva.textContent = '✓ Salvato'; }
+        const stato_ = () => miei.verbi.includes(v.inf) ? `${ic('spunta')} Salvato` : `${ic('piu')} Salva`;
+        const salva = btn(stato_(), ()=>{
+          if(miei.verbi.includes(v.inf)) togliVoce('verbi', v.inf); else salvaVoce('verbi', v.inf);
+          salva.innerHTML = stato_();
         });
         r.append(salva, btn('Allenami', ()=>vai(()=>sessione(sample(domandeVerbo(v),12), {titolo:v.inf})), 'primary'));
         box.append($(`<p class="muted small">Ausiliare: ${esc(v.aux)}</p>`), r, ...tabelleVerbo(v));
@@ -89,24 +97,27 @@ function vistaVerbi(){
     if(!trovati.length) lista.appendChild($('<p class="muted center">Nessun verbo del corso corrisponde.</p>'));
   }
   inp.oninput = riempi;
-  add($('<p class="muted small">Tocca una forma per ascoltarla.</p>'), inp, lista);
+  add(testata('lampo','g2','Tutti i tempi di ogni verbo. Tocca una forma per ascoltarla; puoi cercare anche una forma coniugata.'), inp, lista);
   riempi();
 }
 
 // ---------- dialoghi ----------
 function vistaDialoghi(){
   titolo('Dialoghi');
-  add($('<p class="muted small">Scene di vita vera: ascoltale, recita una parte, scegli la risposta giusta.</p>'));
+  add(testata('parla','g4','Scene di vita vera: ascoltale, recita una parte, scegli la risposta giusta.'));
+  let livello = '';
   DATI.dialoghi.forEach(d => {
+    if(d.livello !== livello){ livello = d.livello; add($(`<div class="sec">Livello ${livello}</div>`)); }
     const fatto_ = extra.dialoghi[d.id];
-    const b = $(`<button type="button" class="item${fatto_?' done':''}"><span class="mark" style="font-size:1.2rem">${d.icona}</span><span class="grow"><b lang="fr">${esc(d.titolo)}</b><br><span class="muted small">${esc(d.it)} · ${d.livello}${fatto_?' · fatto ✓':''}</span></span></button>`);
+    const b = rigaScena(d, fatto_, `${esc(d.it)}${fatto_?' · fatto':''}`);
     b.onclick = () => vai(()=>vistaDialogo(d));
     add(b);
   });
 }
 function vistaDialogo(d){
   titolo(d.titolo);
-  add($(`<div class="card"><h2>${d.icona} <span lang="fr">${esc(d.titolo)}</span></h2><p class="muted">${esc(d.scena)}</p><p class="small muted">A = ${esc(d.ruoli.A)} · B = ${esc(d.ruoli.B)}</p></div>`));
+  const col = COLORE_LIVELLO[d.livello] || 'g5';
+  add($(`<div class="card"><div class="testata ${col}"><span class="ico ${col}">${emblema(d.icona)}</span><div><h2 lang="fr">${esc(d.titolo)}</h2><p>${esc(d.scena)}</p></div></div><p class="small muted" style="margin-top:8px">A = ${esc(d.ruoli.A)} · B = ${esc(d.ruoli.B)}</p></div>`));
   const chat = $('<div class="chat"></div>');
   const bolle = d.battute.map(x => {
     const b = $(`<div class="bubble${x.s==='B'?' me':''}"><div class="who">${esc(d.ruoli[x.s])}</div><div lang="fr"></div><div class="muted small it"></div></div>`);
@@ -119,13 +130,14 @@ function vistaDialogo(d){
     return b;
   });
   let ferma = null;
-  const tutto = btn('▶️ Ascolta tutto', ()=>{
-    if(ferma){ ferma(); ferma = null; tutto.textContent = '▶️ Ascolta tutto'; return; }
-    tutto.textContent = '⏹️ Ferma';
+  const ascolta = `${ic('play')} Ascolta tutto`;
+  const tutto = btn(ascolta, ()=>{
+    if(ferma){ ferma(); ferma = null; tutto.innerHTML = ascolta; return; }
+    tutto.innerHTML = `${ic('stop')} Ferma`;
     ferma = speakSequenza(d.battute.map(x=>({testo:x.fr, altra:x.s==='B'})), i=>{
       bolle.forEach((b,j)=>b.classList.toggle('active', i===j));
       if(i>=0) bolle[i].scrollIntoView({block:'nearest', behavior:'smooth'});
-      else { ferma = null; tutto.textContent = '▶️ Ascolta tutto'; }
+      else { ferma = null; tutto.innerHTML = ascolta; }
     });
   });
   onLeave(()=>{ if(ferma) ferma(); });
@@ -138,9 +150,9 @@ function vistaDialogo(d){
   }
   if(d.nota) add($(`<div class="card md"><blockquote>${inline(d.nota)}</blockquote></div>`));
   add($('<div class="sec">Mettiti alla prova</div>'));
-  add(voceMenu('parla','g4','Recita la parte B','Ascolti A e rispondi tu', ()=>vai(()=>vistaRecita(d,'B'))));
-  add(voceMenu('parla','g2','Recita la parte A','Cominci tu', ()=>vai(()=>vistaRecita(d,'A'))));
-  add(voceMenu('bersaglio','g3','Cosa rispondi?','Scegli la battuta giusta', ()=>vai(()=>sessione(domandeDialogo(d), {titolo:'Cosa rispondi?', fine:()=>segnaDialogo(d)}))));
+  add(voceMenu('mic','g4','Recita la parte B','Ascolti A e rispondi tu', ()=>vai(()=>vistaRecita(d,'B')), 'maschera'));
+  add(voceMenu('mic','g2','Recita la parte A','Cominci tu', ()=>vai(()=>vistaRecita(d,'A')), 'fumetto'));
+  add(voceMenu('bersaglio','g3','Cosa rispondi?','Scegli la battuta giusta', ()=>vai(()=>sessione(domandeDialogo(d), {titolo:'Cosa rispondi?', fine:()=>segnaDialogo(d)})), 'puzzle'));
 }
 function segnaDialogo(d){ if(!extra.dialoghi[d.id]){ extra.dialoghi[d.id] = oggi(); salvaExtra(); punti(30); } }
 function domandeDialogo(d){
@@ -164,7 +176,8 @@ function vistaRecita(d, parte){
     zona.innerHTML = '';
     if(i >= d.battute.length){
       segnaDialogo(d);
-      zona.appendChild($('<div class="card center"><h2>Très bien ! 🎭</h2><p class="muted">Scena completata.</p></div>'));
+      zona.appendChild($(`<div class="card done-box">${DIS.fuochi()}<div class="coccarda"><b>${ic('spunta')}</b></div><h2 lang="fr">Très bien !</h2><p>Scena completata.</p></div>`));
+      lancia(40);
       zona.appendChild(btn('Fine', indietro, 'primary wide'));
       return zona.scrollIntoView({block:'end'});
     }
@@ -172,7 +185,7 @@ function vistaRecita(d, parte){
     if(x.s !== parte){
       mostra(x, x.fr);
       speak(x.fr);
-      zona.appendChild(btn('🔊 Riascolta', ()=>speak(x.fr), 'wide'));
+      zona.appendChild(btn(`${ic('vol')} Riascolta`, ()=>speak(x.fr), 'wide'));
       zona.appendChild(btn('Avanti ›', avanti, 'wide primary'));
     } else {
       const b = mostra(x, '…');
@@ -196,9 +209,10 @@ function vistaRecita(d, parte){
 // ---------- frasario ----------
 function vistaFrasario(){
   titolo('Frasario');
-  add($('<p class="muted small">Frasi pronte da usare, per situazione.</p>'));
-  DATI.frasario.forEach(c => {
-    const d = $(`<details><summary><span style="font-size:1.3rem">${c.icona}</span><span style="flex:1"><b>${esc(c.titolo)}</b><br><span class="muted small">${c.frasi.length} frasi</span></span></summary><div></div></details>`);
+  add(testata('virgolette','g3','Frasi pronte da usare, divise per situazione.'));
+  DATI.frasario.forEach((c, i) => {
+    const col = 'g' + (i % 8 + 1);
+    const d = $(`<details class="${col}"><summary><span class="ico ${col}">${emblema(c.icona)}</span><span class="grow"><b>${esc(c.titolo)}</b><span class="muted small">${c.frasi.length} frasi</span></span></summary><div></div></details>`);
     d.addEventListener('toggle', ()=>{
       const box = d.querySelector('div');
       if(!d.open || box.children.length) return;
@@ -211,18 +225,19 @@ function vistaFrasario(){
 // ---------- letture e cultura ----------
 function vistaCultura(){
   titolo('Letture e cultura');
-  add($('<div class="sec">Racconti a puntate di livello</div>'));
+  add($('<div class="sec">Racconti di livello</div>'));
   DATI.letture.forEach(l => {
     const fatta = extra.letture[l.id];
-    const b = $(`<button type="button" class="item${fatta?' done':''}"><span class="mark" style="font-size:1.2rem">${l.icona}</span><span class="grow"><b lang="fr">${esc(l.titolo)}</b><br><span class="muted small">${esc(l.it)} · ${l.livello}${fatta?' · letta ✓':''}</span></span></button>`);
+    const b = rigaScena(l, fatta, `${esc(l.it)} · ${l.livello}${fatta?' · letto':''}`);
     b.onclick = () => vai(()=>vistaRacconto(l));
     add(b);
   });
-  add($('<div class="sec">Cultura</div>'));
-  add(voceMenu('virgolette','g3','Proverbi',`${DATI.proverbi.length} modi di dire`, ()=>vai(vistaProverbi)));
-  add(voceMenu('mappa','g5','Pillole di cultura',`${DATI.pillole.length} curiosità sulla Francia e la francofonia`, ()=>vai(vistaPillole)));
-  add(voceMenu('lampo','g2','Falsi amici',`${DATI.falsiAmici.length} parole che ingannano gli italiani`, ()=>vai(vistaFalsiAmici)));
-  add(voceMenu('libro','g8','Parole gemelle',`${DATI.gemelle.length} parole che già capisci`, ()=>vai(vistaGemelle)));
+  add($('<div class="sec">Cultura e lingua viva</div>'));
+  add(voceMenu('parla','g6','Modi di dire',`${DATI.modi.length} espressioni con un esempio`, ()=>vai(vistaModi), 'fumetto'));
+  add(voceMenu('virgolette','g3','Proverbi',`${DATI.proverbi.length} proverbi e il loro gemello italiano`, ()=>vai(vistaProverbi), 'gallo'));
+  add(voceMenu('mappa','g5','Pillole di cultura',`${DATI.pillole.length} curiosità sulla Francia e la francofonia`, ()=>vai(vistaPillole), 'torre'));
+  add(voceMenu('lampo','g2','Falsi amici',`${DATI.falsiAmici.length} parole che ingannano gli italiani`, ()=>vai(vistaFalsiAmici), 'maschera'));
+  add(voceMenu('libro','g8','Parole gemelle',`${DATI.gemelle.length} regole, centinaia di parole che già capisci`, ()=>vai(vistaGemelle), 'libro'));
 }
 function vistaRacconto(l){
   titolo('Lettura');
@@ -233,6 +248,7 @@ function vistaRacconto(l){
 }
 function vistaProverbi(){
   titolo('Proverbi');
+  add(testata('virgolette','g3','La saggezza popolare francese, con il proverbio italiano che le corrisponde.'));
   const c = $('<div class="card"></div>');
   DATI.proverbi.forEach(p => {
     const x = $(`<div class="line"><div class="grow"><b lang="fr">${esc(p.fr)}</b><br><span class="muted small">alla lettera: ${esc(p.lett)}</span><br><span>≈ ${esc(p.it)}</span></div></div>`);
@@ -243,15 +259,16 @@ function vistaProverbi(){
 }
 function vistaPillole(){
   titolo('Pillole di cultura');
-  DATI.pillole.forEach(p => add(voceMenu('mappa','g5', `${p.icona} ${esc(p.titolo)}`, esc(p.testo.split('. ')[0].slice(0,70))+'…', ()=>vai(()=>vistaPillola(p)))));
+  DATI.pillole.forEach((p, i) => add(voceMenu(emblema(p.icona), 'g' + (i % 8 + 1), esc(p.titolo), esc(p.testo.replace(/\*/g,'').split('. ')[0].slice(0,70))+'…', ()=>vai(()=>vistaPillola(p)))));
 }
 function vistaPillola(p){
   titolo('Curiosità');
-  add($(`<h2>${p.icona} ${esc(p.titolo)}</h2>`), schedaMd(p.testo));
+  add($(`<div class="testata g5"><span class="ico g5">${emblema(p.icona)}</span><h2>${esc(p.titolo)}</h2></div>`), schedaMd(p.testo));
   if(p.parole && p.parole.length) add($('<div class="sec">Le parole</div>'), elencoFrasi(p.parole));
 }
 function vistaFalsiAmici(){
   titolo('Falsi amici');
+  add(testata('lampo','g2','Sembrano parole italiane, ma vogliono dire altro.'));
   const c = $('<div class="card"></div>');
   DATI.falsiAmici.forEach(f => {
     const x = $(`<div class="line"><div class="grow"><b lang="fr">${esc(f.fr)}</b> = ${esc(f.it)}<br><span class="muted small">non «${esc(f.sembra)}», che si dice <i lang="fr">${esc(f.invece)}</i></span></div></div>`);
@@ -262,10 +279,33 @@ function vistaFalsiAmici(){
 }
 function vistaGemelle(){
   titolo('Parole gemelle');
-  add($('<p class="muted small">Regole di passaggio dall’italiano al francese: con queste conosci già centinaia di parole.</p>'));
+  add(testata('libro','g8','Regole di passaggio dall’italiano al francese: con queste conosci già centinaia di parole.'));
   DATI.gemelle.forEach(g => {
     add($(`<div class="sec">${esc(g.regola)}</div>`), elencoFrasi(g.parole));
   });
+}
+
+// ---------- modi di dire ----------
+function vistaModi(){
+  titolo('Modi di dire');
+  add(testata('parla','g6','Alla lettera fanno sorridere, il senso è un altro: sono le espressioni di tutti i giorni.'));
+  let tema = '', scheda = null;
+  DATI.modi.forEach(m => {
+    if(m.tema !== tema){
+      tema = m.tema;
+      scheda = $('<div class="card"></div>');
+      add($(`<div class="sec">${esc(tema)}</div>`), scheda);
+    }
+    const x = $(`<div class="line"><div class="grow"><b lang="fr">${esc(m.fr)}</b><br><span class="muted small">alla lettera: ${esc(m.lett)}</span><br><span>≈ ${esc(m.it)}</span>
+      <div class="small" style="margin-top:3px"><span class="say" lang="fr" role="button" tabindex="0">${esc(m.es.fr)}</span><br><span class="muted">${esc(m.es.it)}</span></div></div></div>`);
+    const di = () => speak(m.es.fr);
+    x.querySelector('.say').onclick = di;
+    x.querySelector('.say').onkeydown = e => { if(e.key === 'Enter') di(); };
+    x.append(sayBtn(m.fr, false, true), saveBtn(m.fr, m.it));
+    scheda.appendChild(x);
+  });
+  add(btn('Quiz: che cosa vuol dire?', ()=>vai(()=>sessione(sample(DATI.modi,10).map(m=>scelta(`<span lang="fr">${esc(m.fr)}</span><br><span class="muted small">alla lettera: ${esc(m.lett)}</span>`, m.it, DATI.modi.map(x=>x.it),
+    {sub:'Che cosa vuol dire?', ascolta:m.fr, dopo:m.es.fr, it:m.es.it, err:[m.it, m.fr]})), {titolo:'Modi di dire'})), 'wide primary'));
 }
 
 // ---------- i suoni ----------
@@ -278,11 +318,11 @@ const SUONI = [
 const COPPIE = [['tu','tout'],['dessus','dessous'],['poisson','poison'],['bon','banc'],['vin','vent'],['le','les'],['cou','cul'],['rue','roue'],['pur','pour'],['beau','bon'],['désert','dessert'],['frais','frit'],['feu','fou'],['chose','choc'],['gens','Jean'],['deux','des'],['peur','père'],['sœur','sort'],['coin','quand'],['bain','bon']];
 function vistaSuoni(){
   titolo('I suoni');
-  add($('<p class="muted small">Tocca un esempio per ascoltarlo, poi allena l’orecchio.</p>'));
+  add(testata('orecchio','g5','Tocca un esempio per ascoltarlo, poi allena l’orecchio.'));
   const r = $('<div class="row"></div>');
   r.append(
-    btn('👂 Quale senti?', ()=>vai(()=>sessione(sample(COPPIE.filter(([a,b])=>a!=='cou' && b!=='Jean'),10).map(c=>{ const g = c[Math.random()<.5?0:1]; return {k:'mc', q:'🔊 Quale parola hai sentito?', o:[g, c[0]===g?c[1]:c[0]], ascolta:g, nascosta:true, dopo:g}; }), {titolo:'Quale senti?'})), 'primary'),
-    btn('🎤 Ripeti i suoni', ()=>vai(()=>sessione(sample(SUONI.flatMap(x=>x[1]),10).map(([g,s,e])=>({k:'card', front:g, back:e, sub:`Come si pronuncia? (${s})`, audio:e, parlaRetro:true})), {titolo:'Ripeti'})))
+    btn(`${ic('orecchio')} Quale senti?`, ()=>vai(()=>sessione(sample(COPPIE.filter(([a,b])=>a!=='cou' && b!=='Jean'),10).map(c=>{ const g = c[Math.random()<.5?0:1]; return {k:'mc', q:`${ic('vol')} Quale parola hai sentito?`, o:[g, c[0]===g?c[1]:c[0]], ascolta:g, nascosta:true, dopo:g}; }), {titolo:'Quale senti?'})), 'primary'),
+    btn(`${ic('mic')} Ripeti i suoni`, ()=>vai(()=>sessione(sample(SUONI.flatMap(x=>x[1]),10).map(([g,s,e])=>({k:'card', front:g, back:e, sub:`Come si pronuncia? (${s})`, audio:e, parlaRetro:true})), {titolo:'Ripeti'})))
   );
   add(r);
   SUONI.forEach(([t, righe]) => {
@@ -297,11 +337,11 @@ function vistaSuoni(){
 // ---------- regole ----------
 function vistaRegole(){
   titolo('Regole grammaticali');
-  add($('<p class="muted small">Schede da consultare quando ti serve.</p>'));
+  add(testata('regole','g1','Schede di grammatica da consultare quando ti serve, con gli esercizi.'));
   let livello = '';
   DATI.regole.forEach(r => {
     if(r.livello !== livello){ livello = r.livello; add($(`<div class="sec">Livello ${livello}</div>`)); }
-    add(voceMenu('regole','g1', esc(r.titolo), `Si studia al giorno ${r.g}`, ()=>vai(()=>vistaRegola(r))));
+    add(voceMenu('regole', COLORE_LIVELLO[r.livello] || 'g1', esc(r.titolo), `Si studia al giorno ${r.g}`, ()=>vai(()=>vistaRegola(r))));
   });
 }
 function vistaRegola(r){
@@ -311,23 +351,32 @@ function vistaRegola(r){
 }
 
 // ---------- frasi spiegate ----------
+let livelloSpiegate = '';
 function vistaSpiegate(){
   titolo('Frasi spiegate');
-  add($('<p class="muted small">Ogni frase smontata pezzo per pezzo, con la grammatica che c’è sotto.</p>'));
-  DATI.spiegate.forEach(s => {
-    const d = $(`<details><summary><span style="flex:1"><b lang="fr">${esc(s.fr)}</b><br><span class="muted small">${esc(s.it)} · ${s.livello}</span></span></summary><div></div></details>`);
-    d.addEventListener('toggle', ()=>{
-      const box = d.querySelector('div');
-      if(!d.open || box.children.length) return;
-      const c = $('<div class="card"></div>');
-      s.pezzi.forEach(([fr, spieg]) => {
-        const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(fr)}</b><br><span class="muted small">${esc(spieg)}</span></div></div>`);
-        l.appendChild(sayBtn(fr,false,true));
-        c.appendChild(l);
+  add(testata('puzzle','g7','Ogni frase smontata pezzo per pezzo, con la grammatica che c’è sotto.'));
+  if(!livelloSpiegate) livelloSpiegate = CORSO.moduli[giorno(corrente()).m-1].livello;
+  const filtro = scelte(['A1','A2','B1','B2'].map(l=>[l, `${l} · ${DATI.spiegate.filter(s=>s.livello===l).length}`]), [livelloSpiegate], false, ()=>{ livelloSpiegate = filtro.valore(); riempi(); });
+  const lista = $('<div style="display:flex;flex-direction:column;gap:10px"></div>');
+  add(filtro, lista);
+  function riempi(){
+    lista.innerHTML = '';
+    DATI.spiegate.filter(s=>s.livello===livelloSpiegate).forEach(s => {
+      const d = $(`<details><summary><span class="grow"><b lang="fr">${esc(s.fr)}</b><span class="muted small">${esc(s.it)}</span></span></summary><div></div></details>`);
+      d.addEventListener('toggle', ()=>{
+        const box = d.querySelector('div');
+        if(!d.open || box.children.length) return;
+        const c = $('<div class="card"></div>');
+        s.pezzi.forEach(([fr, spieg]) => {
+          const l = $(`<div class="line"><div class="grow"><b lang="fr">${esc(fr)}</b><br><span class="muted small">${esc(spieg)}</span></div></div>`);
+          l.appendChild(sayBtn(fr,false,true));
+          c.appendChild(l);
+        });
+        const t = $('<div class="tools"></div>'); t.append(sayBtn(s.fr), sayBtn(s.fr,true), saveBtn(s.fr, s.it));
+        box.append(c, $(`<div class="card md"><blockquote>${inline(s.nota)}</blockquote></div>`), t);
       });
-      const t = $('<div class="tools"></div>'); t.append(sayBtn(s.fr), sayBtn(s.fr,true), saveBtn(s.fr, s.it));
-      box.append(c, $(`<div class="card md"><blockquote>${inline(s.nota)}</blockquote></div>`), t);
+      lista.appendChild(d);
     });
-    add(d);
-  });
+  }
+  riempi();
 }
