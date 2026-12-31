@@ -19,8 +19,8 @@ pagina = f"""<!DOCTYPE html>
 <meta name="description" content="Dal primo bonjour al B2: un corso di francese per italiani in 365 giorni.">
 <title>Français — Impara il francese</title>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icons/eiffel-192.png">
+<link rel="apple-touch-icon" href="icons/eiffel-apple-180.png">
 {avvio}
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/playfair-800.woff2" as="font" type="font/woff2" crossorigin>

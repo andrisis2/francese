@@ -13,6 +13,8 @@
   Provenza sullo sfondo, Tour de France con 13 tappe (una per modulo),
   cartoline, timbri e medaglie nei progressi, carte che si girano, coriandoli e
   fuochi a fine prova, icona nuova, caratteri Inter e Playfair inclusi.
+- **Icona nuova (31/12/2026):** la Torre Eiffel illuminata al tramonto sulla
+  Senna, gemella di quella dell’app d’inglese (`icons/eiffel-*.png`).
 - **Contenuti aggiunti (26/12/2026):** 48 modi di dire con esempio e quiz
   (`contenuti/modi.txt`); frasi spiegate da 38 a 120 (30 per livello).
 - **Non provato su un telefono vero:** voce, microfono, Chloé. I testi francesi
