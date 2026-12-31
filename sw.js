@@ -3,9 +3,9 @@
 // risponde in fretta, la copia in cache. Immagini e caratteri: prima la cache.
 // Il dominio andrisis2.github.io è condiviso con altre app: si toccano SOLO le
 // cache che iniziano con «francese-».
-const CACHE = "francese-v15";
+const CACHE = "francese-v16";
 const FILE = ["./", "./index.html", "./app.css", "./disegni.js", "./giro.js", "./base.js", "./sessioni.js", "./spiega.js", "./pratica.js", "./teoria.js",
-  "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icon.png", "./splash.jpg", "./chloe.jpg",
+  "./tutor.js", "./app.js", "./corso.json", "./dati.json", "./manifest.json", "./icons/eiffel-192.png", "./icons/eiffel-512.png", "./icons/eiffel-maskable-512.png", "./icons/eiffel-apple-180.png", "./splash.jpg", "./chloe.jpg",
   "./fonts/inter.woff2", "./fonts/playfair-700.woff2", "./fonts/playfair-800.woff2", "./fonts/playfair-500i.woff2"];
 
 self.addEventListener("install", e => {

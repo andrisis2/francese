@@ -23,8 +23,9 @@ dell'app russa (`andrisis2/russo`), di cui ha tutte le sezioni.
 - `contenuti/` — dialoghi, letture, cultura, regole, frasario… (vedi
   `contenuti/FORMATO.md`). `dati.json` è **generato** da
   `python3 scripts/build_dati.py`.
-- `arte/` — copertina e ritratto di Chloé (`copertina.py`), icona dell'app
-  (`icona.py`); le immagini si fanno con `node arte/rendi.js <font Baloo 2>`.
+- `arte/` — copertina e ritratto di Chloé (`copertina.py`; le immagini si fanno
+  con `node arte/rendi.js <font Baloo 2>`), icona dell'app (`python3
+  arte/icona.py && node arte/icona.js`, che scrive in `icons/`).
 - `sw.js` — service worker. Cambiando i file dell'app si alza il numero in
   `CACHE`; un file nuovo va aggiunto anche a `FILE`.
 
